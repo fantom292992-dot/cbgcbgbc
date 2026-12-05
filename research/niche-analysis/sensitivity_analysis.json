@@ -1,0 +1,767 @@
+{
+  "profiles": {
+    "baseline": {
+      "label": "Audited Baseline (65% Empirical / 35% Analytical)",
+      "weights": {
+        "current_demand": 0.15,
+        "growth_momentum": 0.15,
+        "new_channel_opportunity": 0.15,
+        "competition_ease": 0.1,
+        "monetization_potential": 0.15,
+        "production_feasibility": 0.1,
+        "repeatability": 0.1,
+        "long_term_sustainability": 0.05,
+        "monetization_safety": 0.05
+      }
+    },
+    "equal_weights": {
+      "label": "Equal Weights (11.1% each)",
+      "weights": {
+        "current_demand": 0.111111,
+        "growth_momentum": 0.111111,
+        "new_channel_opportunity": 0.111111,
+        "competition_ease": 0.111111,
+        "monetization_potential": 0.111111,
+        "production_feasibility": 0.111111,
+        "repeatability": 0.111111,
+        "long_term_sustainability": 0.111111,
+        "monetization_safety": 0.111111
+      }
+    },
+    "empirical_only": {
+      "label": "100% Observed Formula Criteria (0% Subjective Priors)",
+      "weights": {
+        "current_demand": 0.25,
+        "growth_momentum": 0.2,
+        "new_channel_opportunity": 0.25,
+        "competition_ease": 0.15,
+        "repeatability": 0.15,
+        "monetization_potential": 0.0,
+        "production_feasibility": 0.0,
+        "long_term_sustainability": 0.0,
+        "monetization_safety": 0.0
+      }
+    },
+    "revenue_and_safety_heavy": {
+      "label": "Revenue, Sustainability & Policy Safety Heavy",
+      "weights": {
+        "current_demand": 0.1,
+        "growth_momentum": 0.1,
+        "new_channel_opportunity": 0.12,
+        "competition_ease": 0.08,
+        "monetization_potential": 0.25,
+        "production_feasibility": 0.1,
+        "repeatability": 0.08,
+        "long_term_sustainability": 0.07,
+        "monetization_safety": 0.1
+      }
+    },
+    "zero_sub_fast_ypp": {
+      "label": "Zero-Sub Creator & Fast YPP Heavy",
+      "weights": {
+        "current_demand": 0.1,
+        "growth_momentum": 0.18,
+        "new_channel_opportunity": 0.25,
+        "competition_ease": 0.12,
+        "monetization_potential": 0.08,
+        "production_feasibility": 0.12,
+        "repeatability": 0.1,
+        "long_term_sustainability": 0.0,
+        "monetization_safety": 0.05
+      }
+    }
+  },
+  "top_5_by_profile": {
+    "baseline": [
+      {
+        "rank": 1,
+        "slug": "extreme-survival-scenarios",
+        "name": "Extreme Survival & What-If 3D Scenarios",
+        "score": 8.35
+      },
+      {
+        "rank": 2,
+        "slug": "prehistoric-paleo-3d",
+        "name": "Prehistoric & Paleontology 3D Creature Survival",
+        "score": 8.27
+      },
+      {
+        "rank": 3,
+        "slug": "history-visual-docs",
+        "name": "Visual & Animated History Documentaries",
+        "score": 7.79
+      },
+      {
+        "rank": 4,
+        "slug": "monte-carlo-simulations",
+        "name": "Large-Scale Computational & Physics Simulations",
+        "score": 7.62
+      },
+      {
+        "rank": 5,
+        "slug": "pop-culture-media-essays",
+        "name": "Pop Culture, Film & Animation Essays",
+        "score": 7.42
+      }
+    ],
+    "equal_weights": [
+      {
+        "rank": 1,
+        "slug": "extreme-survival-scenarios",
+        "name": "Extreme Survival & What-If 3D Scenarios",
+        "score": 8.28
+      },
+      {
+        "rank": 2,
+        "slug": "prehistoric-paleo-3d",
+        "name": "Prehistoric & Paleontology 3D Creature Survival",
+        "score": 8.28
+      },
+      {
+        "rank": 3,
+        "slug": "history-visual-docs",
+        "name": "Visual & Animated History Documentaries",
+        "score": 7.91
+      },
+      {
+        "rank": 4,
+        "slug": "monte-carlo-simulations",
+        "name": "Large-Scale Computational & Physics Simulations",
+        "score": 7.62
+      },
+      {
+        "rank": 5,
+        "slug": "science-physics-simulations",
+        "name": "Visual Science & Physics Simulations",
+        "score": 7.28
+      }
+    ],
+    "empirical_only": [
+      {
+        "rank": 1,
+        "slug": "extreme-survival-scenarios",
+        "name": "Extreme Survival & What-If 3D Scenarios",
+        "score": 8.77
+      },
+      {
+        "rank": 2,
+        "slug": "prehistoric-paleo-3d",
+        "name": "Prehistoric & Paleontology 3D Creature Survival",
+        "score": 8.41
+      },
+      {
+        "rank": 3,
+        "slug": "pop-culture-media-essays",
+        "name": "Pop Culture, Film & Animation Essays",
+        "score": 8.13
+      },
+      {
+        "rank": 4,
+        "slug": "history-visual-docs",
+        "name": "Visual & Animated History Documentaries",
+        "score": 7.62
+      },
+      {
+        "rank": 5,
+        "slug": "monte-carlo-simulations",
+        "name": "Large-Scale Computational & Physics Simulations",
+        "score": 7.53
+      }
+    ],
+    "revenue_and_safety_heavy": [
+      {
+        "rank": 1,
+        "slug": "prehistoric-paleo-3d",
+        "name": "Prehistoric & Paleontology 3D Creature Survival",
+        "score": 8.19
+      },
+      {
+        "rank": 2,
+        "slug": "extreme-survival-scenarios",
+        "name": "Extreme Survival & What-If 3D Scenarios",
+        "score": 8.15
+      },
+      {
+        "rank": 3,
+        "slug": "history-visual-docs",
+        "name": "Visual & Animated History Documentaries",
+        "score": 7.85
+      },
+      {
+        "rank": 4,
+        "slug": "monte-carlo-simulations",
+        "name": "Large-Scale Computational & Physics Simulations",
+        "score": 7.6
+      },
+      {
+        "rank": 5,
+        "slug": "science-physics-simulations",
+        "name": "Visual Science & Physics Simulations",
+        "score": 7.28
+      }
+    ],
+    "zero_sub_fast_ypp": [
+      {
+        "rank": 1,
+        "slug": "extreme-survival-scenarios",
+        "name": "Extreme Survival & What-If 3D Scenarios",
+        "score": 8.55
+      },
+      {
+        "rank": 2,
+        "slug": "prehistoric-paleo-3d",
+        "name": "Prehistoric & Paleontology 3D Creature Survival",
+        "score": 8.49
+      },
+      {
+        "rank": 3,
+        "slug": "monte-carlo-simulations",
+        "name": "Large-Scale Computational & Physics Simulations",
+        "score": 7.73
+      },
+      {
+        "rank": 4,
+        "slug": "pop-culture-media-essays",
+        "name": "Pop Culture, Film & Animation Essays",
+        "score": 7.6
+      },
+      {
+        "rank": 5,
+        "slug": "history-visual-docs",
+        "name": "Visual & Animated History Documentaries",
+        "score": 7.58
+      }
+    ]
+  },
+  "niche_rank_matrix": [
+    {
+      "slug": "extreme-survival-scenarios",
+      "name": "Extreme Survival & What-If 3D Scenarios",
+      "baseline_rank": 1,
+      "baseline_score": 8.35,
+      "ranks": {
+        "baseline": 1,
+        "equal_weights": 1,
+        "empirical_only": 1,
+        "revenue_and_safety_heavy": 2,
+        "zero_sub_fast_ypp": 1
+      },
+      "scores": {
+        "baseline": 8.35,
+        "equal_weights": 8.28,
+        "empirical_only": 8.77,
+        "revenue_and_safety_heavy": 8.15,
+        "zero_sub_fast_ypp": 8.55
+      },
+      "min_rank": 1,
+      "max_rank": 2,
+      "rank_spread": 1
+    },
+    {
+      "slug": "prehistoric-paleo-3d",
+      "name": "Prehistoric & Paleontology 3D Creature Survival",
+      "baseline_rank": 2,
+      "baseline_score": 8.27,
+      "ranks": {
+        "baseline": 2,
+        "equal_weights": 2,
+        "empirical_only": 2,
+        "revenue_and_safety_heavy": 1,
+        "zero_sub_fast_ypp": 2
+      },
+      "scores": {
+        "baseline": 8.27,
+        "equal_weights": 8.28,
+        "empirical_only": 8.41,
+        "revenue_and_safety_heavy": 8.19,
+        "zero_sub_fast_ypp": 8.49
+      },
+      "min_rank": 1,
+      "max_rank": 2,
+      "rank_spread": 1
+    },
+    {
+      "slug": "history-visual-docs",
+      "name": "Visual & Animated History Documentaries",
+      "baseline_rank": 3,
+      "baseline_score": 7.79,
+      "ranks": {
+        "baseline": 3,
+        "equal_weights": 3,
+        "empirical_only": 4,
+        "revenue_and_safety_heavy": 3,
+        "zero_sub_fast_ypp": 5
+      },
+      "scores": {
+        "baseline": 7.79,
+        "equal_weights": 7.91,
+        "empirical_only": 7.62,
+        "revenue_and_safety_heavy": 7.85,
+        "zero_sub_fast_ypp": 7.58
+      },
+      "min_rank": 3,
+      "max_rank": 5,
+      "rank_spread": 2
+    },
+    {
+      "slug": "monte-carlo-simulations",
+      "name": "Large-Scale Computational & Physics Simulations",
+      "baseline_rank": 4,
+      "baseline_score": 7.62,
+      "ranks": {
+        "baseline": 4,
+        "equal_weights": 4,
+        "empirical_only": 5,
+        "revenue_and_safety_heavy": 4,
+        "zero_sub_fast_ypp": 3
+      },
+      "scores": {
+        "baseline": 7.62,
+        "equal_weights": 7.62,
+        "empirical_only": 7.53,
+        "revenue_and_safety_heavy": 7.6,
+        "zero_sub_fast_ypp": 7.73
+      },
+      "min_rank": 3,
+      "max_rank": 5,
+      "rank_spread": 2
+    },
+    {
+      "slug": "pop-culture-media-essays",
+      "name": "Pop Culture, Film & Animation Essays",
+      "baseline_rank": 5,
+      "baseline_score": 7.42,
+      "ranks": {
+        "baseline": 5,
+        "equal_weights": 7,
+        "empirical_only": 3,
+        "revenue_and_safety_heavy": 12,
+        "zero_sub_fast_ypp": 4
+      },
+      "scores": {
+        "baseline": 7.42,
+        "equal_weights": 7.12,
+        "empirical_only": 8.13,
+        "revenue_and_safety_heavy": 6.91,
+        "zero_sub_fast_ypp": 7.6
+      },
+      "min_rank": 3,
+      "max_rank": 12,
+      "rank_spread": 9
+    },
+    {
+      "slug": "internet-culture-docs",
+      "name": "Internet Culture & Creator Documentaries",
+      "baseline_rank": 6,
+      "baseline_score": 7.3,
+      "ranks": {
+        "baseline": 6,
+        "equal_weights": 6,
+        "empirical_only": 6,
+        "revenue_and_safety_heavy": 7,
+        "zero_sub_fast_ypp": 8
+      },
+      "scores": {
+        "baseline": 7.3,
+        "equal_weights": 7.16,
+        "empirical_only": 7.35,
+        "revenue_and_safety_heavy": 7.14,
+        "zero_sub_fast_ypp": 7.05
+      },
+      "min_rank": 6,
+      "max_rank": 8,
+      "rank_spread": 2
+    },
+    {
+      "slug": "science-physics-simulations",
+      "name": "Visual Science & Physics Simulations",
+      "baseline_rank": 7,
+      "baseline_score": 7.12,
+      "ranks": {
+        "baseline": 7,
+        "equal_weights": 5,
+        "empirical_only": 8,
+        "revenue_and_safety_heavy": 5,
+        "zero_sub_fast_ypp": 6
+      },
+      "scores": {
+        "baseline": 7.12,
+        "equal_weights": 7.28,
+        "empirical_only": 6.84,
+        "revenue_and_safety_heavy": 7.28,
+        "zero_sub_fast_ypp": 7.14
+      },
+      "min_rank": 5,
+      "max_rank": 8,
+      "rank_spread": 3
+    },
+    {
+      "slug": "ai-agent-experiments",
+      "name": "Autonomous AI Agent & Simulated World Experiments",
+      "baseline_rank": 8,
+      "baseline_score": 6.92,
+      "ranks": {
+        "baseline": 8,
+        "equal_weights": 9,
+        "empirical_only": 11,
+        "revenue_and_safety_heavy": 6,
+        "zero_sub_fast_ypp": 10
+      },
+      "scores": {
+        "baseline": 6.92,
+        "equal_weights": 7.0,
+        "empirical_only": 6.22,
+        "revenue_and_safety_heavy": 7.23,
+        "zero_sub_fast_ypp": 6.53
+      },
+      "min_rank": 6,
+      "max_rank": 11,
+      "rank_spread": 5
+    },
+    {
+      "slug": "animated-storytelling",
+      "name": "Stylized Animated Storytelling & Tales",
+      "baseline_rank": 9,
+      "baseline_score": 6.89,
+      "ranks": {
+        "baseline": 9,
+        "equal_weights": 8,
+        "empirical_only": 9,
+        "revenue_and_safety_heavy": 11,
+        "zero_sub_fast_ypp": 9
+      },
+      "scores": {
+        "baseline": 6.89,
+        "equal_weights": 7.11,
+        "empirical_only": 6.83,
+        "revenue_and_safety_heavy": 6.95,
+        "zero_sub_fast_ypp": 6.61
+      },
+      "min_rank": 8,
+      "max_rank": 11,
+      "rank_spread": 3
+    },
+    {
+      "slug": "visual-facts-scale-shorts",
+      "name": "3D Scale Comparisons & Visual Facts",
+      "baseline_rank": 10,
+      "baseline_score": 6.76,
+      "ranks": {
+        "baseline": 10,
+        "equal_weights": 10,
+        "empirical_only": 7,
+        "revenue_and_safety_heavy": 16,
+        "zero_sub_fast_ypp": 7
+      },
+      "scores": {
+        "baseline": 6.76,
+        "equal_weights": 6.98,
+        "empirical_only": 7.11,
+        "revenue_and_safety_heavy": 6.53,
+        "zero_sub_fast_ypp": 7.06
+      },
+      "min_rank": 7,
+      "max_rank": 16,
+      "rank_spread": 9
+    },
+    {
+      "slug": "ai-tech-workflows",
+      "name": "Practical AI Workflows & Tech Breakdowns",
+      "baseline_rank": 11,
+      "baseline_score": 6.67,
+      "ranks": {
+        "baseline": 11,
+        "equal_weights": 13,
+        "empirical_only": 13,
+        "revenue_and_safety_heavy": 8,
+        "zero_sub_fast_ypp": 13
+      },
+      "scores": {
+        "baseline": 6.67,
+        "equal_weights": 6.77,
+        "empirical_only": 5.61,
+        "revenue_and_safety_heavy": 7.11,
+        "zero_sub_fast_ypp": 6.13
+      },
+      "min_rank": 8,
+      "max_rank": 13,
+      "rank_spread": 5
+    },
+    {
+      "slug": "architecture-megaprojects",
+      "name": "Architecture, Urbanism & Megaprojects",
+      "baseline_rank": 12,
+      "baseline_score": 6.64,
+      "ranks": {
+        "baseline": 12,
+        "equal_weights": 11,
+        "empirical_only": 12,
+        "revenue_and_safety_heavy": 9,
+        "zero_sub_fast_ypp": 11
+      },
+      "scores": {
+        "baseline": 6.64,
+        "equal_weights": 6.94,
+        "empirical_only": 5.79,
+        "revenue_and_safety_heavy": 7.07,
+        "zero_sub_fast_ypp": 6.17
+      },
+      "min_rank": 9,
+      "max_rank": 12,
+      "rank_spread": 3
+    },
+    {
+      "slug": "3d-engineering-explainers",
+      "name": "3D Engineering & Industrial Explainers",
+      "baseline_rank": 13,
+      "baseline_score": 6.47,
+      "ranks": {
+        "baseline": 13,
+        "equal_weights": 12,
+        "empirical_only": 15,
+        "revenue_and_safety_heavy": 10,
+        "zero_sub_fast_ypp": 14
+      },
+      "scores": {
+        "baseline": 6.47,
+        "equal_weights": 6.9,
+        "empirical_only": 5.38,
+        "revenue_and_safety_heavy": 7.05,
+        "zero_sub_fast_ypp": 5.97
+      },
+      "min_rank": 10,
+      "max_rank": 15,
+      "rank_spread": 5
+    },
+    {
+      "slug": "gaming-essays-challenges",
+      "name": "Gaming Documentaries & Deep Mechanics Essays",
+      "baseline_rank": 14,
+      "baseline_score": 6.41,
+      "ranks": {
+        "baseline": 14,
+        "equal_weights": 15,
+        "empirical_only": 10,
+        "revenue_and_safety_heavy": 21,
+        "zero_sub_fast_ypp": 12
+      },
+      "scores": {
+        "baseline": 6.41,
+        "equal_weights": 6.65,
+        "empirical_only": 6.31,
+        "revenue_and_safety_heavy": 6.32,
+        "zero_sub_fast_ypp": 6.16
+      },
+      "min_rank": 10,
+      "max_rank": 21,
+      "rank_spread": 11
+    },
+    {
+      "slug": "medical-3d-anatomy",
+      "name": "3D Medical, Anatomy & Pathophysiology Animations",
+      "baseline_rank": 15,
+      "baseline_score": 6.41,
+      "ranks": {
+        "baseline": 15,
+        "equal_weights": 14,
+        "empirical_only": 14,
+        "revenue_and_safety_heavy": 13,
+        "zero_sub_fast_ypp": 15
+      },
+      "scores": {
+        "baseline": 6.41,
+        "equal_weights": 6.68,
+        "empirical_only": 5.59,
+        "revenue_and_safety_heavy": 6.85,
+        "zero_sub_fast_ypp": 5.86
+      },
+      "min_rank": 13,
+      "max_rank": 15,
+      "rank_spread": 2
+    },
+    {
+      "slug": "evergreen-news-explainers",
+      "name": "Evergreen News-Hook & Macro Explainers",
+      "baseline_rank": 16,
+      "baseline_score": 6.26,
+      "ranks": {
+        "baseline": 16,
+        "equal_weights": 16,
+        "empirical_only": 16,
+        "revenue_and_safety_heavy": 14,
+        "zero_sub_fast_ypp": 16
+      },
+      "scores": {
+        "baseline": 6.26,
+        "equal_weights": 6.46,
+        "empirical_only": 5.22,
+        "revenue_and_safety_heavy": 6.74,
+        "zero_sub_fast_ypp": 5.79
+      },
+      "min_rank": 14,
+      "max_rank": 16,
+      "rank_spread": 2
+    },
+    {
+      "slug": "disasters-mysteries-3d",
+      "name": "3D Disaster Reconstructions & Mysteries",
+      "baseline_rank": 17,
+      "baseline_score": 5.93,
+      "ranks": {
+        "baseline": 17,
+        "equal_weights": 20,
+        "empirical_only": 17,
+        "revenue_and_safety_heavy": 20,
+        "zero_sub_fast_ypp": 17
+      },
+      "scores": {
+        "baseline": 5.93,
+        "equal_weights": 6.23,
+        "empirical_only": 5.21,
+        "revenue_and_safety_heavy": 6.35,
+        "zero_sub_fast_ypp": 5.62
+      },
+      "min_rank": 17,
+      "max_rank": 20,
+      "rank_spread": 3
+    },
+    {
+      "slug": "psychology-behavior-essays",
+      "name": "Psychology & Human Behavior Essays",
+      "baseline_rank": 18,
+      "baseline_score": 5.92,
+      "ranks": {
+        "baseline": 18,
+        "equal_weights": 17,
+        "empirical_only": 18,
+        "revenue_and_safety_heavy": 19,
+        "zero_sub_fast_ypp": 18
+      },
+      "scores": {
+        "baseline": 5.92,
+        "equal_weights": 6.37,
+        "empirical_only": 4.82,
+        "revenue_and_safety_heavy": 6.4,
+        "zero_sub_fast_ypp": 5.45
+      },
+      "min_rank": 17,
+      "max_rank": 19,
+      "rank_spread": 2
+    },
+    {
+      "slug": "geography-geopolitics-maps",
+      "name": "Animated Map Geography & Geopolitics",
+      "baseline_rank": 19,
+      "baseline_score": 5.81,
+      "ranks": {
+        "baseline": 19,
+        "equal_weights": 19,
+        "empirical_only": 19,
+        "revenue_and_safety_heavy": 18,
+        "zero_sub_fast_ypp": 19
+      },
+      "scores": {
+        "baseline": 5.81,
+        "equal_weights": 6.36,
+        "empirical_only": 4.46,
+        "revenue_and_safety_heavy": 6.49,
+        "zero_sub_fast_ypp": 5.31
+      },
+      "min_rank": 18,
+      "max_rank": 19,
+      "rank_spread": 1
+    },
+    {
+      "slug": "visual-math-cs-education",
+      "name": "Visual Math, Algorithms & CS Education",
+      "baseline_rank": 20,
+      "baseline_score": 5.78,
+      "ranks": {
+        "baseline": 20,
+        "equal_weights": 18,
+        "empirical_only": 20,
+        "revenue_and_safety_heavy": 17,
+        "zero_sub_fast_ypp": 20
+      },
+      "scores": {
+        "baseline": 5.78,
+        "equal_weights": 6.37,
+        "empirical_only": 4.39,
+        "revenue_and_safety_heavy": 6.51,
+        "zero_sub_fast_ypp": 5.25
+      },
+      "min_rank": 17,
+      "max_rank": 20,
+      "rank_spread": 3
+    },
+    {
+      "slug": "business-finance-breakdowns",
+      "name": "Business, Corporate & Finance Breakdowns",
+      "baseline_rank": 21,
+      "baseline_score": 5.71,
+      "ranks": {
+        "baseline": 21,
+        "equal_weights": 21,
+        "empirical_only": 21,
+        "revenue_and_safety_heavy": 15,
+        "zero_sub_fast_ypp": 21
+      },
+      "scores": {
+        "baseline": 5.71,
+        "equal_weights": 6.13,
+        "empirical_only": 4.08,
+        "revenue_and_safety_heavy": 6.53,
+        "zero_sub_fast_ypp": 5.04
+      },
+      "min_rank": 15,
+      "max_rank": 21,
+      "rank_spread": 6
+    },
+    {
+      "slug": "cybersecurity-forensics",
+      "name": "Cybersecurity, Hacking & Digital Forensics",
+      "baseline_rank": 22,
+      "baseline_score": 4.88,
+      "ranks": {
+        "baseline": 22,
+        "equal_weights": 23,
+        "empirical_only": 23,
+        "revenue_and_safety_heavy": 22,
+        "zero_sub_fast_ypp": 23
+      },
+      "scores": {
+        "baseline": 4.88,
+        "equal_weights": 5.23,
+        "empirical_only": 3.11,
+        "revenue_and_safety_heavy": 5.72,
+        "zero_sub_fast_ypp": 4.12
+      },
+      "min_rank": 22,
+      "max_rank": 23,
+      "rank_spread": 1
+    },
+    {
+      "slug": "military-aerospace-3d",
+      "name": "Aerospace, Naval & Defense 3D Cutaways",
+      "baseline_rank": 23,
+      "baseline_score": 4.85,
+      "ranks": {
+        "baseline": 23,
+        "equal_weights": 22,
+        "empirical_only": 22,
+        "revenue_and_safety_heavy": 23,
+        "zero_sub_fast_ypp": 22
+      },
+      "scores": {
+        "baseline": 4.85,
+        "equal_weights": 5.25,
+        "empirical_only": 3.35,
+        "revenue_and_safety_heavy": 5.58,
+        "zero_sub_fast_ypp": 4.21
+      },
+      "min_rank": 22,
+      "max_rank": 23,
+      "rank_spread": 1
+    }
+  ]
+}

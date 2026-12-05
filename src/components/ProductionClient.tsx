@@ -24,7 +24,8 @@ interface ProdModel {
     visual_production: number;
     editing: number;
     thumbnail: number;
-    qc: number;
+    revisions_qc: number;
+    publishing: number;
   };
   total_hours_per_video: number;
   weekly_output_capacity: string;
@@ -48,7 +49,9 @@ export function ProductionClient({ models }: { models: ProdModel[] }) {
     Voice: m.stages_hours.voice_recording,
     Visuals: m.stages_hours.visual_production,
     Editing: m.stages_hours.editing,
-    ThumbQC: m.stages_hours.thumbnail + m.stages_hours.qc,
+    Thumb: m.stages_hours.thumbnail,
+    RevisionsQC: m.stages_hours.revisions_qc,
+    Publish: m.stages_hours.publishing,
   }));
 
   return (
@@ -57,24 +60,24 @@ export function ProductionClient({ models }: { models: ProdModel[] }) {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
         <div className="bg-[#111113] border border-[#27272A] rounded p-3.5">
           <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#A1A1AA]">
-            <Clock className="w-3.5 h-3.5 text-blue-400" /> Available Production Capacity
+            <Clock className="w-3.5 h-3.5 text-blue-400" /> Audited Production Capacity
           </div>
           <div className="mt-1 text-lg font-mono font-semibold tabular-nums text-[#FAFAFA]">21–28 hrs / week</div>
-          <div className="text-[11px] text-[#71717A]">3–4 hours daily sustained solo workflow</div>
+          <div className="text-[11px] text-[#71717A]">Includes all 8 stages: Research → Publishing (1.5–2.0 LF/wk on core)</div>
         </div>
         <div className="bg-[#111113] border border-[#27272A] rounded p-3.5">
           <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#A1A1AA]">
             <DollarSign className="w-3.5 h-3.5 text-blue-400" /> Per-Video Budget Ceiling
           </div>
           <div className="mt-1 text-lg font-mono font-semibold tabular-nums text-[#FAFAFA]">&lt;= $25.00 / video</div>
-          <div className="text-[11px] text-[#71717A]">All 7 models fit within $3–$24 using Blender/Remotion/Three.js</div>
+          <div className="text-[11px] text-[#71717A]">Survival/Paleo/Monte Carlo run $3–$10/vid; Animated Storytelling hits $24/$25</div>
         </div>
         <div className="bg-[#111113] border border-[#27272A] rounded p-3.5">
           <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#A1A1AA]">
             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" /> Core Unfair Advantage
           </div>
           <div className="mt-1 text-sm font-semibold text-[#FAFAFA]">Blender + Three.js + Remotion + Own Voice</div>
-          <div className="text-[11px] text-[#71717A]">Eliminates $500+ outsourced animation cost & YPP reused-content risk</div>
+          <div className="text-[11px] text-[#71717A]">Eliminates $500+ outsourced animation cost &amp; YPP reused-content risk</div>
         </div>
       </div>
 
@@ -82,8 +85,8 @@ export function ProductionClient({ models }: { models: ProdModel[] }) {
       <div className="bg-[#111113] border border-[#27272A] rounded p-4">
         <div className="flex items-center justify-between mb-3">
           <div>
-            <h2 className="text-sm font-semibold text-[#FAFAFA]">Estimated Production Hours per Long-Form Video by Stage</h2>
-            <p className="text-[11px] text-[#71717A]">Assumes stylized modular assets (not photorealistic CGI) and own English voiceover</p>
+            <h2 className="text-sm font-semibold text-[#FAFAFA]">8-Stage Production Hours per Long-Form Episode</h2>
+            <p className="text-[11px] text-[#71717A]">Accounts for revisions, QC, and publishing overhead alongside Blender/Remotion visuals</p>
           </div>
           <ProvenanceBadge type="estimate" />
         </div>
@@ -100,7 +103,9 @@ export function ProductionClient({ models }: { models: ProdModel[] }) {
               <Bar dataKey="Voice" stackId="a" fill="#10B981" />
               <Bar dataKey="Visuals" stackId="a" fill="#3B82F6" />
               <Bar dataKey="Editing" stackId="a" fill="#60A5FA" />
-              <Bar dataKey="ThumbQC" stackId="a" fill="#F59E0B" name="Thumb & QC" />
+              <Bar dataKey="Thumb" stackId="a" fill="#F59E0B" />
+              <Bar dataKey="RevisionsQC" stackId="a" fill="#F97316" name="Rev/QC" />
+              <Bar dataKey="Publish" stackId="a" fill="#8B5CF6" />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -118,10 +123,12 @@ export function ProductionClient({ models }: { models: ProdModel[] }) {
                 <th className="py-2.5 px-2 text-right">Voice</th>
                 <th className="py-2.5 px-2 text-right">Visuals</th>
                 <th className="py-2.5 px-2 text-right">Edit</th>
-                <th className="py-2.5 px-2 text-right">Thm+QC</th>
+                <th className="py-2.5 px-2 text-right">Thumb</th>
+                <th className="py-2.5 px-2 text-right">Rev/QC</th>
+                <th className="py-2.5 px-2 text-right">Pub</th>
                 <th className="py-2.5 px-3 text-right">Total</th>
-                <th className="py-2.5 px-3 text-right">Est. Cost</th>
-                <th className="py-2.5 px-3">Weekly Capacity</th>
+                <th className="py-2.5 px-3 text-right">Cost</th>
+                <th className="py-2.5 px-3">Sustained Capacity (21–28h/wk)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#27272A]">
@@ -129,14 +136,16 @@ export function ProductionClient({ models }: { models: ProdModel[] }) {
                 <tr key={m.niche_slug} className="hover:bg-[#18181B]">
                   <td className="py-2.5 px-3 font-medium text-[#FAFAFA]">
                     <div>{m.niche_name}</div>
-                    <div className="text-[11px] text-[#71717A]">Difficulty: {m.technical_difficulty} · Scale: {m.scalability_rating}</div>
+                    <div className="text-[11px] text-[#71717A]">{m.technical_difficulty} · Scale {m.scalability_rating}</div>
                   </td>
                   <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.research}h</td>
                   <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.scripting}h</td>
                   <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.voice_recording}h</td>
                   <td className="py-2.5 px-2 text-right font-mono font-medium tabular-nums text-blue-400">{m.stages_hours.visual_production}h</td>
                   <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.editing}h</td>
-                  <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.thumbnail + m.stages_hours.qc}h</td>
+                  <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.thumbnail}h</td>
+                  <td className="py-2.5 px-2 text-right font-mono tabular-nums text-amber-400">{m.stages_hours.revisions_qc}h</td>
+                  <td className="py-2.5 px-2 text-right font-mono tabular-nums text-[#A1A1AA]">{m.stages_hours.publishing}h</td>
                   <td className="py-2.5 px-3 text-right font-mono font-semibold tabular-nums text-[#FAFAFA]">{m.total_hours_per_video}h</td>
                   <td className="py-2.5 px-3 text-right font-mono tabular-nums text-[#FAFAFA]">${m.estimated_cost_per_video_usd.toFixed(0)}</td>
                   <td className="py-2.5 px-3 text-[#A1A1AA]">{m.weekly_output_capacity}</td>

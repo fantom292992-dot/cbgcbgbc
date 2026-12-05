@@ -13,8 +13,18 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
-import { ExternalLink, ShieldAlert, ShieldCheck } from "lucide-react";
+import { AlertTriangle, ExternalLink, ShieldAlert, ShieldCheck } from "lucide-react";
 import { ProvenanceBadge } from "./ProvenanceBadge";
+
+interface ScenarioResult {
+  assumptions: string;
+  tier1_month: number | null;
+  tier2_month: number | null;
+  watch_4k_month?: number | null;
+  subs_1k_month?: number | null;
+  binding_bottleneck?: string;
+  trajectory: Array<{ month: number; cumulative_watch_hours: number; cumulative_subs: number }>;
+}
 
 interface MonetizationNiche {
   niche_slug: string;
@@ -25,6 +35,7 @@ interface MonetizationNiche {
     long_form_moderate: number;
     long_form_optimistic: number;
     shorts_moderate: number;
+    source_basis?: string;
   };
   revenue_scenarios_at_scale: {
     conservative_monthly_usd: number;
@@ -37,9 +48,9 @@ interface MonetizationNiche {
   safety_remediation: string[];
   ypp_scenarios: {
     format_modeled: string;
-    pessimistic: { assumptions: string; tier1_month: number | null; tier2_month: number | null; trajectory: Array<{ month: number; cumulative_watch_hours: number; cumulative_subs: number }> };
-    realistic: { assumptions: string; tier1_month: number | null; tier2_month: number | null; trajectory: Array<{ month: number; cumulative_watch_hours: number; cumulative_subs: number }> };
-    optimistic: { assumptions: string; tier1_month: number | null; tier2_month: number | null; trajectory: Array<{ month: number; cumulative_watch_hours: number; cumulative_subs: number }> };
+    pessimistic: ScenarioResult;
+    realistic: ScenarioResult;
+    optimistic: ScenarioResult;
   };
 }
 
@@ -49,7 +60,7 @@ export function MonetizationClient({
   niches,
 }: {
   policies: Record<string, unknown>;
-  shortsComparison: { summary: string };
+  shortsComparison: { summary: string; policy_disclaimer?: string };
   niches: MonetizationNiche[];
 }) {
   const [selectedSlug, setSelectedSlug] = useState(niches[0]?.niche_slug || "");
@@ -77,6 +88,17 @@ export function MonetizationClient({
 
   return (
     <div className="space-y-5">
+      {/* Non-Guarantee & Uncertain Estimate Banner */}
+      <div className="bg-amber-500/10 border border-amber-500/30 rounded p-3.5 text-xs text-amber-200 flex items-start gap-2.5">
+        <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+        <div className="space-y-1">
+          <div className="font-semibold text-amber-300">Audit Disclosure: Uncertain RPM Estimates &amp; No YPP Guarantees</div>
+          <p className="text-[#E4E4E7] leading-relaxed">
+            {shortsComparison.policy_disclaimer || "No YPP timeline is guaranteed and no format is automatically approved—every channel undergoes manual policy review. Real creator RPMs are private Studio metrics."}
+          </p>
+        </div>
+      </div>
+
       {/* Official YPP Rules & Under-18 AdSense */}
       <div className="bg-[#111113] border border-[#27272A] rounded p-4 space-y-4">
         <div className="flex items-center justify-between">
@@ -98,7 +120,7 @@ export function MonetizationClient({
                   </a>
                 </div>
                 <div className="font-mono text-[11px] text-[#A1A1AA]">
-                  Subs: <strong className="text-[#FAFAFA]">{t.subscribers.toLocaleString("en-US")}</strong> · Long-Form: <strong className="text-[#FAFAFA]">{t.watch_hours_365d.toLocaleString("en-US")} hrs / 365d</strong> OR Shorts: <strong className="text-[#FAFAFA]">{(t.or_shorts_views_90d / 1_000_000).toFixed(0)}M views / 90d</strong>
+                  Subs: <strong className="text-[#FAFAFA]">{t.subscribers.toLocaleString("en-US")}</strong> · Long-Form: <strong className="text-[#FAFAFA]">{t.watch_hours_365d.toLocaleString("en-US")} hrs / 365d</strong> OR Shorts: <strong className="text-[#FAFAFA]">{(t.or_shorts_views_90d / 1_000_000).toFixed(0)}M rolling 90d views</strong>
                 </div>
                 <div className="text-[11px] text-[#A1A1AA]">
                   Ad Revenue Sharing: <strong className="text-[#FAFAFA]">{t.includes_ad_revenue ? "YES (55% Watch Page / 45% Shorts Pool)" : "NO (Fan Funding & Shopping only)"}</strong>
@@ -125,7 +147,7 @@ export function MonetizationClient({
         )}
 
         <div className="p-3 bg-blue-500/10 border border-blue-500/30 rounded text-xs text-[#E4E4E7]">
-          <strong className="text-blue-400">Shorts vs Long-Form Math:</strong> {shortsComparison.summary}
+          <strong className="text-blue-400">Calibrated YPP Bottleneck Math:</strong> {shortsComparison.summary}
         </div>
       </div>
 
@@ -133,10 +155,10 @@ export function MonetizationClient({
       <div className="bg-[#111113] border border-[#27272A] rounded p-4">
         <div className="flex items-center justify-between mb-3">
           <div>
-            <h2 className="text-sm font-semibold text-[#FAFAFA]">Tier-1 (US/UK/CA/AU) Long-Form RPM Estimates by Niche (USD)</h2>
-            <p className="text-[11px] text-[#71717A]">Conservative, Moderate, and Optimistic modeled scenarios; private creator RPMs are not publicly observable.</p>
+            <h2 className="text-sm font-semibold text-[#FAFAFA]">Tier-1 Long-Form RPM Scenarios (Uncertain Industry Estimates, USD)</h2>
+            <p className="text-[11px] text-[#71717A]">Bounded from secondary creator benchmarks (AIR Media-Tech); private YouTube Studio RPMs are unobservable externally.</p>
           </div>
-          <ProvenanceBadge type="estimate" />
+          <ProvenanceBadge type="estimate" label="Uncertain Estimate" />
         </div>
         <div className="h-[260px] w-full">
           <ResponsiveContainer width="100%" height="100%">
@@ -157,7 +179,7 @@ export function MonetizationClient({
       {/* Interactive Niche Selector: Time-to-YPP & 10-Factor Safety */}
       <div className="bg-[#111113] border border-[#27272A] rounded p-4 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-sm font-semibold text-[#FAFAFA]">Time-to-YPP Trajectory & 10-Factor Safety Audit</h2>
+          <h2 className="text-sm font-semibold text-[#FAFAFA]">Calibrated Time-to-YPP Trajectory & 10-Factor Policy Audit</h2>
           <div className="flex flex-wrap gap-1.5">
             {niches.map((n) => (
               <button
@@ -180,7 +202,7 @@ export function MonetizationClient({
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-semibold text-[#FAFAFA]">
-                  12-Month Watch-Hour Scenarios vs 4,000-Hr Tier 2 Gate ({active.ypp_scenarios.format_modeled})
+                  12-Month Watch Hours vs 4,000h Gate ({active.ypp_scenarios.format_modeled})
                 </span>
                 <ProvenanceBadge type="estimate" />
               </div>
@@ -195,27 +217,41 @@ export function MonetizationClient({
                     <Line type="monotone" dataKey="Optimistic" stroke="#10B981" strokeWidth={2} dot={false} />
                     <Line type="monotone" dataKey="Realistic" stroke="#3B82F6" strokeWidth={2.5} />
                     <Line type="monotone" dataKey="Pessimistic" stroke="#71717A" strokeWidth={2} dot={false} />
-                    <Line type="monotone" dataKey="Threshold" stroke="#EF4444" strokeDasharray="4 4" dot={false} name="4,000h YPP Gate" />
+                    <Line type="monotone" dataKey="Threshold" stroke="#EF4444" strokeDasharray="4 4" dot={false} name="4,000h Gate" />
                   </LineChart>
                 </ResponsiveContainer>
               </div>
               <div className="grid grid-cols-3 gap-2 text-[11px]">
-                <div className="p-2 bg-[#18181B] border border-[#27272A] rounded">
+                <div className="p-2 bg-[#18181B] border border-[#27272A] rounded space-y-0.5">
                   <div className="font-semibold text-emerald-400">Optimistic</div>
-                  <div className="font-mono text-[#FAFAFA]">Tier 2: M{active.ypp_scenarios.optimistic.tier2_month ?? ">12"}</div>
-                  <div className="text-[#71717A] mt-0.5">{active.ypp_scenarios.optimistic.assumptions}</div>
+                  <div className="font-mono text-[#FAFAFA]">Full YPP: M{active.ypp_scenarios.optimistic.tier2_month ?? ">12"}</div>
+                  <div className="font-mono text-[10px] text-[#71717A]">
+                    4k hrs: M{active.ypp_scenarios.optimistic.watch_4k_month ?? ">12"} · 1k subs: M{active.ypp_scenarios.optimistic.subs_1k_month ?? ">12"}
+                  </div>
+                  <div className="text-[#71717A]">{active.ypp_scenarios.optimistic.assumptions}</div>
                 </div>
-                <div className="p-2 bg-blue-500/10 border border-blue-500/30 rounded">
+                <div className="p-2 bg-blue-500/10 border border-blue-500/30 rounded space-y-0.5">
                   <div className="font-semibold text-blue-400">Realistic</div>
-                  <div className="font-mono text-[#FAFAFA]">Tier 2: M{active.ypp_scenarios.realistic.tier2_month ?? ">12"}</div>
-                  <div className="text-[#A1A1AA] mt-0.5">{active.ypp_scenarios.realistic.assumptions}</div>
+                  <div className="font-mono text-[#FAFAFA]">Full YPP: M{active.ypp_scenarios.realistic.tier2_month ?? ">12"}</div>
+                  <div className="font-mono text-[10px] text-blue-300">
+                    4k hrs: M{active.ypp_scenarios.realistic.watch_4k_month ?? ">12"} · 1k subs: M{active.ypp_scenarios.realistic.subs_1k_month ?? ">12"}
+                  </div>
+                  <div className="text-[#A1A1AA]">{active.ypp_scenarios.realistic.assumptions}</div>
                 </div>
-                <div className="p-2 bg-[#18181B] border border-[#27272A] rounded">
+                <div className="p-2 bg-[#18181B] border border-[#27272A] rounded space-y-0.5">
                   <div className="font-semibold text-[#A1A1AA]">Pessimistic</div>
-                  <div className="font-mono text-[#FAFAFA]">Tier 2: M{active.ypp_scenarios.pessimistic.tier2_month ?? ">12"}</div>
-                  <div className="text-[#71717A] mt-0.5">{active.ypp_scenarios.pessimistic.assumptions}</div>
+                  <div className="font-mono text-[#FAFAFA]">Full YPP: M{active.ypp_scenarios.pessimistic.tier2_month ?? ">12"}</div>
+                  <div className="font-mono text-[10px] text-[#71717A]">
+                    4k hrs: M{active.ypp_scenarios.pessimistic.watch_4k_month ?? ">12"} · 1k subs: M{active.ypp_scenarios.pessimistic.subs_1k_month ?? ">12"}
+                  </div>
+                  <div className="text-[#71717A]">{active.ypp_scenarios.pessimistic.assumptions}</div>
                 </div>
               </div>
+              {active.ypp_scenarios.realistic.binding_bottleneck && (
+                <div className="text-[11px] font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded px-2.5 py-1.5">
+                  Binding YPP Gate (Realistic): {active.ypp_scenarios.realistic.binding_bottleneck}
+                </div>
+              )}
             </div>
 
             <div className="space-y-3">
@@ -223,13 +259,18 @@ export function MonetizationClient({
                 <div className="flex items-center gap-1.5">
                   {active.safety_score >= 8 ? <ShieldCheck className="w-4 h-4 text-emerald-400" /> : <ShieldAlert className="w-4 h-4 text-amber-400" />}
                   <span className="text-xs font-semibold text-[#FAFAFA]">
-                    Monetization Safety Score: {active.safety_score.toFixed(1)} / 10
+                    Policy Safety Score: {active.safety_score.toFixed(1)} / 10
                   </span>
                 </div>
                 <span className="text-[11px] font-mono text-[#A1A1AA]">
-                  Est. Monthly @ Scale (Mod): ${active.revenue_scenarios_at_scale.moderate_monthly_usd.toLocaleString("en-US")}
+                  Uncertain Mod @ Scale: ${active.revenue_scenarios_at_scale.moderate_monthly_usd.toLocaleString("en-US")}/mo
                 </span>
               </div>
+              {active.rpm_estimates_usd.source_basis && (
+                <div className="text-[11px] text-[#71717A] bg-[#18181B] border border-[#27272A] rounded p-2">
+                  {active.rpm_estimates_usd.source_basis}
+                </div>
+              )}
               <div className="border border-[#27272A] rounded divide-y divide-[#27272A] text-xs bg-[#18181B]">
                 {Object.entries(active.safety_factors).map(([k, val]) => (
                   <div key={k} className="px-3 py-1.5 flex justify-between gap-4">

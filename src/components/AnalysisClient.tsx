@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { ExternalLink, Layers, Sparkles } from "lucide-react";
+import { AlertTriangle, ExternalLink, Layers, Sparkles } from "lucide-react";
 import { fmtDuration, fmtNum } from "@/lib/format";
 import { ProvenanceBadge } from "./ProvenanceBadge";
 
@@ -21,6 +21,9 @@ export interface DeepAnalysisItem {
   vidiq_engagement_pct: string | null;
   vidiq_seo_score: string | null;
   is_flagship: boolean;
+  is_metadata_visual_only?: boolean;
+  analysis_depth_label?: string;
+  niche_audit_flag?: string | null;
   inspection_method: string;
   transcript_status: string;
   word_count: number | null;
@@ -72,22 +75,29 @@ export interface DeepAnalysisItem {
 }
 
 const NICHE_LABELS: Record<string, string> = {
-  "extreme-survival-scenarios": "1. Extreme Survival Scenarios",
-  "prehistoric-paleo-3d": "2. Prehistoric & Paleo 3D",
-  "animated-storytelling": "3. Animated Storytelling",
-  "history-visual-docs": "4. History Visual Docs",
-  "internet-culture-docs": "5. Internet Culture Docs",
-  "3d-engineering-explainers": "Benchmark: 3D Engineering (#1 LT Rev)",
-  "monte-carlo-simulations": "Benchmark: Computational Sims",
+  "extreme-survival-scenarios": "1. Extreme Survival (#1)",
+  "prehistoric-paleo-3d": "2. Prehistoric & Paleo 3D (#2)",
+  "history-visual-docs": "3. History Visual Docs (#3)",
+  "monte-carlo-simulations": "4. Monte Carlo Sims (#4)",
+  "internet-culture-docs": "5. Internet Culture (#6)",
+  "animated-storytelling": "Animated Storytelling (#9 Post-Audit)",
+  "3d-engineering-explainers": "3D Engineering (#1 LT Rev)",
 };
 
 export function AnalysisClient({ analyses }: { analyses: DeepAnalysisItem[] }) {
   const nicheSlugs = Object.keys(NICHE_LABELS).filter((s) => analyses.some((a) => a.niche_slug === s));
   const [activeNiche, setActiveNiche] = useState(nicheSlugs[0] || "extreme-survival-scenarios");
+  const [depthFilter, setDepthFilter] = useState<"all" | "transcript" | "visual_only">("all");
 
   const nicheVideos = useMemo(
-    () => analyses.filter((a) => a.niche_slug === activeNiche),
-    [analyses, activeNiche]
+    () =>
+      analyses.filter((a) => {
+        if (a.niche_slug !== activeNiche) return false;
+        if (depthFilter === "transcript" && a.transcript_status !== "available") return false;
+        if (depthFilter === "visual_only" && a.transcript_status === "available") return false;
+        return true;
+      }),
+    [analyses, activeNiche, depthFilter]
   );
   const [selectedId, setSelectedId] = useState<string>(nicheVideos[0]?.video_id || "");
 
@@ -96,27 +106,56 @@ export function AnalysisClient({ analyses }: { analyses: DeepAnalysisItem[] }) {
     [nicheVideos, selectedId]
   );
 
+  const totalWithTranscript = analyses.filter((a) => a.transcript_status === "available").length;
+  const totalVisualOnly = analyses.length - totalWithTranscript;
+
   return (
     <div className="space-y-4">
-      {/* Niche Selector Tabs */}
-      <div className="bg-[#111113] border border-[#27272A] rounded p-3 flex flex-wrap gap-1.5">
-        {nicheSlugs.map((slug) => (
-          <button
-            key={slug}
-            onClick={() => {
-              setActiveNiche(slug);
-              const first = analyses.find((a) => a.niche_slug === slug);
-              if (first) setSelectedId(first.video_id);
-            }}
-            className={`px-3 py-1.5 text-xs font-medium rounded border transition-colors ${
-              activeNiche === slug
-                ? "bg-blue-600 text-white border-blue-500"
-                : "bg-[#18181B] text-[#A1A1AA] border-[#27272A] hover:bg-[#27272A] hover:text-[#FAFAFA]"
-            }`}
-          >
-            {NICHE_LABELS[slug]}
-          </button>
-        ))}
+      {/* Niche Selector & Transcript Depth Filter */}
+      <div className="bg-[#111113] border border-[#27272A] rounded p-3 space-y-2.5">
+        <div className="flex flex-wrap gap-1.5">
+          {nicheSlugs.map((slug) => (
+            <button
+              key={slug}
+              onClick={() => {
+                setActiveNiche(slug);
+                const first = analyses.find((a) => a.niche_slug === slug);
+                if (first) setSelectedId(first.video_id);
+              }}
+              className={`px-3 py-1.5 text-xs font-medium rounded border transition-colors ${
+                activeNiche === slug
+                  ? "bg-blue-600 text-white border-blue-500"
+                  : "bg-[#18181B] text-[#A1A1AA] border-[#27272A] hover:bg-[#27272A] hover:text-[#FAFAFA]"
+              }`}
+            >
+              {NICHE_LABELS[slug]}
+            </button>
+          ))}
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#27272A] text-xs">
+          <div className="flex flex-wrap gap-1.5">
+            {[
+              { key: "all", label: `All (${analyses.length})` },
+              { key: "transcript", label: `With Transcript (${totalWithTranscript})` },
+              { key: "visual_only", label: `Metadata & Visual Only — No Transcript (${totalVisualOnly})` },
+            ].map((f) => (
+              <button
+                key={f.key}
+                onClick={() => setDepthFilter(f.key as typeof depthFilter)}
+                className={`px-2.5 py-1 text-[11px] rounded border ${
+                  depthFilter === f.key
+                    ? "bg-amber-500/15 text-amber-300 border-amber-500/40"
+                    : "bg-[#18181B] text-[#A1A1AA] border-[#27272A] hover:text-[#FAFAFA]"
+                }`}
+              >
+                {f.label}
+              </button>
+            ))}
+          </div>
+          <span className="text-[11px] text-[#71717A]">
+            Showing {nicheVideos.length} videos in active niche
+          </span>
+        </div>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
@@ -126,40 +165,51 @@ export function AnalysisClient({ analyses }: { analyses: DeepAnalysisItem[] }) {
             Analyzed Videos ({nicheVideos.length})
           </div>
           <div className="divide-y divide-[#27272A] max-h-[760px] overflow-y-auto">
-            {nicheVideos.map((v) => {
-              const active = current?.video_id === v.video_id;
-              return (
-                <button
-                  key={v.video_id}
-                  onClick={() => setSelectedId(v.video_id)}
-                  className={`w-full text-left p-3 flex items-start gap-2.5 transition-colors ${
-                    active ? "bg-blue-500/10" : "hover:bg-[#18181B]"
-                  }`}
-                >
-                  <img
-                    src={v.local_thumbnail}
-                    alt=""
-                    className="w-20 h-11 object-cover rounded border border-[#27272A] shrink-0"
-                  />
-                  <div className="min-w-0">
-                    <div className="text-xs font-medium text-[#FAFAFA] line-clamp-2">{v.title}</div>
-                    <div className="text-[11px] text-[#A1A1AA] mt-1 font-mono tabular-nums">
-                      {v.channel_name} · {fmtNum(v.view_count)}
-                    </div>
-                    <div className="flex flex-wrap gap-1 mt-1">
-                      {v.is_flagship && (
-                        <span className="px-1.5 py-0.5 text-[9px] font-semibold uppercase bg-blue-500/10 text-blue-400 border border-blue-500/30 rounded">
-                          Storyboard + vidIQ
+            {nicheVideos.length === 0 ? (
+              <div className="p-6 text-xs text-center text-[#71717A]">No videos match the selected depth filter in this niche.</div>
+            ) : (
+              nicheVideos.map((v) => {
+                const active = current?.video_id === v.video_id;
+                const noTr = v.transcript_status !== "available";
+                return (
+                  <button
+                    key={v.video_id}
+                    onClick={() => setSelectedId(v.video_id)}
+                    className={`w-full text-left p-3 flex items-start gap-2.5 transition-colors ${
+                      active ? "bg-blue-500/10" : "hover:bg-[#18181B]"
+                    }`}
+                  >
+                    <img
+                      src={v.local_thumbnail}
+                      alt=""
+                      className="w-20 h-11 object-cover rounded border border-[#27272A] shrink-0"
+                    />
+                    <div className="min-w-0">
+                      <div className="text-xs font-medium text-[#FAFAFA] line-clamp-2">{v.title}</div>
+                      <div className="text-[11px] text-[#A1A1AA] mt-1 font-mono tabular-nums">
+                        {v.channel_name} · {fmtNum(v.view_count)}
+                      </div>
+                      <div className="flex flex-wrap gap-1 mt-1">
+                        {v.is_flagship && (
+                          <span className="px-1.5 py-0.5 text-[9px] font-semibold uppercase bg-blue-500/10 text-blue-400 border border-blue-500/30 rounded">
+                            Storyboard + vidIQ
+                          </span>
+                        )}
+                        <span
+                          className={`px-1.5 py-0.5 text-[9px] uppercase border rounded ${
+                            noTr
+                              ? "bg-amber-500/10 text-amber-400 border-amber-500/30"
+                              : "bg-zinc-800 text-zinc-300 border-zinc-700"
+                          }`}
+                        >
+                          {noTr ? "Metadata & Visual Only" : `${v.words_per_minute ?? "?"} WPM`}
                         </span>
-                      )}
-                      <span className="px-1.5 py-0.5 text-[9px] uppercase bg-zinc-800 text-zinc-300 border border-zinc-700 rounded">
-                        {v.transcript_status === "available" ? `${v.words_per_minute ?? "?"} WPM` : "No Captions"}
-                      </span>
+                      </div>
                     </div>
-                  </div>
-                </button>
-              );
-            })}
+                  </button>
+                );
+              })
+            )}
           </div>
         </div>
 
@@ -167,15 +217,21 @@ export function AnalysisClient({ analyses }: { analyses: DeepAnalysisItem[] }) {
         {current && (
           <div className="lg:col-span-8 space-y-4">
             {/* Header Card */}
-            <div className="bg-[#111113] border border-[#27272A] rounded p-4">
+            <div className="bg-[#111113] border border-[#27272A] rounded p-4 space-y-3">
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div className="space-y-1 max-w-2xl">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-[10px] font-mono uppercase px-1.5 py-0.5 bg-zinc-800 text-zinc-300 border border-zinc-700 rounded">
                       {current.format === "shorts" ? "Shorts" : "Long-Form"} · {fmtDuration(current.duration_sec)}
                     </span>
-                    <span className="text-[10px] font-mono text-[#A1A1AA]">
-                      Inspection: {current.inspection_method}
+                    <span
+                      className={`text-[10px] font-medium px-2 py-0.5 rounded border ${
+                        current.transcript_status !== "available"
+                          ? "bg-amber-500/10 text-amber-400 border-amber-500/30"
+                          : "bg-emerald-500/10 text-emerald-400 border-emerald-500/30"
+                      }`}
+                    >
+                      {current.analysis_depth_label || current.inspection_method}
                     </span>
                   </div>
                   <h2 className="text-base font-semibold text-[#FAFAFA]">{current.title}</h2>
@@ -195,8 +251,15 @@ export function AnalysisClient({ analyses }: { analyses: DeepAnalysisItem[] }) {
                 </a>
               </div>
 
+              {current.niche_audit_flag && (
+                <div className="p-2.5 bg-amber-500/10 border border-amber-500/30 rounded text-[11px] text-amber-300 flex items-start gap-2">
+                  <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
+                  <span><strong>Channel Audit Flag:</strong> {current.niche_audit_flag}</span>
+                </div>
+              )}
+
               {/* Visual Assets */}
-              <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div>
                   <div className="text-[11px] font-semibold uppercase tracking-wider text-[#71717A] mb-1.5">Thumbnail</div>
                   <img
@@ -243,7 +306,7 @@ export function AnalysisClient({ analyses }: { analyses: DeepAnalysisItem[] }) {
                 <span className="text-[11px] font-mono text-[#A1A1AA]">
                   {current.transcript_status === "available"
                     ? `${current.word_count} words · ${current.words_per_minute} WPM`
-                    : "Captions Unavailable"}
+                    : "Metadata & Visual Only — Captions Unavailable"}
                 </span>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">

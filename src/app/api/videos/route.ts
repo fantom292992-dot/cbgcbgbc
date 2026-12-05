@@ -11,6 +11,7 @@ export async function GET(req: NextRequest) {
     format: sp.get("format") || "all",
     smallOnly: sp.get("smallOnly") === "1",
     englishOnly: sp.get("englishOnly") !== "0",
+    validOnly: sp.get("validOnly") !== "0",
     windowDays: sp.get("window") || "all",
     vidiqOnly: sp.get("vidiqOnly") === "1",
     sort: sp.get("sort") || "view_count",

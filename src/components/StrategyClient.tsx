@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Calendar, CheckCircle2, ExternalLink, ShieldAlert, Target } from "lucide-react";
+import { AlertTriangle, Calendar, CheckCircle2, ExternalLink, Scale, ShieldAlert, Target } from "lucide-react";
 
 interface RecBlock {
   niche_slug: string;
@@ -12,9 +12,24 @@ interface RecBlock {
   production_strategy: string;
   new_creator_accessibility: string;
   failure_modes: string[];
+  invalidation_criteria?: string[];
 }
 
 interface StrategyData {
+  audit_impact_note?: string;
+  five_niche_comparison?: Array<{
+    niche_slug: string;
+    name: string;
+    audited_rank: string;
+    sensitivity_range: string;
+    small_10k_rep: number;
+    small_50k_rep: number;
+    solo_hours_per_vid: number;
+    cost_per_vid: number;
+    est_lf_rpm: string;
+    policy_risk: string;
+    verdict: string;
+  }>;
   executive_verdict: {
     A_best_overall: RecBlock;
     B_fastest_monetization: RecBlock;
@@ -42,6 +57,12 @@ interface StrategyData {
     thumbnail_rules: string[];
     title_rules: string[];
   };
+  epistemic_ledger?: {
+    verified_facts: string[];
+    estimates: string[];
+    assumptions: string[];
+    unresolved_uncertainties: string[];
+  };
 }
 
 interface SourceRow {
@@ -55,14 +76,59 @@ interface SourceRow {
 
 export function StrategyClient({ strategy, sources }: { strategy: StrategyData; sources: SourceRow[] }) {
   const recs: Array<{ badge: string; data: RecBlock; primary?: boolean }> = [
-    { badge: "A · Best Overall Opportunity", data: strategy.executive_verdict.A_best_overall, primary: true },
-    { badge: "B · Fastest Path to YPP", data: strategy.executive_verdict.B_fastest_monetization },
-    { badge: "C · Best Long-Term Business", data: strategy.executive_verdict.C_best_long_term_business },
-    { badge: "D · Best Alternative", data: strategy.executive_verdict.D_best_alternative },
+    { badge: "A · Best Balance (Effort / Opportunity / Repeatability)", data: strategy.executive_verdict.A_best_overall, primary: true },
+    { badge: "B · Fastest Realistic Path to Full YPP", data: strategy.executive_verdict.B_fastest_monetization },
+    { badge: "C · Best Long-Term Business & Revenue Potential", data: strategy.executive_verdict.C_best_long_term_business },
+    { badge: "D · Best Code-Moat Alternative", data: strategy.executive_verdict.D_best_alternative },
   ];
 
   return (
     <div className="space-y-6">
+      {strategy.audit_impact_note && (
+        <div className="bg-blue-500/10 border border-blue-500/30 rounded p-4 text-xs text-[#E4E4E7] leading-relaxed">
+          <div className="font-semibold text-blue-400 mb-1">Final Research Audit & Strategy Validation Note</div>
+          {strategy.audit_impact_note}
+        </div>
+      )}
+
+      {/* 5-Niche Audited Head-to-Head Comparison */}
+      {strategy.five_niche_comparison && (
+        <div className="bg-[#111113] border border-[#27272A] rounded overflow-hidden">
+          <div className="px-4 py-3 border-b border-[#27272A] flex items-center gap-2">
+            <Scale className="w-4 h-4 text-blue-400" />
+            <h2 className="text-sm font-semibold text-[#FAFAFA]">Audited 5-Niche Head-to-Head Re-Comparison</h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr className="bg-[#18181B] border-b border-[#27272A] text-[10px] uppercase tracking-wider text-[#A1A1AA]">
+                  <th className="py-2.5 px-3">Niche</th>
+                  <th className="py-2.5 px-3">Audited Rank</th>
+                  <th className="py-2.5 px-3">Sensitivity</th>
+                  <th className="py-2.5 px-2.5 text-right">&lt;10K / &lt;=50K Rep</th>
+                  <th className="py-2.5 px-2.5 text-right">Hours / Cost</th>
+                  <th className="py-2.5 px-3">Uncertain RPM</th>
+                  <th className="py-2.5 px-3">Strategic Verdict</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#27272A]">
+                {strategy.five_niche_comparison.map((row) => (
+                  <tr key={row.niche_slug} className="hover:bg-[#18181B]">
+                    <td className="py-2.5 px-3 font-semibold text-[#FAFAFA]">{row.name}</td>
+                    <td className="py-2.5 px-3 font-mono text-[#FAFAFA]">{row.audited_rank}</td>
+                    <td className="py-2.5 px-3 font-mono text-[#A1A1AA]">{row.sensitivity_range}</td>
+                    <td className="py-2.5 px-2.5 text-right font-mono text-[#FAFAFA]">{row.small_10k_rep} / {row.small_50k_rep}</td>
+                    <td className="py-2.5 px-2.5 text-right font-mono text-[#A1A1AA]">{row.solo_hours_per_vid}h · ${row.cost_per_vid}</td>
+                    <td className="py-2.5 px-3 text-[#A1A1AA]">{row.est_lf_rpm}</td>
+                    <td className="py-2.5 px-3 text-blue-300 font-medium">{row.verdict}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
       {/* A / B / C / D Cards */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
         {recs.map(({ badge, data, primary }) => (
@@ -82,7 +148,7 @@ export function StrategyClient({ strategy, sources }: { strategy: StrategyData; 
             <p className="text-xs text-[#A1A1AA] leading-relaxed">{data.why_it_won}</p>
 
             <div className="space-y-1.5 text-xs pt-2 border-t border-[#27272A]">
-              <div className="font-semibold text-[#FAFAFA]">Verified Supporting Channels & Videos:</div>
+              <div className="font-semibold text-[#FAFAFA]">Audited Supporting Channels & Videos:</div>
               <div className="flex flex-wrap gap-1.5">
                 {data.supporting_channels.map((ch) => (
                   <a
@@ -113,6 +179,15 @@ export function StrategyClient({ strategy, sources }: { strategy: StrategyData; 
               <div><strong className="text-[#FAFAFA]">Workflow:</strong> {data.production_strategy}</div>
               <div><strong className="text-[#FAFAFA]">Failure Modes:</strong> {data.failure_modes.join(" · ")}</div>
             </div>
+
+            {data.invalidation_criteria && (
+              <div className="p-2.5 bg-rose-500/10 border border-rose-500/30 rounded text-[11px] text-rose-200 space-y-1">
+                <div className="font-semibold text-rose-300">What Would Invalidate This Recommendation:</div>
+                <ul className="list-disc pl-4 space-y-0.5">
+                  {data.invalidation_criteria.map((ic, i) => <li key={i}>{ic}</li>)}
+                </ul>
+              </div>
+            )}
           </div>
         ))}
       </div>
@@ -145,7 +220,7 @@ export function StrategyClient({ strategy, sources }: { strategy: StrategyData; 
       <div className="bg-[#111113] border border-[#27272A] rounded p-4 space-y-4">
         <div className="flex items-center gap-2 border-b border-[#27272A] pb-3">
           <Calendar className="w-4 h-4 text-blue-400" />
-          <h2 className="text-sm font-semibold text-[#FAFAFA]">Practical 30-Day Launch Plan (8 Long-Form + 6 Linked Shorts)</h2>
+          <h2 className="text-sm font-semibold text-[#FAFAFA]">Realistic 30-Day Solo Launch Plan (6 Long-Form + 5 Linked Shorts inside 21–28h/week)</h2>
         </div>
 
         <div className="text-xs text-[#A1A1AA]">
@@ -160,7 +235,7 @@ export function StrategyClient({ strategy, sources }: { strategy: StrategyData; 
           ))}
         </div>
 
-        {/* 8 First Video Concepts */}
+        {/* 6 First Video Concepts */}
         <div className="overflow-x-auto border border-[#27272A] rounded">
           <table className="w-full text-left border-collapse text-xs">
             <thead>
@@ -216,6 +291,31 @@ export function StrategyClient({ strategy, sources }: { strategy: StrategyData; 
           </div>
         </div>
       </div>
+
+      {/* Epistemic Separation: Facts vs Estimates vs Assumptions vs Uncertainties */}
+      {strategy.epistemic_ledger && (
+        <div className="bg-[#111113] border border-[#27272A] rounded p-4 space-y-3">
+          <h3 className="text-sm font-semibold text-[#FAFAFA]">Verified Facts, Estimates, Assumptions & Unresolved Uncertainties</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+            <div className="p-3 bg-[#18181B] border border-emerald-500/20 rounded space-y-1">
+              <div className="font-semibold text-emerald-400">Verified Facts (Observed)</div>
+              <ul className="list-disc pl-4 text-[#A1A1AA] space-y-1">{strategy.epistemic_ledger.verified_facts.map((x, i) => <li key={i}>{x}</li>)}</ul>
+            </div>
+            <div className="p-3 bg-[#18181B] border border-amber-500/20 rounded space-y-1">
+              <div className="font-semibold text-amber-400">Modeled Estimates</div>
+              <ul className="list-disc pl-4 text-[#A1A1AA] space-y-1">{strategy.epistemic_ledger.estimates.map((x, i) => <li key={i}>{x}</li>)}</ul>
+            </div>
+            <div className="p-3 bg-[#18181B] border border-blue-500/20 rounded space-y-1">
+              <div className="font-semibold text-blue-400">Working Assumptions</div>
+              <ul className="list-disc pl-4 text-[#A1A1AA] space-y-1">{strategy.epistemic_ledger.assumptions.map((x, i) => <li key={i}>{x}</li>)}</ul>
+            </div>
+            <div className="p-3 bg-[#18181B] border border-rose-500/20 rounded space-y-1">
+              <div className="font-semibold text-rose-400 flex items-center gap-1"><AlertTriangle className="w-3.5 h-3.5" /> Unresolved Uncertainties</div>
+              <ul className="list-disc pl-4 text-[#A1A1AA] space-y-1">{strategy.epistemic_ledger.unresolved_uncertainties.map((x, i) => <li key={i}>{x}</li>)}</ul>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Source Register */}
       <div className="bg-[#111113] border border-[#27272A] rounded p-4 space-y-2">

@@ -9,6 +9,7 @@ export async function GET(req: NextRequest) {
     niche: sp.get("niche") || "all",
     tier: sp.get("tier") || "all",
     repeatability: sp.get("repeatability") || "all",
+    auditStatus: sp.get("auditStatus") || "all",
     q: sp.get("q") || "",
   });
   return NextResponse.json({ total: channels.length, channels });

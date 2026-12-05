@@ -1,0 +1,111 @@
+{
+  "audit_date": "2026-12-05",
+  "channels": {
+    "total_sampled": 195,
+    "valid_retained": 128,
+    "verified_in_original_niche": 105,
+    "reclassified_to_true_niche": 23,
+    "excluded_total": 67,
+    "excluded_off_topic": 45,
+    "excluded_meta_tutorial": 11,
+    "excluded_non_english": 11,
+    "repeatable_valid_total": 81,
+    "repeatable_valid_le_50k": 60,
+    "repeatable_valid_lt_10k": 31,
+    "repeatability_downgrades": 14
+  },
+  "videos": {
+    "raw_rows": 760,
+    "unique_videos": 741,
+    "duplicate_rows_collapsed": 19,
+    "english_tier1_unique": 676,
+    "audit_valid_english_unique": 601,
+    "excluded_unique": 140,
+    "status_breakdown": {
+      "excluded_off_topic": 52,
+      "verified_valid_unsampled_ch": 444,
+      "verified_valid": 131,
+      "excluded_non_english": 74,
+      "reclassified": 26,
+      "excluded_meta_tutorial": 14
+    },
+    "window_breakdown_all_unique": {
+      "outside_90d_stale": 37,
+      "within_31_90d": 86,
+      "within_30d": 618
+    },
+    "window_breakdown_valid_en": {
+      "within_31_90d": 59,
+      "outside_90d_stale": 26,
+      "within_30d": 516
+    },
+    "stale_over_90d_excluded_from_window_stats": 37,
+    "zero_view_videos": 10,
+    "missing_likes": 198,
+    "missing_comments": 264,
+    "missing_subscribers": 20,
+    "vidiq_vph_populated": 18,
+    "vidiq_outlier_populated": 17
+  },
+  "vidiq_coverage": {
+    "audited_niches": 13,
+    "unaudited_niches": 10,
+    "total_niches": 23,
+    "watch_page_audits": 18,
+    "vph_coverage_pct_unique": 2.4
+  },
+  "deep_analyses": {
+    "total": 60,
+    "with_transcript": 39,
+    "metadata_visual_only": 21,
+    "flagship_storyboards": 18
+  },
+  "subscriber_verification": {
+    "channels_checked_en_us": 122,
+    "channels_verified_en_us": 122,
+    "major_ua_locale_fixes": [
+      {
+        "channel_name": "Stefan 3D AI",
+        "channel_id": "UCRW08KcTVjXEmBzBsVl7XjA",
+        "old_subs": null,
+        "verified_subs": 224000
+      },
+      {
+        "channel_name": "IBM Technology",
+        "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+        "old_subs": 186,
+        "verified_subs": 1860000
+      },
+      {
+        "channel_name": "Engineered in Asia",
+        "channel_id": "UCZCD5Dod9ARKjBT1oi2oIDw",
+        "old_subs": 165,
+        "verified_subs": 16600
+      },
+      {
+        "channel_name": "WeAreBuilding",
+        "channel_id": "UCZc1yGJgeDrIoiNXf6TWeNg",
+        "old_subs": null,
+        "verified_subs": 118000
+      },
+      {
+        "channel_name": "Jurassiko",
+        "channel_id": "UClS4I1LnCEKcPV58niXfXKg",
+        "old_subs": null,
+        "verified_subs": 8050
+      },
+      {
+        "channel_name": "Stupid Dupid ",
+        "channel_id": "UCkMQyMQcjJtKCiT_Rig1xow",
+        "old_subs": null,
+        "verified_subs": 41800
+      },
+      {
+        "channel_name": "The BlackVeil Files",
+        "channel_id": "UCCxZcnp5W46e6kfQ49CxLLw",
+        "old_subs": 172,
+        "verified_subs": 17200
+      }
+    ]
+  }
+}

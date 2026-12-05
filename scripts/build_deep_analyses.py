@@ -299,6 +299,14 @@ def analyze_title(title: str):
 
 def main():
     sel = json.load(open(VA_DIR / "selected_videos.json", encoding="utf-8"))
+    audited_vids = {
+        v["video_id"]: v
+        for v in json.loads((PROCESSED_DIR / "videos_audited.json").read_text(encoding="utf-8"))
+    } if (PROCESSED_DIR / "videos_audited.json").exists() else {}
+    audited_chans = {
+        c["channel_id"]: c
+        for c in json.loads((PROCESSED_DIR / "channels_audited.json").read_text(encoding="utf-8"))
+    } if (PROCESSED_DIR / "channels_audited.json").exists() else {}
     vidiq_vids = json.load(open(RAW_DIR / "vidiq_videos.json", encoding="utf-8")) if (RAW_DIR / "vidiq_videos.json").exists() else []
     vq_map = {x["video_id"]: x for x in vidiq_vids if x.get("video_id")}
     kf_meta = {x["video_id"]: x for x in json.load(open(VA_DIR / "keyframes_meta.json", encoding="utf-8"))} if (VA_DIR / "keyframes_meta.json").exists() else {}
@@ -307,6 +315,8 @@ def main():
     for v in sel:
         vid = v["video_id"]
         slug = v["niche_slug"]
+        av = audited_vids.get(vid, {})
+        ac = audited_chans.get(v.get("channel_id") or av.get("channel_id") or "", {})
         tr_path = VA_DIR / "transcripts" / f"{vid}.json"
         tr = json.loads(tr_path.read_text(encoding="utf-8")) if tr_path.exists() else {"transcript_status": "unavailable", "word_count": 0}
         vq = vq_map.get(vid, {})
@@ -326,8 +336,27 @@ def main():
         if has_vq:
             methods.append("vidiq")
         if not has_tr:
-            methods.append("metadata_only_captions_unavailable")
+            methods.append("metadata_visual_only_no_transcript")
         inspection_method = " + ".join(methods)
+
+        if has_kf and has_tr:
+            depth_label = "Full (Storyboard + Transcript + vidIQ)"
+        elif has_kf and not has_tr:
+            depth_label = "Metadata & Visual Only — Storyboard + vidIQ (No Transcript)"
+        elif not has_kf and has_tr:
+            depth_label = "Transcript + Thumbnail"
+        else:
+            depth_label = "Metadata & Visual Only (No Transcript)"
+
+        niche_audit_flag = None
+        if ac:
+            if not ac.get("audit_valid", True):
+                niche_audit_flag = f"Channel excluded during audit ({ac.get('audit_status')}): {ac.get('audit_reason')}"
+            elif ac.get("audited_niche") and ac.get("audited_niche") != slug:
+                niche_audit_flag = f"Reclassified to {ac.get('audited_niche')} during audit ({ac.get('audit_reason')}); kept under {slug} for audit traceability."
+
+        sub_count = av.get("subscriber_count") if av.get("subscriber_count") is not None else v.get("subscriber_count")
+        vs_ratio = av.get("views_to_subs_ratio") if av.get("views_to_subs_ratio") is not None else v.get("views_to_subs_ratio")
 
         # Hook analysis strictly anchored in real transcript quotes when available
         h0_3 = tr.get("hook_0_3s") or ("[Visual-only / captions unavailable]" if not has_tr else "[Music / non-verbal intro]")
@@ -394,13 +423,16 @@ def main():
             "format": v.get("format"),
             "duration_sec": v.get("duration_sec"),
             "view_count": v.get("view_count"),
-            "subscriber_count": v.get("subscriber_count"),
-            "views_to_subs_ratio": v.get("views_to_subs_ratio"),
+            "subscriber_count": sub_count,
+            "views_to_subs_ratio": vs_ratio,
             "vidiq_vph": vq.get("vidiq_vph") if vq else v.get("vph"),
             "vidiq_outlier_score": vq.get("vidiq_outlier_score") if vq else v.get("vidiq_outlier_score"),
             "vidiq_engagement_pct": vq.get("vidiq_engagement_pct"),
             "vidiq_seo_score": vq.get("vidiq_seo_score"),
             "is_flagship": bool(v.get("is_flagship_keyframe")),
+            "is_metadata_visual_only": not has_tr,
+            "analysis_depth_label": depth_label,
+            "niche_audit_flag": niche_audit_flag,
             "inspection_method": inspection_method,
             "transcript_status": tr.get("transcript_status"),
             "word_count": tr.get("word_count"),
