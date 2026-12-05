@@ -3,14 +3,18 @@ import fs from "fs";
 import path from "path";
 
 export async function GET(
-  _req: NextRequest,
+  req: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
   const { id } = await context.params;
   const safeId = id.replace(/[^a-zA-Z0-9_-]/g, "");
-  const filePath = path.join(process.cwd(), "research", "video-analysis", "keyframes", `${safeId}_sheet.jpg`);
-  if (fs.existsSync(filePath)) {
-    const buf = fs.readFileSync(filePath);
+  const publicPath = path.join(process.cwd(), "public", "media", "keyframes", `${safeId}_sheet.jpg`);
+  if (fs.existsSync(publicPath)) {
+    return NextResponse.redirect(new URL(`/media/keyframes/${safeId}_sheet.jpg`, req.url));
+  }
+  const researchPath = path.join(process.cwd(), "research", "video-analysis", "keyframes", `${safeId}_sheet.jpg`);
+  if (fs.existsSync(researchPath)) {
+    const buf = fs.readFileSync(researchPath);
     return new NextResponse(buf, {
       status: 200,
       headers: {

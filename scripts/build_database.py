@@ -28,7 +28,7 @@ def main():
     cur = conn.cursor()
 
     cur.executescript("""
-    PRAGMA journal_mode=WAL;
+    PRAGMA journal_mode=DELETE;
 
     CREATE TABLE meta_info (
         key TEXT PRIMARY KEY,
@@ -322,6 +322,60 @@ def main():
         cur.execute("INSERT INTO sources (title, url, category, verified_date, notes) VALUES (?,?,?,?,?)", sr)
 
     conn.commit()
+
+    # Export clean snapshot JSON for read-only / serverless environments (e.g. Vercel Node 22/24)
+    snap_dir = ROOT / "src" / "data"
+    snap_dir.mkdir(parents=True, exist_ok=True)
+    cur.row_factory = sqlite3.Row
+    snapshot = {
+        "meta_info": {r["key"]: r["value"] for r in cur.execute("SELECT key, value FROM meta_info").fetchall()},
+        "niches": [json.loads(r["data_json"]) for r in cur.execute("SELECT data_json FROM niches ORDER BY rank_overall ASC").fetchall()],
+        "channels": [json.loads(r["data_json"]) for r in cur.execute("SELECT data_json FROM channels ORDER BY (median_views IS NULL) ASC, median_views DESC").fetchall()],
+        "videos": [
+            {
+                "id": r["id"],
+                "video_id": r["video_id"],
+                "niche_slug": r["niche_slug"],
+                "title": r["title"],
+                "url": r["url"],
+                "channel_name": r["channel_name"],
+                "channel_id": r["channel_id"],
+                "channel_url": r["channel_url"],
+                "publication_date": r["publication_date"],
+                "age_days": r["age_days"],
+                "view_count": r["view_count"],
+                "like_count": r["like_count"],
+                "comment_count": r["comment_count"],
+                "subscriber_count": r["subscriber_count"],
+                "duration_sec": r["duration_sec"],
+                "format": r["format"],
+                "views_per_day": r["views_per_day"],
+                "views_to_subs_ratio": r["views_to_subs_ratio"],
+                "vph": r["vph"],
+                "vph_display": r["vph_display"],
+                "vidiq_outlier_score": r["vidiq_outlier_score"],
+                "vidiq_engagement_pct": r["vidiq_engagement_pct"],
+                "vidiq_seo_score": r["vidiq_seo_score"],
+                "channel_median_views": r["channel_median_views"],
+                "channel_outlier_multiplier": r["channel_outlier_multiplier"],
+                "channel_repeatability": r["channel_repeatability"],
+                "is_english_tier1": r["is_english_tier1"],
+                "language_note": r["language_note"],
+                "has_captions": r["has_captions"],
+                "thumbnail_url": r["thumbnail_url"],
+                "collected_at": r["collected_at"],
+                "data_source": r["data_source"],
+            }
+            for r in cur.execute("SELECT * FROM videos ORDER BY view_count DESC").fetchall()
+        ],
+        "deep_analyses": [json.loads(r["data_json"]) for r in cur.execute("SELECT data_json FROM deep_analyses ORDER BY is_flagship DESC, view_count DESC").fetchall()],
+        "monetization_models": [json.loads(r["data_json"]) for r in cur.execute("SELECT data_json FROM monetization_models").fetchall()],
+        "production_models": [json.loads(r["data_json"]) for r in cur.execute("SELECT data_json FROM production_models ORDER BY total_hours_per_video ASC").fetchall()],
+        "strategy": json.loads(cur.execute("SELECT data_json FROM strategy_recommendations WHERE id = 'main_strategy'").fetchone()["data_json"]),
+        "monetization_globals": json.loads(cur.execute("SELECT data_json FROM strategy_recommendations WHERE id = 'monetization_globals'").fetchone()["data_json"]),
+        "sources": [dict(r) for r in cur.execute("SELECT * FROM sources ORDER BY id ASC").fetchall()],
+    }
+    (snap_dir / "db_snapshot.json").write_text(json.dumps(snapshot, ensure_ascii=False), encoding="utf-8")
 
     # Verification checks
     counts = {}
