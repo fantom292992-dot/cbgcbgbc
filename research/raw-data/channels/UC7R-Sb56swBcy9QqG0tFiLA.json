@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC7R-Sb56swBcy9QqG0tFiLA",
+  "channel_name": "DK Biosolutions",
+  "channel_url": "https://www.youtube.com/channel/UC7R-Sb56swBcy9QqG0tFiLA",
+  "channel_handle": "@DKBiosolutions",
+  "primary_niche": "psychology-behavior-essays",
+  "niches_seen": [
+    "psychology-behavior-essays"
+  ],
+  "subscriber_count": 63300,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 25,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 20,
+  "median_views": 2000,
+  "mean_views": 13086.6,
+  "max_views": 109000,
+  "min_views": 40,
+  "outlier_hits_2x_median": 8,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 4,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 16585302,
+  "best_views_to_subs": 262.011,
+  "recent_videos": [
+    {
+      "video_id": "nNqsAdb6uF0",
+      "title": "3 Brilliant Art Ideas To Try With Your Kids This Weekend! 🎨",
+      "url": "https://www.youtube.com/watch?v=nNqsAdb6uF0",
+      "view_count": 56,
+      "duration_sec": 293,
+      "tab": "videos"
+    },
+    {
+      "video_id": "b2QuoAZVgxc",
+      "title": "Wait... You Can Make Raisins DANCE?! | Easy Science",
+      "url": "https://www.youtube.com/watch?v=b2QuoAZVgxc",
+      "view_count": 40,
+      "duration_sec": 59,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hLhsCjv-A90",
+      "title": "Micrometry Practical Demonstration | Ocular and Stage Micrometer Calibration | Biology Practical",
+      "url": "https://www.youtube.com/watch?v=hLhsCjv-A90",
+      "view_count": 4000,
+      "duration_sec": 234,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sPN7FdJsWoA",
+      "title": "Dissection of the Greater Banded Hornet (Vespa tropica) Sting Apparatus",
+      "url": "https://www.youtube.com/watch?v=sPN7FdJsWoA",
+      "view_count": 912,
+      "duration_sec": 60,
+      "tab": "videos"
+    },
+    {
+      "video_id": "l-ik5OhyA-E",
+      "title": "Osmosis Experiment with Blood | Isotonic vs Hypotonic vs Hypertonic Solutions",
+      "url": "https://www.youtube.com/watch?v=l-ik5OhyA-E",
+      "view_count": 3300,
+      "duration_sec": 75,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DVQRBoy7pJE",
+      "title": "Easy DNA Model Project Using Cotton Buds | Science Exhibition | DK Biosolutions",
+      "url": "https://www.youtube.com/watch?v=DVQRBoy7pJE",
+      "view_count": 1600,
+      "duration_sec": 141,
+      "tab": "videos"
+    },
+    {
+      "video_id": "F-4VS5D5ZkY",
+      "title": "Ecology: Definition and Types (Autecology & Synecology)",
+      "url": "https://www.youtube.com/watch?v=F-4VS5D5ZkY",
+      "view_count": 1000,
+      "duration_sec": 277,
+      "tab": "videos"
+    },
+    {
+      "video_id": "i6ovUTqg9zs",
+      "title": "The #1 THING You Need to Know About Plant and Animal Cell Differences",
+      "url": "https://www.youtube.com/watch?v=i6ovUTqg9zs",
+      "view_count": 115,
+      "duration_sec": 99,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_0j1lTDzhJo",
+      "title": "13 KEY Differences Between PROKARYOTIC and EUKARYOTIC Cells You Need to Know",
+      "url": "https://www.youtube.com/watch?v=_0j1lTDzhJo",
+      "view_count": 172,
+      "duration_sec": 183,
+      "tab": "videos"
+    },
+    {
+      "video_id": "j96ELBrQSQU",
+      "title": "Cell Cycle Model | Cell Division Working Project for Science Exhibition",
+      "url": "https://www.youtube.com/watch?v=j96ELBrQSQU",
+      "view_count": 16000,
+      "duration_sec": 235,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BmtrL7uGd7M",
+      "title": "How to Make a Working DNA Model Project | Easy Rotating DNA Structure Model",
+      "url": "https://www.youtube.com/watch?v=BmtrL7uGd7M",
+      "view_count": 31000,
+      "duration_sec": 392,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8JHfRnmrVbk",
+      "title": "Nature’s Partnerships: The Power of Symbiosis in Ecosystems",
+      "url": "https://www.youtube.com/watch?v=8JHfRnmrVbk",
+      "view_count": 447,
+      "duration_sec": 212,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Y9HloSjs9PE",
+      "title": "DIY Animal Cell Model | Easy and Fun with Ball, Cardboard, and Clay!",
+      "url": "https://www.youtube.com/watch?v=Y9HloSjs9PE",
+      "view_count": 64000,
+      "duration_sec": 505,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EcIY_sUf98I",
+      "title": "\"The Many Faces of Mollusks | Salient Features You Never Knew About\"",
+      "url": "https://www.youtube.com/watch?v=EcIY_sUf98I",
+      "view_count": 323,
+      "duration_sec": 255,
+      "tab": "videos"
+    },
+    {
+      "video_id": "WUN--m7ulqs",
+      "title": "Exploring the Phylum Arthropoda | General features and Classification",
+      "url": "https://www.youtube.com/watch?v=WUN--m7ulqs",
+      "view_count": 1100,
+      "duration_sec": 576,
+      "tab": "videos"
+    },
+    {
+      "video_id": "m0A-T4pfLy8",
+      "title": "Earthworms and Leeches | Fascinating Creatures of the Annelida Phylum",
+      "url": "https://www.youtube.com/watch?v=m0A-T4pfLy8",
+      "view_count": 2000,
+      "duration_sec": 483,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BtMd_P-m7cw",
+      "title": "Meet Nereis (Neanthes) | The Incredible Marine Worm from the Phylum Annelida",
+      "url": "https://www.youtube.com/watch?v=BtMd_P-m7cw",
+      "view_count": 1800,
+      "duration_sec": 244,
+      "tab": "videos"
+    },
+    {
+      "video_id": "W6K33ivsy4I",
+      "title": "The Science of Ascaris Lumbricoides: Classification and Characteristics",
+      "url": "https://www.youtube.com/watch?v=W6K33ivsy4I",
+      "view_count": 2900,
+      "duration_sec": 219,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8kGPHfAEciI",
+      "title": "General characters and classification of plasmodium",
+      "url": "https://www.youtube.com/watch?v=8kGPHfAEciI",
+      "view_count": 1800,
+      "duration_sec": 255,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hAltJhiaNf8",
+      "title": "Paramecium | Study of Protozoa with characteristics, classification, and examples",
+      "url": "https://www.youtube.com/watch?v=hAltJhiaNf8",
+      "view_count": 11000,
+      "duration_sec": 223,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:03Z",
+  "data_source": "youtube_public_ytdlp"
+}

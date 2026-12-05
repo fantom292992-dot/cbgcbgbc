@@ -1,0 +1,39 @@
+{
+  "channel_id": "UCX3-mY8IIWJtABMXjx6ikGA",
+  "channel_name": "Unbolted3D",
+  "channel_url": "https://www.youtube.com/channel/UCX3-mY8IIWJtABMXjx6ikGA",
+  "channel_handle": "@Ubolted",
+  "primary_niche": "military-aerospace-3d",
+  "niches_seen": [
+    "military-aerospace-3d"
+  ],
+  "subscriber_count": 2,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 1,
+  "videos_tab_count": 1,
+  "shorts_tab_count": 0,
+  "median_views": 132,
+  "mean_views": 132,
+  "max_views": 132,
+  "min_views": 132,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "insufficient_data",
+  "discovered_video_count": 1,
+  "best_discovered_views": 132,
+  "best_views_to_subs": 66.0,
+  "recent_videos": [
+    {
+      "video_id": "rjfZyHofuS0",
+      "title": "The 18,000-Ton Submarine That Never Runs Out of Air",
+      "url": "https://www.youtube.com/watch?v=rjfZyHofuS0",
+      "view_count": 132,
+      "duration_sec": 664,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:30Z",
+  "data_source": "youtube_public_ytdlp"
+}

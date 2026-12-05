@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCfnmJ5RbAvcEZTMpADV64UQ",
+  "channel_name": "MackInFlix",
+  "channel_url": "https://www.youtube.com/channel/UCfnmJ5RbAvcEZTMpADV64UQ",
+  "channel_handle": "@Mackinflix",
+  "primary_niche": "pop-culture-media-essays",
+  "niches_seen": [
+    "pop-culture-media-essays"
+  ],
+  "subscriber_count": 33100,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 15000.0,
+  "mean_views": 41740,
+  "max_views": 285000,
+  "min_views": 2900,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 285425,
+  "best_views_to_subs": 8.623,
+  "recent_videos": [
+    {
+      "video_id": "agITIMxL6_g",
+      "title": "Katara Has the Most Underrated Arc in Avatar",
+      "url": "https://www.youtube.com/watch?v=agITIMxL6_g",
+      "view_count": 3400,
+      "duration_sec": 1715,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_XOpb-Zt0v0",
+      "title": "The Cost of Being Spider-Man",
+      "url": "https://www.youtube.com/watch?v=_XOpb-Zt0v0",
+      "view_count": 6600,
+      "duration_sec": 4934,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pEvCPLX0GY4",
+      "title": "Iron Man's Biggest Mistake Changed The Entire MCU",
+      "url": "https://www.youtube.com/watch?v=pEvCPLX0GY4",
+      "view_count": 4900,
+      "duration_sec": 1634,
+      "tab": "videos"
+    },
+    {
+      "video_id": "P6FSHdu60II",
+      "title": "The Odyssey Was Never Really About Going Home",
+      "url": "https://www.youtube.com/watch?v=P6FSHdu60II",
+      "view_count": 2900,
+      "duration_sec": 1446,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tPkXpypJCT0",
+      "title": "Why Obsession's Hero Keeps Making Everything Worse",
+      "url": "https://www.youtube.com/watch?v=tPkXpypJCT0",
+      "view_count": 16000,
+      "duration_sec": 936,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Pd_02CpsPxU",
+      "title": "Rango Broke Disney's Favorite Rule",
+      "url": "https://www.youtube.com/watch?v=Pd_02CpsPxU",
+      "view_count": 7600,
+      "duration_sec": 1000,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9aYAbRYcLic",
+      "title": "How One Lie Destroyed Jinx",
+      "url": "https://www.youtube.com/watch?v=9aYAbRYcLic",
+      "view_count": 60000,
+      "duration_sec": 1061,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FMoPz-TEgcI",
+      "title": "Why Miles Morales Works (When Other Heroes Fail)",
+      "url": "https://www.youtube.com/watch?v=FMoPz-TEgcI",
+      "view_count": 4000,
+      "duration_sec": 1614,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RTdx9diZa9I",
+      "title": "The Kindest Line In Avatar Is Sokka's Biggest Wound",
+      "url": "https://www.youtube.com/watch?v=RTdx9diZa9I",
+      "view_count": 285000,
+      "duration_sec": 1398,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Sy4IhySkVGE",
+      "title": "How Jean Grey Fixed Spider-Man's Villain Problem",
+      "url": "https://www.youtube.com/watch?v=Sy4IhySkVGE",
+      "view_count": 52000,
+      "duration_sec": 1350,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8pIL25WWPK4",
+      "title": "How Spiderverse Changed Animation Twice",
+      "url": "https://www.youtube.com/watch?v=8pIL25WWPK4",
+      "view_count": 23000,
+      "duration_sec": 4425,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8nv04_4u50Y",
+      "title": "Why Marvel’s Thor Needed to Be Destroyed",
+      "url": "https://www.youtube.com/watch?v=8nv04_4u50Y",
+      "view_count": 18000,
+      "duration_sec": 1685,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QJFDPqO05Nw",
+      "title": "Why Brand New Day Refused Peter His Happy Ending",
+      "url": "https://www.youtube.com/watch?v=QJFDPqO05Nw",
+      "view_count": 14000,
+      "duration_sec": 2341,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8QCVgRm7EiU",
+      "title": "Why A Minecraft Movie Threw Out Its Story (And Won)",
+      "url": "https://www.youtube.com/watch?v=8QCVgRm7EiU",
+      "view_count": 8400,
+      "duration_sec": 1006,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1b_nPdEB5j8",
+      "title": "Jack Sparrow Breaks Every Rule of Writing a Hero",
+      "url": "https://www.youtube.com/watch?v=1b_nPdEB5j8",
+      "view_count": 156000,
+      "duration_sec": 1829,
+      "tab": "videos"
+    },
+    {
+      "video_id": "px2Xzne35qY",
+      "title": "Why The Best Video Game Movie Isn't Even a Game",
+      "url": "https://www.youtube.com/watch?v=px2Xzne35qY",
+      "view_count": 11000,
+      "duration_sec": 1320,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HlbMIPRpRP0",
+      "title": "Toy Story 5 Isn't The Disaster You Think",
+      "url": "https://www.youtube.com/watch?v=HlbMIPRpRP0",
+      "view_count": 18000,
+      "duration_sec": 1692,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rqJWQRIalos",
+      "title": "Marvel Needs More Than A New Villain To Survive",
+      "url": "https://www.youtube.com/watch?v=rqJWQRIalos",
+      "view_count": 69000,
+      "duration_sec": 2601,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wNI-eOh90vk",
+      "title": "Why We Will Never Get Another Gravity Fall",
+      "url": "https://www.youtube.com/watch?v=wNI-eOh90vk",
+      "view_count": 61000,
+      "duration_sec": 2843,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JnfYd1YhPqg",
+      "title": "We Are All Wrong About the Green Lantern Disaster",
+      "url": "https://www.youtube.com/watch?v=JnfYd1YhPqg",
+      "view_count": 14000,
+      "duration_sec": 1705,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:19Z",
+  "data_source": "youtube_public_ytdlp"
+}

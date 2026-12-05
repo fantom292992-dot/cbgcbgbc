@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCigEC0n2W9JEZtaHiktb_7Q",
+  "channel_name": "Aditya invents",
+  "channel_url": "https://www.youtube.com/channel/UCigEC0n2W9JEZtaHiktb_7Q",
+  "channel_handle": "@Adityainvents",
+  "primary_niche": "cybersecurity-forensics",
+  "niches_seen": [
+    "cybersecurity-forensics"
+  ],
+  "subscriber_count": 39700,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 21,
+  "videos_tab_count": 1,
+  "shorts_tab_count": 20,
+  "median_views": 12000,
+  "mean_views": 27090.5,
+  "max_views": 247000,
+  "min_views": 1400,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 2,
+  "strong_hits_20k": 4,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 1752894,
+  "best_views_to_subs": 44.154,
+  "recent_videos": [
+    {
+      "video_id": "pCLqxzcyrVE",
+      "title": "I Built a SMART Robot Car 🤖🔥 | Full Setup & Testing",
+      "url": "https://www.youtube.com/watch?v=pCLqxzcyrVE",
+      "view_count": 3400,
+      "duration_sec": 382,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mm_wEj0FZ_0",
+      "title": "I Made a 3D Flight Simulator Game with an ESP32 Controller ✈️",
+      "url": "https://www.youtube.com/shorts/mm_wEj0FZ_0",
+      "view_count": 1400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "QLAT9DauaJ4",
+      "title": "I Built an AirPen Using Just an ESP32! ✍️⚡",
+      "url": "https://www.youtube.com/shorts/QLAT9DauaJ4",
+      "view_count": 6700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "HHZzTzXIzKU",
+      "title": "I Built a Zero-Lag Wi-Fi Air Mouse with ESP32! 🖱️⚡",
+      "url": "https://www.youtube.com/shorts/HHZzTzXIzKU",
+      "view_count": 3100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "met0K-zUWVw",
+      "title": "I Built a Mini MP3 Player with Animated Lyrics on a Tiny OLED 🎵 | ESP32 Project",
+      "url": "https://www.youtube.com/shorts/met0K-zUWVw",
+      "view_count": 10000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "nH-TmKKDyLg",
+      "title": "ESP32 RFID Attendance System with Its Own Website (No App, No Cloud!)",
+      "url": "https://www.youtube.com/shorts/nH-TmKKDyLg",
+      "view_count": 12000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "glQv-ujpPfQ",
+      "title": "I Built a REAL Web Shooter with an ESP32 🕸️ (Flick = Web on Screen!)",
+      "url": "https://www.youtube.com/shorts/glQv-ujpPfQ",
+      "view_count": 15000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "wjHRAP5HQbg",
+      "title": "I Turned a $2 Motion Sensor Into a Game Controller",
+      "url": "https://www.youtube.com/shorts/wjHRAP5HQbg",
+      "view_count": 4600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "HeOPW4Jqs14",
+      "title": "Air Writing with AI + ESP32: No Keyboard, No Touch",
+      "url": "https://www.youtube.com/shorts/HeOPW4Jqs14",
+      "view_count": 44000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "3vdBs9bwAn8",
+      "title": "I Built a 3D Flight Simulator I Can Control by Tilting My Hand",
+      "url": "https://www.youtube.com/shorts/3vdBs9bwAn8",
+      "view_count": 6300,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qIX3hNvWd_Y",
+      "title": "I control LEDs with just my fingers 🖐️💡",
+      "url": "https://www.youtube.com/shorts/qIX3hNvWd_Y",
+      "view_count": 16000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "bd9tRaqybew",
+      "title": "I Played My Own Mini GTA VI on an ESP32",
+      "url": "https://www.youtube.com/shorts/bd9tRaqybew",
+      "view_count": 15000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "oCxEhS-mUBo",
+      "title": "I Built an Arduino Radar That Shows Objects in Real Time",
+      "url": "https://www.youtube.com/shorts/oCxEhS-mUBo",
+      "view_count": 247000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "OmN-J-ITxTo",
+      "title": "When Your DIY Project Looks Like a Hacker Gadget 📡",
+      "url": "https://www.youtube.com/shorts/OmN-J-ITxTo",
+      "view_count": 8400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "T3ITdfuQlSc",
+      "title": "Wi-Fi Hacking With a Tiny ESP8266 📡",
+      "url": "https://www.youtube.com/shorts/T3ITdfuQlSc",
+      "view_count": 4600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "-nkaxC-BdhM",
+      "title": "I Turned a Breadboard Into a Game Controller 🐦",
+      "url": "https://www.youtube.com/shorts/-nkaxC-BdhM",
+      "view_count": 35000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "4zZ3rvuQBYU",
+      "title": "I Tested Arduino Code Without a Board—Then Tried It on a Real Servo",
+      "url": "https://www.youtube.com/shorts/4zZ3rvuQBYU",
+      "view_count": 6400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Ip5GEO09zoc",
+      "title": "I Built a Motion-Controlled 3D Flight Simulator Using ESP32! ✈️🔥",
+      "url": "https://www.youtube.com/shorts/Ip5GEO09zoc",
+      "view_count": 80000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Ti4nEKhVl14",
+      "title": "I Built a Mini Handheld Game Using ESP32 & TFT Display! 🎮🔥",
+      "url": "https://www.youtube.com/shorts/Ti4nEKhVl14",
+      "view_count": 17000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "FG_PRANStFg",
+      "title": "AI Fire Detection Using ESP32 and a Webcam 🔥",
+      "url": "https://www.youtube.com/shorts/FG_PRANStFg",
+      "view_count": 17000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:42Z",
+  "data_source": "youtube_public_ytdlp"
+}

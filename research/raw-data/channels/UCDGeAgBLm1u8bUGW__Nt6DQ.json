@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCDGeAgBLm1u8bUGW__Nt6DQ",
+  "channel_name": "City Clash Sims",
+  "channel_url": "https://www.youtube.com/channel/UCDGeAgBLm1u8bUGW__Nt6DQ",
+  "channel_handle": "@CityClashSims",
+  "primary_niche": "monte-carlo-simulations",
+  "niches_seen": [
+    "monte-carlo-simulations"
+  ],
+  "subscriber_count": 2560,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 24,
+  "videos_tab_count": 4,
+  "shorts_tab_count": 20,
+  "median_views": 20000.0,
+  "mean_views": 204898,
+  "max_views": 2000000,
+  "min_views": 85,
+  "outlier_hits_2x_median": 8,
+  "outlier_hits_2x_subs": 14,
+  "strong_hits_20k": 12,
+  "strong_hits_100k": 5,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 2009744,
+  "best_views_to_subs": 785.056,
+  "recent_videos": [
+    {
+      "video_id": "8YiIeASUffU",
+      "title": "Watch These Before You Sleep 🌙 6 Satisfying Simulations",
+      "url": "https://www.youtube.com/watch?v=8YiIeASUffU",
+      "view_count": 781,
+      "duration_sec": 459,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9737l2iUT5o",
+      "title": "I Tested 9 Spiral Simulations to See If Anything Survives 🌀",
+      "url": "https://www.youtube.com/watch?v=9737l2iUT5o",
+      "view_count": 833,
+      "duration_sec": 556,
+      "tab": "videos"
+    },
+    {
+      "video_id": "c7bAwcTj6v8",
+      "title": "10 Neon Racers vs Crusher Traps 💀 Who Makes It?",
+      "url": "https://www.youtube.com/watch?v=c7bAwcTj6v8",
+      "view_count": 85,
+      "duration_sec": 540,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mpheM1eqqCY",
+      "title": "8 World Cities Marble Race Tournament 🏁 Only One Survives",
+      "url": "https://www.youtube.com/watch?v=mpheM1eqqCY",
+      "view_count": 153,
+      "duration_sec": 489,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dJQ6qBVPszI",
+      "title": "Can Bruce Smash 1 Ball to the Center? 🌀",
+      "url": "https://www.youtube.com/shorts/dJQ6qBVPszI",
+      "view_count": 171000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "S3-VFKmnxTw",
+      "title": "Can Bruce Get 1 Ball Past the Spiral traps ? 🌀#shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/S3-VFKmnxTw",
+      "view_count": 1000000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "JYJnixR2bc4",
+      "title": "Can Any Ball Smash 320 Wood Planks? 🌀",
+      "url": "https://www.youtube.com/shorts/JYJnixR2bc4",
+      "view_count": 1000000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qiCN_ps6qsE",
+      "title": "It looked calm until the final 5 seconds… chaos spreads🌈#satisfying #shorts",
+      "url": "https://www.youtube.com/shorts/qiCN_ps6qsE",
+      "view_count": 73000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "kqGpc16xlAc",
+      "title": "One Ball vs 97 Rings 🌀 Will It Escape? #shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/kqGpc16xlAc",
+      "view_count": 7900,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ob-SJ7Dj3vA",
+      "title": "4 Balls Shatter Into 664 Pieces… Then Rebuild Themselves 🤯",
+      "url": "https://www.youtube.com/shorts/ob-SJ7Dj3vA",
+      "view_count": 24000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qtgPxGKDk9Q",
+      "title": "Guess the Song Before the Spiral Ends 🌀🎵 #shorts #guess",
+      "url": "https://www.youtube.com/shorts/qtgPxGKDk9Q",
+      "view_count": 62000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "mLibjhkh6E0",
+      "title": "Only Patient People Make It to the x1000… 🌀#shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/mLibjhkh6E0",
+      "view_count": 3100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "_8jUy-Slkf4",
+      "title": "6 Tries to Reach the Center 🌀 Which One Makes it ? #shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/_8jUy-Slkf4",
+      "view_count": 26000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "o85QF3V6ZSg",
+      "title": "From 3 Corners to 360 Corners 🤯 Satisfying Simulation #shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/o85QF3V6ZSg",
+      "view_count": 26000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "d7QBr7JgD88",
+      "title": "Can Any Ball Escape the Spike Trap? 🌀 Spiral Simulation #shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/d7QBr7JgD88",
+      "view_count": 2000000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "_rM7uHVS7UE",
+      "title": "50% vs 90% vs 105% Power: Who Gets the Cake? 🍰 Spiral Simulation #shorts #viral #trending",
+      "url": "https://www.youtube.com/shorts/_rM7uHVS7UE",
+      "view_count": 50000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "EIYn4W8IYag",
+      "title": "It Stopped at 99% Glass Broken… 💀 🌀 Spiral Simulation #shorts #viral #satisfying",
+      "url": "https://www.youtube.com/shorts/EIYn4W8IYag",
+      "view_count": 1600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "f6DAoDqVSiA",
+      "title": "20 Cities Enter. Only 1 Survives. 🌀 Spiral Simulation #shorts #satisfying #asmr #viral #trending",
+      "url": "https://www.youtube.com/shorts/f6DAoDqVSiA",
+      "view_count": 2200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "L-6ufu-LltQ",
+      "title": "8 Cities, 1 Spiral: Who Escapes First? 🌀 #shorts #viral #trending #trendingshorts",
+      "url": "https://www.youtube.com/shorts/L-6ufu-LltQ",
+      "view_count": 1900,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "xmV8Z2uX_QI",
+      "title": "Which Round Sounds Better? 🎵 1 vs 8 Marbles #shorts #satisfying #simulation #trending #viralvideo",
+      "url": "https://www.youtube.com/shorts/xmV8Z2uX_QI",
+      "view_count": 24000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:01Z",
+  "data_source": "youtube_public_ytdlp"
+}

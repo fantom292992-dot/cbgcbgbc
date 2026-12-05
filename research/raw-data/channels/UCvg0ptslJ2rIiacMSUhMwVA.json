@@ -1,0 +1,87 @@
+{
+  "channel_id": "UCvg0ptslJ2rIiacMSUhMwVA",
+  "channel_name": "MERIDIAN ",
+  "channel_url": "https://www.youtube.com/channel/UCvg0ptslJ2rIiacMSUhMwVA",
+  "channel_handle": "@MeridianRecon",
+  "primary_niche": "disasters-mysteries-3d",
+  "niches_seen": [
+    "disasters-mysteries-3d"
+  ],
+  "subscriber_count": 4170,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 7,
+  "videos_tab_count": 7,
+  "shorts_tab_count": 0,
+  "median_views": 37000,
+  "mean_views": 167071.4,
+  "max_views": 765000,
+  "min_views": 2500,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 269310,
+  "best_views_to_subs": 64.583,
+  "recent_videos": [
+    {
+      "video_id": "Q8lYMo60pl4",
+      "title": "Soyuz 11: Inside the Silent Descent (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=Q8lYMo60pl4",
+      "view_count": 2500,
+      "duration_sec": 710,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1laVFERjuog",
+      "title": "Apollo 13: Inside the Lifeboat (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=1laVFERjuog",
+      "view_count": 30000,
+      "duration_sec": 647,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eU9Ig86soPo",
+      "title": "Apollo 1: Inside the Fire (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=eU9Ig86soPo",
+      "view_count": 43000,
+      "duration_sec": 569,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nUJGCUGWXGk",
+      "title": "Columbia: After the Breakup (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=nUJGCUGWXGk",
+      "view_count": 269000,
+      "duration_sec": 656,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4_NZWowY0Ic",
+      "title": "Challenger: After the Breakup (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=4_NZWowY0Ic",
+      "view_count": 765000,
+      "duration_sec": 645,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SCJGouRIroo",
+      "title": "Chernobyl: The Night Reactor 4 Exploded (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=SCJGouRIroo",
+      "view_count": 37000,
+      "duration_sec": 446,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pSkLvrjRlzY",
+      "title": "How the Twin Towers Fell — 9/11 (3D Reconstruction)",
+      "url": "https://www.youtube.com/watch?v=pSkLvrjRlzY",
+      "view_count": 23000,
+      "duration_sec": 529,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:04Z",
+  "data_source": "youtube_public_ytdlp"
+}

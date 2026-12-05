@@ -1,0 +1,151 @@
+{
+  "channel_id": "UCUz7aTn50NtuQ2t_W1Sa4cg",
+  "channel_name": "Flashloop Twins",
+  "channel_url": "https://www.youtube.com/channel/UCUz7aTn50NtuQ2t_W1Sa4cg",
+  "channel_handle": "@flashloop_ai",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 3110,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 15,
+  "videos_tab_count": 15,
+  "shorts_tab_count": 0,
+  "median_views": 2600,
+  "mean_views": 30984.2,
+  "max_views": 261000,
+  "min_views": 500,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 3,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 261919,
+  "best_views_to_subs": 84.218,
+  "recent_videos": [
+    {
+      "video_id": "xpgCFweKBeo",
+      "title": "This Free Skill Makes Viral Roblox Shorts in One Prompt",
+      "url": "https://www.youtube.com/watch?v=xpgCFweKBeo",
+      "view_count": 8500,
+      "duration_sec": 380,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GSgjOopOG6k",
+      "title": "The Fastest Way To Make Viral Roblox \"In This Town\" Shorts (ONE PROMPT)",
+      "url": "https://www.youtube.com/watch?v=GSgjOopOG6k",
+      "view_count": 12000,
+      "duration_sec": 391,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jawXS3Advu4",
+      "title": "How To Make Viral Stickman Animated Shorts in ONE PROMPT (without claude)",
+      "url": "https://www.youtube.com/watch?v=jawXS3Advu4",
+      "view_count": 2600,
+      "duration_sec": 461,
+      "tab": "videos"
+    },
+    {
+      "video_id": "969KTCI3PJw",
+      "title": "How to Make Viral Roblox “In This Town” 3D Animations All From Your Phone (No Claude No Blender)",
+      "url": "https://www.youtube.com/watch?v=969KTCI3PJw",
+      "view_count": 92000,
+      "duration_sec": 462,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2t4RZ6j5O1I",
+      "title": "How to Make Viral Roblox “In This Town” 3D Animations With No Claude or Blender (One Prompt)",
+      "url": "https://www.youtube.com/watch?v=2t4RZ6j5O1I",
+      "view_count": 66000,
+      "duration_sec": 466,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IJT0jXZidkY",
+      "title": "How to Make Viral Roblox \"In This Town\" 3D Animations in One Prompt (FREE PRESET)",
+      "url": "https://www.youtube.com/watch?v=IJT0jXZidkY",
+      "view_count": 261000,
+      "duration_sec": 509,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bPyi4c4jdHc",
+      "title": "How I Create Viral Animated shorts with Claude (no set up needed)",
+      "url": "https://www.youtube.com/watch?v=bPyi4c4jdHc",
+      "view_count": 4000,
+      "duration_sec": 389,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HRdHlmyfZ18",
+      "title": "How I make $13,437/mo posting AI brainrot from my phone",
+      "url": "https://www.youtube.com/watch?v=HRdHlmyfZ18",
+      "view_count": 734,
+      "duration_sec": 612,
+      "tab": "videos"
+    },
+    {
+      "video_id": "acgnkcWVzw0",
+      "title": "I have 700k followers - how much does tiktok pay me?",
+      "url": "https://www.youtube.com/watch?v=acgnkcWVzw0",
+      "view_count": 618,
+      "duration_sec": 654,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OfCAd48J5-w",
+      "title": "How To Make Jean Phil Viral AI Influencer Videos (Free preset)",
+      "url": "https://www.youtube.com/watch?v=OfCAd48J5-w",
+      "view_count": 1500,
+      "duration_sec": 474,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HHEz-tTrTSM",
+      "title": "I Cloned A $33K/Mo Youtube channel With Claude + Flashloop",
+      "url": "https://www.youtube.com/watch?v=HHEz-tTrTSM",
+      "view_count": 2400,
+      "duration_sec": 367,
+      "tab": "videos"
+    },
+    {
+      "video_id": "30eJOzkNhNU",
+      "title": "How to Make Full Al Videos With One Prompt (FREE SKILL)",
+      "url": "https://www.youtube.com/watch?v=30eJOzkNhNU",
+      "view_count": 929,
+      "duration_sec": 465,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EaX1grcrQbo",
+      "title": "How to make Luca Maxim's Viral PS2 AI Videos (Free Preset)",
+      "url": "https://www.youtube.com/watch?v=EaX1grcrQbo",
+      "view_count": 11000,
+      "duration_sec": 461,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LDFf_-py7JM",
+      "title": "How a Faceless Channel Made $39K With GPT-6 Astra",
+      "url": "https://www.youtube.com/watch?v=LDFf_-py7JM",
+      "view_count": 982,
+      "duration_sec": 529,
+      "tab": "videos"
+    },
+    {
+      "video_id": "K1we4Hg6QKE",
+      "title": "I Tested MiniMax H3 vs Seedance 2.5 (Better Than Seedance)",
+      "url": "https://www.youtube.com/watch?v=K1we4Hg6QKE",
+      "view_count": 500,
+      "duration_sec": 415,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:30Z",
+  "data_source": "youtube_public_ytdlp"
+}

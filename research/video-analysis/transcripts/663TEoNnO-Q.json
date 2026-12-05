@@ -1,0 +1,236 @@
+{
+  "transcript_status": "available",
+  "cue_count": 44,
+  "word_count": 93,
+  "words_per_minute": 8.3,
+  "hook_0_3s": "",
+  "hook_3_5s": "",
+  "hook_5_10s": "",
+  "hook_10_30s": "",
+  "hook_30_60s": "",
+  "cues_sample": [
+    {
+      "start": 78.59,
+      "end": 78.6,
+      "text": ">> HUH."
+    },
+    {
+      "start": 78.6,
+      "end": 81.59,
+      "text": "[music]"
+    },
+    {
+      "start": 89.07,
+      "end": 89.08,
+      "text": "WOW."
+    },
+    {
+      "start": 89.08,
+      "end": 91.89,
+      "text": "[music]"
+    },
+    {
+      "start": 98.9,
+      "end": 98.91,
+      "text": "CAREFUL."
+    },
+    {
+      "start": 118.59,
+      "end": 118.6,
+      "text": "HUH."
+    },
+    {
+      "start": 123.78,
+      "end": 123.79,
+      "text": "OH."
+    },
+    {
+      "start": 123.79,
+      "end": 129.08,
+      "text": "WHAT THE HECK?"
+    },
+    {
+      "start": 144.68,
+      "end": 144.69,
+      "text": "I'm still here."
+    },
+    {
+      "start": 144.69,
+      "end": 148.68,
+      "text": ">> Watch this."
+    },
+    {
+      "start": 151.48,
+      "end": 151.49,
+      "text": "Too easy."
+    },
+    {
+      "start": 151.49,
+      "end": 157.98,
+      "text": "Bad idea."
+    },
+    {
+      "start": 159.88,
+      "end": 159.89,
+      "text": "I want a refund."
+    },
+    {
+      "start": 159.89,
+      "end": 165.28,
+      "text": "YES."
+    },
+    {
+      "start": 228.18,
+      "end": 228.19,
+      "text": "WOAH."
+    },
+    {
+      "start": 228.19,
+      "end": 234.18,
+      "text": "EASY."
+    },
+    {
+      "start": 236.45,
+      "end": 236.46,
+      "text": "AGAIN."
+    },
+    {
+      "start": 236.46,
+      "end": 238.28,
+      "text": "[sighs]"
+    },
+    {
+      "start": 238.29,
+      "end": 243.98,
+      "text": "YAY."
+    },
+    {
+      "start": 297.28,
+      "end": 297.29,
+      "text": "Okay, I'm a puddle now."
+    },
+    {
+      "start": 297.29,
+      "end": 302.88,
+      "text": "Woah."
+    },
+    {
+      "start": 429.29,
+      "end": 429.3,
+      "text": ">> 67%"
+    },
+    {
+      "start": 429.3,
+      "end": 430.99,
+      "text": ">> Ah."
+    },
+    {
+      "start": 431.0,
+      "end": 433.19,
+      "text": "Huh?"
+    },
+    {
+      "start": 434.79,
+      "end": 434.8,
+      "text": "Oh."
+    },
+    {
+      "start": 434.8,
+      "end": 437.79,
+      "text": ">> 120%"
+    },
+    {
+      "start": 437.8,
+      "end": 439.79,
+      "text": ">> Wow."
+    },
+    {
+      "start": 439.8,
+      "end": 441.69,
+      "text": "I'm still here."
+    },
+    {
+      "start": 441.69,
+      "end": 444.19,
+      "text": ">> Over 9,000%"
+    },
+    {
+      "start": 444.19,
+      "end": 456.49,
+      "text": ">> Oh."
+    },
+    {
+      "start": 458.88,
+      "end": 458.89,
+      "text": ">> Watch this. Yes."
+    },
+    {
+      "start": 458.89,
+      "end": 460.88,
+      "text": ">> My turn. I did it."
+    },
+    {
+      "start": 460.89,
+      "end": 463.38,
+      "text": ">> Too easy. Nice."
+    },
+    {
+      "start": 463.39,
+      "end": 466.28,
+      "text": ">> Careful now. Phew."
+    },
+    {
+      "start": 466.3,
+      "end": 469.38,
+      "text": ">> Bad idea. AH."
+    },
+    {
+      "start": 531.49,
+      "end": 531.5,
+      "text": "OOH."
+    },
+    {
+      "start": 531.5,
+      "end": 535.49,
+      "text": "WOAH."
+    },
+    {
+      "start": 542.59,
+      "end": 542.6,
+      "text": "CAREFUL."
+    },
+    {
+      "start": 542.6,
+      "end": 577.29,
+      "text": "WAIT, WAIT."
+    },
+    {
+      "start": 578.09,
+      "end": 578.1,
+      "text": "HUH."
+    },
+    {
+      "start": 578.1,
+      "end": 580.19,
+      "text": "HMM. HUH."
+    },
+    {
+      "start": 580.2,
+      "end": 594.69,
+      "text": "OH, YAY. HMM."
+    },
+    {
+      "start": 628.39,
+      "end": 628.4,
+      "text": ">> One hit."
+    },
+    {
+      "start": 628.4,
+      "end": 633.09,
+      "text": "Ten hits."
+    }
+  ],
+  "full_text": ">> HUH. [music] WOW. [music] CAREFUL. HUH. OH. WHAT THE HECK? I'm still here. >> Watch this. Too easy. Bad idea. I want a refund. YES. WOAH. EASY. AGAIN. [sighs] YAY. Okay, I'm a puddle now. Woah. >> 67% >> Ah. Huh? Oh. >> 120% >> Wow. I'm still here. >> Over 9,000% >> Oh. >> Watch this. Yes. >> My turn. I did it. >> Too easy. Nice. >> Careful now. Phew. >> Bad idea. AH. OOH. WOAH. CAREFUL. WAIT, WAIT. HUH. HMM. HUH. OH, YAY. HMM. >> One hit. Ten hits.",
+  "video_id": "663TEoNnO-Q",
+  "vtt_file": "663TEoNnO-Q.en.vtt"
+}

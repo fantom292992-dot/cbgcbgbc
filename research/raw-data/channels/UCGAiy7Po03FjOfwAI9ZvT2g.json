@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCGAiy7Po03FjOfwAI9ZvT2g",
+  "channel_name": "3DCrash",
+  "channel_url": "https://www.youtube.com/channel/UCGAiy7Po03FjOfwAI9ZvT2g",
+  "channel_handle": "@3dcrash",
+  "primary_niche": "disasters-mysteries-3d",
+  "niches_seen": [
+    "disasters-mysteries-3d"
+  ],
+  "subscriber_count": 32500,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 13000.0,
+  "mean_views": 49560,
+  "max_views": 383000,
+  "min_views": 1900,
+  "outlier_hits_2x_median": 8,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 8,
+  "strong_hits_100k": 3,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 96263,
+  "best_views_to_subs": 2.962,
+  "recent_videos": [
+    {
+      "video_id": "Mdnmvo_lxek",
+      "title": "3D Reconstruction of Nobuyuki Wakai's 250cc Fatal Crash",
+      "url": "https://www.youtube.com/watch?v=Mdnmvo_lxek",
+      "view_count": 8500,
+      "duration_sec": 362,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5hpUW3xYVik",
+      "title": "3D Reconstruction of the World Trade Center Collapse",
+      "url": "https://www.youtube.com/watch?v=5hpUW3xYVik",
+      "view_count": 2100,
+      "duration_sec": 673,
+      "tab": "videos"
+    },
+    {
+      "video_id": "f0MkimafT8c",
+      "title": "3D Reconstruction of the Hindenburg Accident",
+      "url": "https://www.youtube.com/watch?v=f0MkimafT8c",
+      "view_count": 2500,
+      "duration_sec": 471,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2p0FwawDcM4",
+      "title": "3D Reconstruction of the Learjet 60 Crash",
+      "url": "https://www.youtube.com/watch?v=2p0FwawDcM4",
+      "view_count": 96000,
+      "duration_sec": 498,
+      "tab": "videos"
+    },
+    {
+      "video_id": "neY359B3zcc",
+      "title": "3D Reconstruction of the Attempted Hijacking of Flydubai Flight FZ1073",
+      "url": "https://www.youtube.com/watch?v=neY359B3zcc",
+      "view_count": 3000,
+      "duration_sec": 431,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5ERG8stizv0",
+      "title": "3D Reconstruction of Roland Ratzenberger’s Fatal F1 Crash",
+      "url": "https://www.youtube.com/watch?v=5ERG8stizv0",
+      "view_count": 143000,
+      "duration_sec": 427,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-bckJcIsAgQ",
+      "title": "3D Reconstruction of Tupac’s Fatal Shooting",
+      "url": "https://www.youtube.com/watch?v=-bckJcIsAgQ",
+      "view_count": 4300,
+      "duration_sec": 434,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SmYKOE5LPB4",
+      "title": "3D Reconstruction of Senna and Prost’s Controversial 1989 F1 Crash",
+      "url": "https://www.youtube.com/watch?v=SmYKOE5LPB4",
+      "view_count": 36000,
+      "duration_sec": 509,
+      "tab": "videos"
+    },
+    {
+      "video_id": "W-yMW4kVv3s",
+      "title": "3D Reconstruction of the Attack on Donald Trump",
+      "url": "https://www.youtube.com/watch?v=W-yMW4kVv3s",
+      "view_count": 2400,
+      "duration_sec": 378,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Er15-xbN6rc",
+      "title": "3D Reconstruction of Anne Heche’s Fatal Crash",
+      "url": "https://www.youtube.com/watch?v=Er15-xbN6rc",
+      "view_count": 41000,
+      "duration_sec": 381,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vsYCgJnLWHE",
+      "title": "3D Reconstruction of Jim Clark’s Fatal Crash",
+      "url": "https://www.youtube.com/watch?v=vsYCgJnLWHE",
+      "view_count": 112000,
+      "duration_sec": 373,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MzFV76_drRQ",
+      "title": "How U.S. Captured Nicolás Maduro?",
+      "url": "https://www.youtube.com/watch?v=MzFV76_drRQ",
+      "view_count": 1900,
+      "duration_sec": 363,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cfVV50-LHkk",
+      "title": "3D Reconstruction of Shoya Tomizawa’s Fatal Moto2 Crash",
+      "url": "https://www.youtube.com/watch?v=cfVV50-LHkk",
+      "view_count": 35000,
+      "duration_sec": 393,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8IOipLYx09c",
+      "title": "3D Reconstruction of Vince Zampella's Fatal Crash",
+      "url": "https://www.youtube.com/watch?v=8IOipLYx09c",
+      "view_count": 14000,
+      "duration_sec": 327,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZGEwnWuxn5A",
+      "title": "3D Reconstruction of Fernando Alonso's 2016 Formula 1 Crash",
+      "url": "https://www.youtube.com/watch?v=ZGEwnWuxn5A",
+      "view_count": 8000,
+      "duration_sec": 485,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8AxqS_8C3ZU",
+      "title": "3D Reconstruction of the Apollo 13 Disaster",
+      "url": "https://www.youtube.com/watch?v=8AxqS_8C3ZU",
+      "view_count": 3500,
+      "duration_sec": 489,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eQ05aMBYfGU",
+      "title": "3D Reconstruction of Ronnie Peterson's Formula 1 Fatal Crash",
+      "url": "https://www.youtube.com/watch?v=eQ05aMBYfGU",
+      "view_count": 15000,
+      "duration_sec": 464,
+      "tab": "videos"
+    },
+    {
+      "video_id": "P3Uz_qs2Dcc",
+      "title": "3D Reconstruction of Marco Simoncelli's MotoGP Fatal Crash",
+      "url": "https://www.youtube.com/watch?v=P3Uz_qs2Dcc",
+      "view_count": 383000,
+      "duration_sec": 311,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2ypc8CIqwHw",
+      "title": "3D Reconstruction of Tom Pryce's Fatal Formula 1 Crash",
+      "url": "https://www.youtube.com/watch?v=2ypc8CIqwHw",
+      "view_count": 68000,
+      "duration_sec": 370,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RQ_VJLnbU_g",
+      "title": "3D Reconstruction of Jann Mardenborough's Crash",
+      "url": "https://www.youtube.com/watch?v=RQ_VJLnbU_g",
+      "view_count": 12000,
+      "duration_sec": 387,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:05Z",
+  "data_source": "youtube_public_ytdlp"
+}

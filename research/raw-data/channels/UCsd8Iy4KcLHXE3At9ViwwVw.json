@@ -1,0 +1,95 @@
+{
+  "channel_id": "UCsd8Iy4KcLHXE3At9ViwwVw",
+  "channel_name": "DT Build Without Shutdown",
+  "channel_url": "https://www.youtube.com/channel/UCsd8Iy4KcLHXE3At9ViwwVw",
+  "channel_handle": "@DTBuildWithoutShutdown",
+  "primary_niche": "architecture-megaprojects",
+  "niches_seen": [
+    "architecture-megaprojects"
+  ],
+  "subscriber_count": 4330,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 8,
+  "videos_tab_count": 0,
+  "shorts_tab_count": 8,
+  "median_views": 1200.0,
+  "mean_views": 611207.9,
+  "max_views": 4800000,
+  "min_views": 263,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 3,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 4849980,
+  "best_views_to_subs": 1120.088,
+  "recent_videos": [
+    {
+      "video_id": "U3f_D70HO4k",
+      "title": "Why This Highway Wall Is Built From the Top Down",
+      "url": "https://www.youtube.com/shorts/U3f_D70HO4k",
+      "view_count": 36000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "-1Zm0_wgMZ0",
+      "title": "This Interstate Gets Rebuilt While You Sleep",
+      "url": "https://www.youtube.com/shorts/-1Zm0_wgMZ0",
+      "view_count": 263,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "KW0dHfHPxMY",
+      "title": "They Drilled Right Through This Bridge's Footing",
+      "url": "https://www.youtube.com/shorts/KW0dHfHPxMY",
+      "view_count": 49000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Juox_i4pEd8",
+      "title": "Why This Giant Wind Turbine Floats on the Ocean",
+      "url": "https://www.youtube.com/shorts/Juox_i4pEd8",
+      "view_count": 1200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "0rmQ2IfYFXA",
+      "title": "They Swapped This Interstate Bridge in 20 Hours",
+      "url": "https://www.youtube.com/shorts/0rmQ2IfYFXA",
+      "view_count": 1200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "omy-hdNCTDo",
+      "title": "Why Every Sink Pipe Bends Into a U (It’s Not for Rings) ?",
+      "url": "https://www.youtube.com/shorts/omy-hdNCTDo",
+      "view_count": 1000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "1pgH_D6_azk",
+      "title": "How a Highway Bridge Gets Replaced in 48 Hours #shorts",
+      "url": "https://www.youtube.com/shorts/1pgH_D6_azk",
+      "view_count": 1000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "sTbtX3swvxE",
+      "title": "How Offshore Wind Turbines Are Built Underwater (3D Animation) #shorts",
+      "url": "https://www.youtube.com/shorts/sTbtX3swvxE",
+      "view_count": 4800000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:56Z",
+  "data_source": "youtube_public_ytdlp"
+}

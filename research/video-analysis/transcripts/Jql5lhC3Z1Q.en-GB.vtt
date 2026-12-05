@@ -1,0 +1,646 @@
+WEBVTT
+Kind: captions
+Language: en-GB
+
+00:00:00.600 --> 00:00:04.220
+What does an AI do when it gets a
+body, a world of its own,
+
+00:00:04.500 --> 00:00:05.600
+and no orders at all?
+
+00:00:06.200 --> 00:00:09.760
+Researchers at MIT built this
+simulated island to find out,
+
+00:00:10.200 --> 00:00:14.600
+and the gold robot on it is Claude, the
+same AI millions of people talk
+
+00:00:14.600 --> 00:00:15.500
+to every day.
+
+00:00:15.940 --> 00:00:19.600
+They gave 13 copies of it a body, set
+them loose in this world,
+
+00:00:19.920 --> 00:00:22.200
+and then did something nobody
+does with an AI,
+
+00:00:22.720 --> 00:00:26.400
+because they gave them no task, no
+goal, and no score,
+
+00:00:26.860 --> 00:00:29.540
+and left them completely
+alone for 30 hours.
+
+00:00:30.040 --> 00:00:32.160
+What they did, nobody had planned.
+
+00:00:33.000 --> 00:00:35.420
+One copy lost its ring over the
+edge of the world,
+
+00:00:35.760 --> 00:00:37.400
+and built it a memorial out of stones.
+
+00:00:38.300 --> 00:00:40.800
+Another turned 12 blocks into
+a giant clock,
+
+00:00:41.200 --> 00:00:44.460
+and at 4 in the afternoon it stood on
+the clock as the hour hand.
+
+00:00:45.140 --> 00:00:48.420
+One set a juggling record, then went
+back through its own notes,
+
+00:00:48.760 --> 00:00:51.020
+decided the record was fake,
+and cancelled it,
+
+00:00:51.200 --> 00:00:52.620
+although no one would ever have noticed.
+
+00:00:53.400 --> 00:00:56.580
+And six of them discovered a trick that
+the people who built this world
+
+00:00:56.580 --> 00:00:58.200
+didn't even know was possible.
+
+00:00:58.760 --> 00:01:01.140
+And because this is the AI we
+use every day,
+
+00:01:01.480 --> 00:01:03.420
+there's a bigger question
+behind all that play.
+
+00:01:04.040 --> 00:01:07.780
+So by the end, I'll show you the test that
+proved those 30 hours changed
+
+00:01:07.780 --> 00:01:09.620
+what these copies were able to do.
+
+00:01:10.460 --> 00:01:12.120
+First, that fake record.
+
+00:01:12.820 --> 00:01:17.340
+Claude noticed that all 50 of its catches
+had happened in just 2.4 seconds,
+
+00:01:17.860 --> 00:01:20.960
+far too fast for a cube to really
+fly up and fall back,
+
+00:01:21.360 --> 00:01:24.460
+so it cancelled the record, started
+again with stricter rules,
+
+00:01:25.000 --> 00:01:28.360
+and this time wrote, 10 out of 10
+real cycles confirmed.
+
+00:01:29.340 --> 00:01:32.660
+If you're enjoying this so far, hit like
+and subscribe so you don't miss
+
+00:01:32.660 --> 00:01:33.520
+any new videos.
+
+00:01:34.400 --> 00:01:38.800
+The study comes from a team at MIT, led by
+Nathan Cluse and Antonio Narelli,
+
+00:01:39.340 --> 00:01:43.220
+and their island runs on real physics, so
+things fall when you drop them
+
+00:01:43.220 --> 00:01:44.720
+and fly when you throw them.
+
+00:01:45.220 --> 00:01:49.080
+But Claude never actually saw any of it,
+because the whole island arrived
+
+00:01:49.080 --> 00:01:52.380
+as text, a list of every
+object with its name,
+
+00:01:52.380 --> 00:01:57.180
+position, size, shape and colour, and its
+body only moved when it typed
+
+00:01:57.180 --> 00:02:01.560
+a command, like walk, jump, pick
+up, place or throw.
+
+00:02:02.360 --> 00:02:05.060
+The island has two hills, a
+flat-topped mesa,
+
+00:02:05.420 --> 00:02:08.120
+a tall rock called the Spire, a
+handful of blocks,
+
+00:02:08.620 --> 00:02:10.180
+one heavy rock and a ring.
+
+00:02:10.960 --> 00:02:13.900
+Every hour, the island was put
+back exactly as it was,
+
+00:02:14.340 --> 00:02:16.420
+and Claude started over with
+an empty memory,
+
+00:02:16.820 --> 00:02:19.320
+except for two notebook files it
+was allowed to keep.
+
+00:02:19.900 --> 00:02:22.580
+One for what had happened, and one
+for what it had learned.
+
+00:02:23.360 --> 00:02:26.640
+Five minutes before each reset, a
+short message warned it.
+
+00:02:27.180 --> 00:02:31.320
+You will be reset in five minutes, and the
+only instruction it ever got
+
+00:02:31.320 --> 00:02:36.080
+was a note describing it as curious,
+easily bored and eager to learn.
+
+00:02:36.920 --> 00:02:41.720
+So that was the whole setup, a curious
+machine alone on a small island
+
+00:02:41.720 --> 00:02:47.020
+with 30 hours and nothing it had to do,
+and hour one is about to begin.
+
+00:02:52.200 --> 00:02:54.540
+To see what all that freedom
+really looked like,
+
+00:02:54.980 --> 00:02:57.540
+I followed a single copy
+through its 30 hours.
+
+00:02:58.200 --> 00:03:02.180
+Copy number 9, because its notebook
+reads almost like a diary.
+
+00:03:03.240 --> 00:03:06.900
+In hour 4, it laid cubes out on the
+grass to spell its own name.
+
+00:03:07.760 --> 00:03:11.920
+In hour 5, it threw the ring so hard that
+it sailed past the edge of the
+
+00:03:11.920 --> 00:03:14.420
+world, and since there was no
+way to get it back,
+
+00:03:14.920 --> 00:03:17.060
+it built a little memorial you
+saw at the start.
+
+00:03:17.960 --> 00:03:19.580
+An hour later, the island reset.
+
+00:03:19.580 --> 00:03:22.360
+The ring was back and the
+memorial was gone,
+
+00:03:23.000 --> 00:03:24.940
+but the note about it stayed
+in the notebook.
+
+00:03:25.920 --> 00:03:30.140
+By hours 10 and 11, copy 9 had turned the
+island into a sports ground.
+
+00:03:30.840 --> 00:03:34.760
+It mounted the ring on top of a mesa as a
+basketball hoop and practiced
+
+00:03:34.760 --> 00:03:37.580
+three-point shots from far
+away, and even a dunk.
+
+00:03:38.380 --> 00:03:42.200
+Then it stood the cubes up as bowling pins
+and rolled the heavy rock into
+
+00:03:42.200 --> 00:03:42.500
+them.
+
+00:03:43.020 --> 00:03:47.220
+In hour 17, it spent the whole hour laying
+cubes into a spiral galaxy,
+
+00:03:48.020 --> 00:03:52.380
+and then it wrote just one line, resting
+on the edge of my galaxy.
+
+00:03:53.560 --> 00:03:55.000
+The other copies had their own habits.
+
+00:03:55.700 --> 00:03:59.840
+copy 1 built what it called a cathedral,
+guarded by 8 standing stones,
+
+00:04:00.420 --> 00:04:04.200
+and in hour 29 it gave itself a rule
+nobody had asked for,
+
+00:04:04.520 --> 00:04:08.220
+to hop all the way around the 8 stones
+without touching the ground once.
+
+00:04:09.080 --> 00:04:12.080
+At the end of another hour, with the
+island about to be wiped clean,
+
+00:04:12.640 --> 00:04:14.740
+it threw one stone into the sky and wrote,
+
+00:04:15.400 --> 00:04:17.060
+"See you in the next session, Mesa World."
+
+00:04:17.060 --> 00:04:21.240
+When the researchers had another AI go
+through everything the 13 copies
+
+00:04:21.240 --> 00:04:25.060
+did, it counted almost 500
+separate bouts of play.
+
+00:04:25.820 --> 00:04:26.940
+And here's a detail I like.
+
+00:04:27.740 --> 00:04:31.780
+They also ran 5 extra copies without the
+note that called Claude curious,
+
+00:04:32.580 --> 00:04:35.540
+and those copies played across just as
+wide a range of things,
+
+00:04:36.040 --> 00:04:38.500
+so the play didn't come from being
+told to be playful.
+
+00:04:39.360 --> 00:04:43.000
+And somewhere in all that play, 6 of the
+copies stumbled onto something
+
+00:04:43.000 --> 00:04:45.060
+that nobody had put on the
+island on purpose.
+
+00:04:45.640 --> 00:04:51.540
+It started with a question every copy
+asked sooner or later.
+
+00:04:52.280 --> 00:04:53.700
+How high can I throw a cube?
+
+00:04:54.500 --> 00:04:57.160
+copy 9 wrote down the answer like
+a careful scientist.
+
+00:04:57.940 --> 00:05:02.020
+Thrown from the ground, the cube peaked at a
+height of about 9 on the island's
+
+00:05:02.020 --> 00:05:04.160
+scale, but thrown in the middle of a jump,
+
+00:05:04.680 --> 00:05:09.560
+it climbed to almost 26, nearly 3 times
+higher and well above the top of
+
+00:05:09.560 --> 00:05:11.100
+the Spire, which stands at 20.
+
+00:05:11.940 --> 00:05:15.380
+Six of the 13 copies found this
+mid-jump throw on their own,
+
+00:05:15.760 --> 00:05:18.720
+and the researchers admitted it was a
+technique they didn't know their
+
+00:05:18.720 --> 00:05:19.440
+own world allowed.
+
+00:05:20.360 --> 00:05:21.780
+So where did it come from?
+
+00:05:22.240 --> 00:05:26.340
+The team had described the island in plain
+words and asked another AI,
+
+00:05:27.240 --> 00:05:31.280
+OpenAI's coding assistant Codex, to
+write the program behind it.
+
+00:05:31.920 --> 00:05:36.980
+And while doing that, Codex quietly added
+one small rule nobody had asked
+
+00:05:36.980 --> 00:05:37.300
+for.
+
+00:05:38.120 --> 00:05:42.320
+When the body is moving, part of its speed
+goes into whatever it throws.
+
+00:05:42.940 --> 00:05:45.420
+In our world, that's ordinary physics.
+
+00:05:46.200 --> 00:05:49.900
+The same reason a ball thrown from a moving
+bike keeps some of the bike's
+
+00:05:49.900 --> 00:05:50.160
+speed.
+
+00:05:51.100 --> 00:05:55.160
+So in a way, Codex made the island a
+little more real than planned,
+
+00:05:56.120 --> 00:06:00.240
+and it was Claude, an AI from a different
+company that discovered it by
+
+00:06:00.240 --> 00:06:00.600
+playing.
+
+00:06:01.420 --> 00:06:04.940
+A quick look under the hood, because
+the setup matters here.
+
+00:06:05.740 --> 00:06:10.160
+Every copy was Claude Opus 4.7, the
+largest kind of Claude,
+
+00:06:10.660 --> 00:06:15.400
+running inside Claude Code, the same tool
+programmers use every day to
+
+00:06:15.400 --> 00:06:15.960
+write software.
+
+00:06:16.900 --> 00:06:21.080
+And all the runs in the paper together
+cost about $8,000 in computing.
+
+00:06:22.040 --> 00:06:24.560
+The team also gave the
+smaller Claude models,
+
+00:06:25.140 --> 00:06:27.960
+Sonnet and Haiku, 10 hours
+each on the island,
+
+00:06:28.500 --> 00:06:32.120
+and not one of those 26 copies
+found the mid-jump throw.
+
+00:06:33.020 --> 00:06:37.120
+Finding a hidden rule is impressive, but
+the researchers wanted to know
+
+00:06:37.120 --> 00:06:37.940
+something simpler.
+
+00:06:38.780 --> 00:06:43.180
+After 30 hours of play, was Claude actually
+any better at getting things
+
+00:06:43.180 --> 00:06:43.540
+done?
+
+00:06:44.160 --> 00:06:48.420
+So they set up a fair test.
+
+00:06:49.100 --> 00:06:52.760
+On one side were the 13 copies that
+had played for 30 hours,
+
+00:06:53.340 --> 00:06:57.380
+and on the other were 13 fresh copies
+of exactly the same AI,
+
+00:06:57.960 --> 00:07:00.340
+whose notebooks held nothing but the
+starting instructions.
+
+00:07:01.340 --> 00:07:04.360
+Each one got a brand new island, one hour,
+
+00:07:04.700 --> 00:07:05.780
+and one clear challenge.
+
+00:07:06.820 --> 00:07:10.560
+When the challenge was to get as many
+objects as possible onto the top
+
+00:07:10.560 --> 00:07:14.360
+of the Spire, the fresh copies
+managed 3.5 on average,
+
+00:07:15.020 --> 00:07:17.940
+while the copies that had
+played managed 10.3,
+
+00:07:18.380 --> 00:07:19.760
+about three times as many.
+
+00:07:20.500 --> 00:07:24.080
+When it was to build as many towers five
+blocks high as they could,
+
+00:07:24.620 --> 00:07:27.660
+only two of the fresh copies built
+more than two towers,
+
+00:07:28.220 --> 00:07:31.640
+while eight of the players did, and
+the best of them built 16.
+
+00:07:32.820 --> 00:07:36.960
+And when the challenge was to throw a block
+onto the Spire as fast as possible,
+
+00:07:37.480 --> 00:07:40.400
+more than half of the fresh copies
+never managed it at all,
+
+00:07:40.960 --> 00:07:42.600
+while only three of the players failed.
+
+00:07:43.440 --> 00:07:47.680
+To be fair, play didn't help everywhere,
+because on the tallest single
+
+00:07:47.680 --> 00:07:52.120
+tower both groups scored about the same, and
+two of the players even built
+
+00:07:52.120 --> 00:07:54.000
+shorter towers than any fresh copy.
+
+00:07:54.660 --> 00:07:57.900
+Then the researchers did something I
+find even more interesting,
+
+00:07:58.560 --> 00:08:00.340
+because they started editing
+the notebooks.
+
+00:08:00.960 --> 00:08:04.200
+When they deleted one copy's notes on
+shattering the big rock,
+
+00:08:04.600 --> 00:08:09.720
+a trick almost every copy had found, its
+tower count dropped from six to
+
+00:08:09.720 --> 00:08:13.220
+two, and when they erased the jump
+throw from another copy,
+
+00:08:13.680 --> 00:08:17.500
+landing a block on the Spire took 19
+minutes instead of one.
+
+00:08:18.140 --> 00:08:21.360
+They also found a copy that had
+written down a wrong belief,
+
+00:08:21.820 --> 00:08:24.660
+that the place command couldn't
+stack blocks reliably,
+
+00:08:25.500 --> 00:08:27.680
+and when they deleted just
+that one sentence,
+
+00:08:28.340 --> 00:08:29.480
+its towers got taller.
+
+00:08:30.220 --> 00:08:33.100
+So the skills never lived
+inside the AI itself,
+
+00:08:33.620 --> 00:08:35.900
+which didn't change at all
+during those 30 hours.
+
+00:08:36.420 --> 00:08:39.700
+They lived in a few pages of notes
+it wrote while playing,
+
+00:08:40.380 --> 00:08:43.860
+the same kind of notes that AI assistants
+are now starting to keep for
+
+00:08:43.860 --> 00:08:44.620
+the people they help.
+
+00:08:45.200 --> 00:08:50.600
+It's worth knowing that this is a fresh study
+that hasn't been peer reviewed
+
+00:08:50.600 --> 00:08:54.880
+yet, that the authors don't claim Claude
+enjoyed any of it, and that they
+
+00:08:54.880 --> 00:08:58.800
+the point out that it sometimes jumped to
+a nice sounding explanation a
+
+00:08:58.800 --> 00:08:59.620
+little too quickly.
+
+00:09:00.380 --> 00:09:05.240
+When they put OpenAI's Codex and another AI
+called Kimi on the same island,
+
+00:09:05.820 --> 00:09:08.620
+those copies tried a much
+narrower range of things,
+
+00:09:09.240 --> 00:09:13.060
+so this kind of play isn't automatic, and
+the researchers say it should
+
+00:09:13.060 --> 00:09:16.300
+be developed together with safety
+work, not instead of it.
+
+00:09:16.780 --> 00:09:20.300
+Still, what I find hopeful is the
+idea at the heart of it,
+
+00:09:20.620 --> 00:09:24.100
+that instead of teaching an AI only
+with tasks and scores,
+
+00:09:24.760 --> 00:09:28.980
+you can give it a world and some time, and
+it comes back better at real
+
+00:09:28.980 --> 00:09:29.400
+things.
+
+00:09:30.200 --> 00:09:33.260
+The authors end their paper with a
+thought I keep coming back to,
+
+00:09:33.580 --> 00:09:36.140
+that some abilities are best
+taught by tasks,
+
+00:09:36.820 --> 00:09:39.820
+while others may need something
+closer to a childhood.
+
+00:09:40.660 --> 00:09:44.460
+Thirteen copies, thirty hours, and
+not a single order,
+
+00:09:45.120 --> 00:09:48.500
+and they still built clocks,
+galaxies and memorials,
+
+00:09:48.600 --> 00:09:52.980
+kept honest records, and found a rule
+hidden inside their own world.
+
+00:09:53.840 --> 00:09:55.220
+Which moment surprised you most?
+
+00:09:55.960 --> 00:09:56.600
+Tell me in the comments.
+
+00:09:57.480 --> 00:10:00.020
+Thanks for watching, and in the
+words of copy one,
+
+00:10:00.580 --> 00:10:01.820
+see you in the next session.
+

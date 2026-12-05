@@ -1,0 +1,66 @@
+{
+  "transcript_status": "available",
+  "cue_count": 10,
+  "word_count": 63,
+  "words_per_minute": 180.0,
+  "hook_0_3s": "A soldier placed a hyper-realistic prosthetic hand on his partner's",
+  "hook_3_5s": "prosthetic hand on his partner's shoulder. While his real gun remained",
+  "hook_5_10s": "shoulder. While his real gun remained hidden behind his back. He then raised his other hand to pretend as if he were",
+  "hook_10_30s": "his other hand to pretend as if he were surrendering to the enemies. Thinking he was unarmed, the enemies lowered their guns. But the next moment, the soldier pulled out the hidden gun and launched a surprise attack on them.",
+  "hook_30_60s": "",
+  "cues_sample": [
+    {
+      "start": 1.81,
+      "end": 1.86,
+      "text": "A soldier placed a hyper-realistic"
+    },
+    {
+      "start": 1.86,
+      "end": 3.48,
+      "text": "prosthetic hand on his partner's"
+    },
+    {
+      "start": 3.53,
+      "end": 5.64,
+      "text": "shoulder. While his real gun remained"
+    },
+    {
+      "start": 5.7,
+      "end": 8.24,
+      "text": "hidden behind his back. He then raised"
+    },
+    {
+      "start": 8.31,
+      "end": 11.09,
+      "text": "his other hand to pretend as if he were"
+    },
+    {
+      "start": 11.16,
+      "end": 13.72,
+      "text": "surrendering to the enemies. Thinking"
+    },
+    {
+      "start": 13.77,
+      "end": 15.44,
+      "text": "he was unarmed, the enemies lowered"
+    },
+    {
+      "start": 15.49,
+      "end": 17.25,
+      "text": "their guns. But the next moment, the"
+    },
+    {
+      "start": 17.29,
+      "end": 18.75,
+      "text": "soldier pulled out the hidden gun and"
+    },
+    {
+      "start": 18.79,
+      "end": 21.18,
+      "text": "launched a surprise attack on them."
+    }
+  ],
+  "full_text": "A soldier placed a hyper-realistic prosthetic hand on his partner's shoulder. While his real gun remained hidden behind his back. He then raised his other hand to pretend as if he were surrendering to the enemies. Thinking he was unarmed, the enemies lowered their guns. But the next moment, the soldier pulled out the hidden gun and launched a surprise attack on them.",
+  "video_id": "7Ghl2t3irDA",
+  "vtt_file": "7Ghl2t3irDA.en-US.vtt"
+}

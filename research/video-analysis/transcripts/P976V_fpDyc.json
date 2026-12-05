@@ -1,0 +1,96 @@
+{
+  "transcript_status": "available",
+  "cue_count": 16,
+  "word_count": 48,
+  "words_per_minute": 92.9,
+  "hook_0_3s": "Don't wake me, I'm not dreaming. [music]",
+  "hook_3_5s": "I'm not dreaming. [music] Don't wake",
+  "hook_5_10s": "Don't wake me, I'm not dreaming. [music] Past lives",
+  "hook_10_30s": "[music] Past lives couldn't ever hold me down, lost [music] love when it's right in front of me. I got this [music] strange feeling and [music] I know it's been around past lives couldn't ever",
+  "hook_30_60s": "lives couldn't ever",
+  "cues_sample": [
+    {
+      "start": 2.49,
+      "end": 2.5,
+      "text": "Don't wake me,"
+    },
+    {
+      "start": 2.5,
+      "end": 4.89,
+      "text": "I'm not dreaming. [music]"
+    },
+    {
+      "start": 4.9,
+      "end": 5.99,
+      "text": "Don't wake"
+    },
+    {
+      "start": 6.0,
+      "end": 6.79,
+      "text": "me,"
+    },
+    {
+      "start": 6.8,
+      "end": 9.81,
+      "text": "I'm not dreaming."
+    },
+    {
+      "start": 9.82,
+      "end": 11.69,
+      "text": "[music] Past lives"
+    },
+    {
+      "start": 11.7,
+      "end": 14.59,
+      "text": "couldn't ever hold me down,"
+    },
+    {
+      "start": 15.71,
+      "end": 15.72,
+      "text": "lost"
+    },
+    {
+      "start": 15.72,
+      "end": 16.69,
+      "text": "[music] love"
+    },
+    {
+      "start": 16.7,
+      "end": 18.99,
+      "text": "when it's right in front of me."
+    },
+    {
+      "start": 19.0,
+      "end": 19.99,
+      "text": "I"
+    },
+    {
+      "start": 20.0,
+      "end": 21.99,
+      "text": "got this [music]"
+    },
+    {
+      "start": 22.0,
+      "end": 23.49,
+      "text": "strange feeling"
+    },
+    {
+      "start": 23.5,
+      "end": 26.84,
+      "text": "and"
+    },
+    {
+      "start": 29.09,
+      "end": 29.1,
+      "text": "[music] I know it's been around past"
+    },
+    {
+      "start": 29.1,
+      "end": 32.1,
+      "text": "lives couldn't ever"
+    }
+  ],
+  "full_text": "Don't wake me, I'm not dreaming. [music] Don't wake me, I'm not dreaming. [music] Past lives couldn't ever hold me down, lost [music] love when it's right in front of me. I got this [music] strange feeling and [music] I know it's been around past lives couldn't ever",
+  "video_id": "P976V_fpDyc",
+  "vtt_file": "P976V_fpDyc.en.vtt"
+}

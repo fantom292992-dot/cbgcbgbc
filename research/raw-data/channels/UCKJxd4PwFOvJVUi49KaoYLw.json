@@ -1,0 +1,159 @@
+{
+  "channel_id": "UCKJxd4PwFOvJVUi49KaoYLw",
+  "channel_name": "backitdev",
+  "channel_url": "https://www.youtube.com/channel/UCKJxd4PwFOvJVUi49KaoYLw",
+  "channel_handle": "@backitdev",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 1850,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 16,
+  "videos_tab_count": 16,
+  "shorts_tab_count": 0,
+  "median_views": 1213.5,
+  "mean_views": 11760.6,
+  "max_views": 147000,
+  "min_views": 511,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 1,
+  "strong_hits_100k": 1,
+  "repeatability_status": "isolated_viral",
+  "discovered_video_count": 1,
+  "best_discovered_views": 147573,
+  "best_views_to_subs": 79.769,
+  "recent_videos": [
+    {
+      "video_id": "G_3Ym66X010",
+      "title": "I Simulated 300,000 Generations of Evolution (It Broke)",
+      "url": "https://www.youtube.com/watch?v=G_3Ym66X010",
+      "view_count": 1600,
+      "duration_sec": 915,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KgFt-UwpaU0",
+      "title": "1,000 AIs Learned to Survive. Then I Changed One Rule.",
+      "url": "https://www.youtube.com/watch?v=KgFt-UwpaU0",
+      "view_count": 147000,
+      "duration_sec": 837,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sWNPS2tpNIM",
+      "title": "If Mario Dies, My PC Dies",
+      "url": "https://www.youtube.com/watch?v=sWNPS2tpNIM",
+      "view_count": 2400,
+      "duration_sec": 593,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1lhSEnjoIxE",
+      "title": "I Spent 30 Days Making a Game With Claude... I Almost Quit",
+      "url": "https://www.youtube.com/watch?v=1lhSEnjoIxE",
+      "view_count": 612,
+      "duration_sec": 1486,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5MfboaO4A5k",
+      "title": "Game Development in a Nutshell",
+      "url": "https://www.youtube.com/watch?v=5MfboaO4A5k",
+      "view_count": 768,
+      "duration_sec": 417,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Q5dYYekZyS4",
+      "title": "Why I Hate Making Multiplayer Games..",
+      "url": "https://www.youtube.com/watch?v=Q5dYYekZyS4",
+      "view_count": 728,
+      "duration_sec": 513,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BQ14Fdhvl2w",
+      "title": "This Langauge Is Worse Than I Thought",
+      "url": "https://www.youtube.com/watch?v=BQ14Fdhvl2w",
+      "view_count": 511,
+      "duration_sec": 311,
+      "tab": "videos"
+    },
+    {
+      "video_id": "z7SzIOUwPSY",
+      "title": "The Most Hated Language: BRAINF*CK",
+      "url": "https://www.youtube.com/watch?v=z7SzIOUwPSY",
+      "view_count": 827,
+      "duration_sec": 420,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FJrU5LW5r0M",
+      "title": "Can I Publish a Game in 7 DAYS?",
+      "url": "https://www.youtube.com/watch?v=FJrU5LW5r0M",
+      "view_count": 663,
+      "duration_sec": 420,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zaOCjrWvWlo",
+      "title": "My life has changed...",
+      "url": "https://www.youtube.com/watch?v=zaOCjrWvWlo",
+      "view_count": 792,
+      "duration_sec": 455,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BPfifz7_2zg",
+      "title": "He said I Couldn’t make Minecraft... So I made it",
+      "url": "https://www.youtube.com/watch?v=BPfifz7_2zg",
+      "view_count": 1900,
+      "duration_sec": 525,
+      "tab": "videos"
+    },
+    {
+      "video_id": "p7MRQy8yDoE",
+      "title": "These are my SECRETS (EMOTIONAL)",
+      "url": "https://www.youtube.com/watch?v=p7MRQy8yDoE",
+      "view_count": 668,
+      "duration_sec": 239,
+      "tab": "videos"
+    },
+    {
+      "video_id": "y0nanqbWKmg",
+      "title": "I nearly added a grappling gun to my game, but the the drill stopped me | unity devlog #4",
+      "url": "https://www.youtube.com/watch?v=y0nanqbWKmg",
+      "view_count": 3000,
+      "duration_sec": 341,
+      "tab": "videos"
+    },
+    {
+      "video_id": "d_7TU6Tgv9M",
+      "title": "I implemented your suggestions to my dream game in Unity | unity devlog #3",
+      "url": "https://www.youtube.com/watch?v=d_7TU6Tgv9M",
+      "view_count": 2700,
+      "duration_sec": 565,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GOWly9NSZDI",
+      "title": "Adding new weapons to my game | unity devlog #2",
+      "url": "https://www.youtube.com/watch?v=GOWly9NSZDI",
+      "view_count": 6000,
+      "duration_sec": 500,
+      "tab": "videos"
+    },
+    {
+      "video_id": "UUCSqfjtkTQ",
+      "title": "The beginning of my dream game | unity devlog #1",
+      "url": "https://www.youtube.com/watch?v=UUCSqfjtkTQ",
+      "view_count": 18000,
+      "duration_sec": 610,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:58Z",
+  "data_source": "youtube_public_ytdlp"
+}

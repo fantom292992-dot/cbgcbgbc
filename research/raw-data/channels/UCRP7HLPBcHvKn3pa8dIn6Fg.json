@@ -1,0 +1,103 @@
+{
+  "channel_id": "UCRP7HLPBcHvKn3pa8dIn6Fg",
+  "channel_name": "Earth Beyond Limits",
+  "channel_url": "https://www.youtube.com/channel/UCRP7HLPBcHvKn3pa8dIn6Fg",
+  "channel_handle": "@EarthBeyondLimits",
+  "primary_niche": "architecture-megaprojects",
+  "niches_seen": [
+    "architecture-megaprojects"
+  ],
+  "subscriber_count": 1340,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 9,
+  "videos_tab_count": 9,
+  "shorts_tab_count": 0,
+  "median_views": 3650.0,
+  "mean_views": 34275,
+  "max_views": 224000,
+  "min_views": 2100,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 2,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 3,
+  "best_discovered_views": 224842,
+  "best_views_to_subs": 167.793,
+  "recent_videos": [
+    {
+      "video_id": "wvjS3bE76JY",
+      "title": "MEGA CONSTRUCTION PROJECTS | How the World's Most Impossible Airports Are Built | 4K Documentary",
+      "url": "https://www.youtube.com/watch?v=wvjS3bE76JY",
+      "view_count": 2100,
+      "duration_sec": 3473,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NAI8_1hJGsg",
+      "title": "IMPOSSIBLE DESERT MEGAPROJECTS | Engineering Beyond Imagination | 4K Documentary",
+      "url": "https://www.youtube.com/watch?v=NAI8_1hJGsg",
+      "view_count": 7900,
+      "duration_sec": 3568,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ptoPrkN8yyA",
+      "title": "MEGA CONSTRUCTION PROJECTS | How Humans Build Across Oceans | 4K Documentary",
+      "url": "https://www.youtube.com/watch?v=ptoPrkN8yyA",
+      "view_count": null,
+      "duration_sec": null,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QCGMF0_dY84",
+      "title": "IMPOSSIBLE MEGAPROJECTS: The Hidden Side of Modern Engineering | 4K Travel Documentary",
+      "url": "https://www.youtube.com/watch?v=QCGMF0_dY84",
+      "view_count": 28000,
+      "duration_sec": 4341,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qwqoYQNYOrw",
+      "title": "MEGA CONSTRUCTION PROJECTS: How the World's Largest Dams Are Built | 4K Travel Documentary",
+      "url": "https://www.youtube.com/watch?v=qwqoYQNYOrw",
+      "view_count": 2800,
+      "duration_sec": 2620,
+      "tab": "videos"
+    },
+    {
+      "video_id": "7QxafkQrQDk",
+      "title": "MEGA CONSTRUCTION PROJECTS: Building the World's Most Dangerous Roads | 4K Travel Documentary",
+      "url": "https://www.youtube.com/watch?v=7QxafkQrQDk",
+      "view_count": 2100,
+      "duration_sec": 3417,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HGk3JfjW1Xo",
+      "title": "The Most Incredible Megaprojects on Earth – Engineering Beyond Imagination | 4K Documentary",
+      "url": "https://www.youtube.com/watch?v=HGk3JfjW1Xo",
+      "view_count": 4300,
+      "duration_sec": 3948,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eZgNGam8mBc",
+      "title": "CHINA MEGA PROJECTS – The Most Impossible Engineering Wonders  | 4K Travel Documentary",
+      "url": "https://www.youtube.com/watch?v=eZgNGam8mBc",
+      "view_count": 3000,
+      "duration_sec": 3933,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SAc2bqBlkTI",
+      "title": "IMPOSSIBLE MEGAPROJECTS: Engineering Beyond Human Control | 4K Documentary",
+      "url": "https://www.youtube.com/watch?v=SAc2bqBlkTI",
+      "view_count": 224000,
+      "duration_sec": 3220,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:52Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 182,
+  "word_count": 1449,
+  "words_per_minute": 171.1,
+  "hook_0_3s": "What if everything your mom said came true? Easy. Just never make her mad.",
+  "hook_3_5s": "Easy. Just never make her mad. You last until Monday, 7:45.",
+  "hook_5_10s": "You last until Monday, 7:45. You are GROUNDED! For a HUNDRED YEARS!",
+  "hook_10_30s": "You are GROUNDED! For a HUNDRED YEARS! The floor takes it literally. By Tuesday, every mom on Earth can do it. By Saturday, your mom has stopped talking. And on Sunday, your little sister runs into the street. You can't follow her. You're grounded, remember? One sentence can save her. And Mom won't say a word. It all starts with a bowl of cereal.",
+  "hook_30_60s": "It all starts with a bowl of cereal. It's Monday morning, and Mom is late for a double shift. She's a nurse. Dad's a pilot, somewhere over the ocean. Mia makes her famous face at the oatmeal. So Mom says what every mom says. Keep making that face, and it'll stay that way! It stays that way. Mom glances out the window at a perfectly sunny day. Wear a jacket. It's freezing out there! It was sunny. Now it's snowing on your house, and only on your house. You try to sneak a cookie. Out of habit, she says it.",
+  "cues_sample": [
+    {
+      "start": 0.0,
+      "end": 2.77,
+      "text": "What if everything your mom said came true?"
+    },
+    {
+      "start": 2.77,
+      "end": 5.0,
+      "text": "Easy. Just never make her mad."
+    },
+    {
+      "start": 5.0,
+      "end": 7.7,
+      "text": "You last until Monday, 7:45."
+    },
+    {
+      "start": 7.8,
+      "end": 11.53,
+      "text": "You are GROUNDED! For a HUNDRED YEARS!"
+    },
+    {
+      "start": 11.63,
+      "end": 13.63,
+      "text": "The floor takes it literally."
+    },
+    {
+      "start": 13.63,
+      "end": 16.53,
+      "text": "By Tuesday, every mom on Earth can do it."
+    },
+    {
+      "start": 16.53,
+      "end": 19.1,
+      "text": "By Saturday, your mom has stopped talking."
+    },
+    {
+      "start": 19.1,
+      "end": 22.2,
+      "text": "And on Sunday, your little sister runs into the street."
+    },
+    {
+      "start": 22.2,
+      "end": 24.67,
+      "text": "You can't follow her. You're grounded, remember?"
+    },
+    {
+      "start": 24.67,
+      "end": 28.03,
+      "text": "One sentence can save her. And Mom won't say a word."
+    },
+    {
+      "start": 28.03,
+      "end": 30.33,
+      "text": "It all starts with a bowl of cereal."
+    },
+    {
+      "start": 30.83,
+      "end": 34.17,
+      "text": "It's Monday morning, and Mom is late for a double shift."
+    },
+    {
+      "start": 34.17,
+      "end": 37.43,
+      "text": "She's a nurse. Dad's a pilot, somewhere over the ocean."
+    },
+    {
+      "start": 37.43,
+      "end": 40.23,
+      "text": "Mia makes her famous face at the oatmeal."
+    },
+    {
+      "start": 40.23,
+      "end": 42.63,
+      "text": "So Mom says what every mom says."
+    },
+    {
+      "start": 42.73,
+      "end": 45.87,
+      "text": "Keep making that face, and it'll stay that way!"
+    },
+    {
+      "start": 45.97,
+      "end": 47.1,
+      "text": "It stays that way."
+    },
+    {
+      "start": 47.1,
+      "end": 50.4,
+      "text": "Mom glances out the window at a perfectly sunny day."
+    },
+    {
+      "start": 50.5,
+      "end": 53.6,
+      "text": "Wear a jacket. It's freezing out there!"
+    },
+    {
+      "start": 53.7,
+      "end": 58.47,
+      "text": "It was sunny. Now it's snowing on your house, and only on your house."
+    },
+    {
+      "start": 58.47,
+      "end": 61.5,
+      "text": "You try to sneak a cookie. Out of habit, she says it."
+    },
+    {
+      "start": 61.6,
+      "end": 64.63,
+      "text": "I've got eyes in the back of my head!"
+    },
+    {
+      "start": 64.73,
+      "end": 67.7,
+      "text": "And now she does. Two of them. They blink."
+    },
+    {
+      "start": 67.8,
+      "end": 69.77,
+      "text": "Go to your room!"
+    },
+    {
+      "start": 69.87,
+      "end": 71.93,
+      "text": "You're in your room. Mid-chew."
+    },
+    {
+      "start": 71.93,
+      "end": 76.2,
+      "text": "Here's the rule. Everything your mom says comes true, word for word."
+    },
+    {
+      "start": 76.2,
+      "end": 77.87,
+      "text": "But only when she means it."
+    },
+    {
+      "start": 77.87,
+      "end": 81.77,
+      "text": "Mom kneels, holds Mia's frozen face, and means it."
+    },
+    {
+      "start": 81.87,
+      "end": 83.97,
+      "text": "Your face is perfect."
+    },
+    {
+      "start": 84.07,
+      "end": 87.73,
+      "text": "Mia's face melts into the biggest smile you've ever seen."
+    },
+    {
+      "start": 87.73,
+      "end": 90.5,
+      "text": "You do the math. Your mom is a genie now."
+    },
+    {
+      "start": 90.5,
+      "end": 93.13,
+      "text": "So you follow her to the door, begging."
+    },
+    {
+      "start": 93.23,
+      "end": 97.3,
+      "text": "Say I'm a genius. Say I'm rich. Just say it!"
+    },
+    {
+      "start": 97.4,
+      "end": 101.87,
+      "text": "She says no. Then you trip, and your cereal lands all over her scrubs."
+    },
+    {
+      "start": 101.93,
+      "end": 105.67,
+      "text": "You are GROUNDED! For a HUNDRED YEARS!"
+    },
+    {
+      "start": 105.77,
+      "end": 108.37,
+      "text": "The floor cracks, and you drop to the waist."
+    },
+    {
+      "start": 108.37,
+      "end": 113.9,
+      "text": "A hundred years is 36,500 days. You'll be 114."
+    },
+    {
+      "start": 113.9,
+      "end": 116.0,
+      "text": "Mom hauls you out and blurts it."
+    },
+    {
+      "start": 116.1,
+      "end": 118.33,
+      "text": "You're not grounded! You're not!"
+    },
+    {
+      "start": 118.43,
+      "end": 120.97,
+      "text": "Nothing. Part of her still means the first one."
+    },
+    {
+      "start": 120.97,
+      "end": 123.67,
+      "text": "You find out what grounded means at the front gate."
+    },
+    {
+      "start": 123.67,
+      "end": 126.8,
+      "text": "Your feet won't cross it. They sink into the lawn."
+    },
+    {
+      "start": 127.3,
+      "end": 129.83,
+      "text": "By Tuesday, it isn't just your mom."
+    },
+    {
+      "start": 129.83,
+      "end": 133.4,
+      "text": "It's every mom on Earth. About 2 billion of them."
+    },
+    {
+      "start": 133.4,
+      "end": 136.63,
+      "text": "In London, a mom says it's raining cats and dogs."
+    },
+    {
+      "start": 136.63,
+      "end": 137.43,
+      "text": "It is."
+    },
+    {
+      "start": 137.43,
+      "end": 141.3,
+      "text": "In Tokyo, a mom counts to 3 and stops at 2.5."
+    },
+    {
+      "start": 141.3,
+      "end": 144.0,
+      "text": "The whole city freezes at two and a half."
+    },
+    {
+      "start": 144.0,
+      "end": 147.77,
+      "text": "In Ohio, a mom yells, Don't make me turn this car around!"
+    },
+    {
+      "start": 147.77,
+      "end": 149.93,
+      "text": "Every car on the highway turns around."
+    },
+    {
+      "start": 149.93,
+      "end": 153.27,
+      "text": "A billion moms say clean your room at the same time."
+    },
+    {
+      "start": 153.27,
+      "end": 155.33,
+      "text": "A billion rooms clean themselves."
+    },
+    {
+      "start": 155.33,
+      "end": 160.3,
+      "text": "Then, at an airport, somebody's mom yells, Nobody is going anywhere!"
+    },
+    {
+      "start": 160.3,
+      "end": 162.47,
+      "text": "Every plane on Earth is grounded."
+    },
+    {
+      "start": 162.47,
+      "end": 166.13,
+      "text": "Including Dad's. He's stuck in Tokyo, with the frozen city."
+    },
+    {
+      "start": 166.13,
+      "end": 168.53,
+      "text": "He calls to say you're both grounded now."
+    },
+    {
+      "start": 168.53,
+      "end": 172.7,
+      "text": "Subscribe, because on Thursday, Mom says five words at the hospital."
+    },
+    {
+      "start": 172.7,
+      "end": 175.13,
+      "text": "And the whole world finds out what this is for."
+    },
+    {
+      "start": 175.13,
+      "end": 177.7,
+      "text": "Moms have always said impossible sentences."
+    },
+    {
+      "start": 177.7,
+      "end": 179.8,
+      "text": "Eat your carrots, they help you see in the dark."
+    }
+  ],
+  "full_text": "What if everything your mom said came true? Easy. Just never make her mad. You last until Monday, 7:45. You are GROUNDED! For a HUNDRED YEARS! The floor takes it literally. By Tuesday, every mom on Earth can do it. By Saturday, your mom has stopped talking. And on Sunday, your little sister runs into the street. You can't follow her. You're grounded, remember? One sentence can save her. And Mom won't say a word. It all starts with a bowl of cereal. It's Monday morning, and Mom is late for a double shift. She's a nurse. Dad's a pilot, somewhere over the ocean. Mia makes her famous face at the oatmeal. So Mom says what every mom says. Keep making that face, and it'll stay that way! It stays that way. Mom glances out the window at a perfectly sunny day. Wear a jacket. It's freezing out there! It was sunny. Now it's snowing on your house, and only on your house. You try to sneak a cookie. Out of habit, she says it. I've got eyes in the back of my head! And now she does. Two of them. They blink. Go to your room! You're in your room. Mid-chew. Here's the rule. Everything your mom says comes true, word for word. But only when she means it. Mom kneels, holds Mia's frozen face, and means it. Your face is perfect. Mia's face melts into the biggest smile you've ever seen. You do the math. Your mom is a genie now. So you follow her to the door, begging. Say I'm a genius. Say I'm rich. Just say it! She says no. Then you trip, and your cereal lands all over her scrubs. You are GROUNDED! For a HUNDRED YEARS! The floor cracks, and you drop to the waist. A hundred years is 36,500 days. You'll be 114. Mom hauls you out and blurts it. You're not grounded! You're not! Nothing. Part of her still means the first one. You find out what grounded means at the front gate. Your feet won't cross it. They sink into the lawn. By Tuesday, it isn't just your mom. It's every mom on Earth. About 2 billion of them. In London, a mom says it's raining cats and dogs. It is. In Tokyo, a mom counts to 3 and stops at 2.5. The whole city freezes at two and a half. In Ohio, a mom yells, Don't make me turn this car around! Every car on the highway turns around. A billion moms say clean your room at the same time. A billion rooms clean themselves. Then, at an airport, somebody's mom yells, Nobody is going anywhere! Every plane on Earth is grounded. Including Dad's. He's stuck in Tokyo, with the frozen city. He calls to say you're both grounded now. Subscribe, because on Thursday, Mom says five words at the hospital. And the whole world finds out what this is for. Moms have always said impossible sentences. Eat your carrots, they help you see in the dark. Now they do. Funny thing is, that one started as a lie. In 1940, Britain told the world its night pilots ate carrots. They were actually using a secret radar. Back home, you go to school through a laptop on the porch. Marcus visits after school. He stays on his side of the fence. His mom yelled that he'd never amount to anything. Then she panicked and yelled that he's a genius. Now he does your math homework in nine seconds. On the fence. And Thursday comes. Mom is careful with words now. She tells the bus driver to drive safe. He'll be safe for the next 40 years. At the hospital, there's a girl in room 12. She's seven, like Mia. She's been getting worse every hour since Tuesday. The doctors have tried everything. And Mom knows the rule. It only works if she's sure. Nurses are trained never to promise that. Mom sits on the bed, holds her hand, and says five words. You're going to be fine. And she means it more than anything she's ever said. The monitor settles. The girl sits up and asks for pancakes. Mom walks to room 13, Then 14, Then 15. By midnight, she has said it at every bed in the hospital. And every bed is empty. The most powerful voice on Earth belongs to a tired nurse. The hospital calls it a miracle. Mom calls it Thursday. By morning, every hospital on Earth wants a mom. New moms, grandmas, a mom who faints at the sight of blood. Scientists already knew words could do this. A little. In the 1960s, they told teachers which kids were about to bloom. The kids had been picked at random. By the end of the year, the youngest ones had bloomed for real. Thursday night, the news finds your address. By Friday morning, 200 people are lined up outside your house. A man in a gold suit cuts to the front of the line. He offers Mom a million dollars to say he'll live forever. You're grounded for a century, and you'd like to be rich. Mom! A MILLION DOLLARS! Mom closes the door. He's still knocking an hour later. Everyone wants one sentence from your mom. And all over the world, moms are saying them. A mom tells a forest fire to go out. It does. A mom tells her lost dog to come home. 400 miles away, he starts walking. But moms get tired. At dinner, 40 million moms say, I'm throwing that phone in the trash. 40 million phones land in 40 million trash cans. In Paris, a mom tells her son he'll understand when he's older. He's 60 now. He understands. Back home, the line never ends. People sleep in your yard. Every time Mom says no, somebody in the line screams at her. On Saturday, the police put a fence around your fence. Your mom hasn't slept since Wednesday. Dad still can't fly home. And you've got 36,496 days to go. So on Saturday, you ask. Then you push. Just say I'm not grounded! Say it! Fine. You're not grounded. Nothing. She's too tired to mean anything. So you say the worst thing you've got. You're ruining my life! And Mom snaps. Then just leave me ALONE! She means it. You can't get closer than 10 feet. Neither can Mia. No. No, come back! Nothing. She's too scared of her own voice to mean anything now. Mom covers her mouth with both hands. That night, she puts tape over her own mouth. All over the world, moms are doing the same thing. Your house has never been this quiet. Later, you and Mia sit against the far wall. 10 feet from Mom. Is Mom broken? You tell her no. You're not sure. Sunday morning, Noodle sees a squirrel. Somebody left the gate open. Noodle runs. Mia runs after Noodle. At the end of the street, a garbage truck turns the corner. You run after both of them. And at the gate, your legs sink into the lawn. The harder you pull, the deeper you go. Mia kneels in the middle of the road to hug Noodle. The truck is 40 feet away. On every porch on the street, moms with tape on their mouths watch. You scream the only word you've got. MOM! Mom is at the window. Her mouth is taped shut. Her last sentence threw you into a wall. She's scared of the next one. She rips the tape off. GO GET HER! She has never meant anything more. 36,495 days. Gone. Go get her. So you do. You cross that street faster than anyone ever has. The truck driver never even looks up. Mom runs out onto the porch and says one more thing. Everybody is going to be okay. And on the whole street, everybody is. Up and down the street, moms tear their tape off too. Marcus is on the fence, working out how fast you ran. Come here. The invisible wall is gone. That night, every mom on Earth says the same thing to every airport. Okay. Everybody can come home now. And in Tokyo, a mom finally gets to three. Dad's plane lands at 9:45. Mom talks carefully now. She tells you she loves you. You ask if that's going to come true. It already did. Mia's face is fine. Marcus is still a genius. The man in the gold suit is still knocking. Monday morning, Mom puts broccoli on Mia's plate. Mia stands up on her chair. Mom… you're GROUNDED! What did YOUR mom say that you'd hate to see come true?",
+  "video_id": "pFy4sonPXJ4",
+  "vtt_file": "pFy4sonPXJ4.en-US.vtt"
+}

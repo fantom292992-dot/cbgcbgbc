@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 436,
+  "word_count": 2810,
+  "words_per_minute": 170.5,
+  "hook_0_3s": "D-Day was the largest amphibious invasion in history. 156,000",
+  "hook_3_5s": "invasion in history. 156,000 troops, nearly 7,000 ships, over 11,000",
+  "hook_5_10s": "troops, nearly 7,000 ships, over 11,000 aircraft, all aimed at the same stretch",
+  "hook_10_30s": "aircraft, all aimed at the same stretch of coastline on the same morning. But the whole thing almost got canceled because of the weather. One Scottish meteorologist told the Supreme Allied Commander there would be a brief gap between two storms. If he was wrong, the invasion would fail and the war could drag on for years. Yeah, seriously. The fate of the Western Front came down to a",
+  "hook_30_60s": "fate of the Western Front came down to a weather forecast. An entire fake army made of inflatable rubber tanks and plywood aircraft convinced Hitler the real invasion was coming somewhere else. Hitler was asleep when the invasion began and nobody would wake him up. 225 men scaled a 100 ft cliff to destroy six guns aimed at the beaches. The guns weren't there. So how did the allies pull off the most dangerous day of the war? But this story doesn't start on the beaches of Normandy. It starts with a problem. By early 1944, Nazi Germany",
+  "cues_sample": [
+    {
+      "start": 1.99,
+      "end": 2.0,
+      "text": "D-Day was the largest amphibious"
+    },
+    {
+      "start": 2.0,
+      "end": 4.99,
+      "text": "invasion in history. 156,000"
+    },
+    {
+      "start": 5.0,
+      "end": 8.39,
+      "text": "troops, nearly 7,000 ships, over 11,000"
+    },
+    {
+      "start": 8.4,
+      "end": 10.69,
+      "text": "aircraft, all aimed at the same stretch"
+    },
+    {
+      "start": 10.7,
+      "end": 12.79,
+      "text": "of coastline on the same morning. But"
+    },
+    {
+      "start": 12.8,
+      "end": 15.39,
+      "text": "the whole thing almost got canceled"
+    },
+    {
+      "start": 15.4,
+      "end": 17.39,
+      "text": "because of the weather. One Scottish"
+    },
+    {
+      "start": 17.4,
+      "end": 19.59,
+      "text": "meteorologist told the Supreme Allied"
+    },
+    {
+      "start": 19.6,
+      "end": 21.59,
+      "text": "Commander there would be a brief gap"
+    },
+    {
+      "start": 21.6,
+      "end": 24.09,
+      "text": "between two storms. If he was wrong, the"
+    },
+    {
+      "start": 24.1,
+      "end": 25.99,
+      "text": "invasion would fail and the war could"
+    },
+    {
+      "start": 26.0,
+      "end": 28.79,
+      "text": "drag on for years. Yeah, seriously. The"
+    },
+    {
+      "start": 28.8,
+      "end": 30.99,
+      "text": "fate of the Western Front came down to a"
+    },
+    {
+      "start": 31.0,
+      "end": 33.69,
+      "text": "weather forecast. An entire fake army"
+    },
+    {
+      "start": 33.7,
+      "end": 35.69,
+      "text": "made of inflatable rubber tanks and"
+    },
+    {
+      "start": 35.7,
+      "end": 37.99,
+      "text": "plywood aircraft convinced Hitler the"
+    },
+    {
+      "start": 38.0,
+      "end": 40.49,
+      "text": "real invasion was coming somewhere else."
+    },
+    {
+      "start": 40.5,
+      "end": 41.89,
+      "text": "Hitler was asleep when the invasion"
+    },
+    {
+      "start": 41.9,
+      "end": 45.29,
+      "text": "began and nobody would wake him up. 225"
+    },
+    {
+      "start": 45.3,
+      "end": 48.29,
+      "text": "men scaled a 100 ft cliff to destroy six"
+    },
+    {
+      "start": 48.3,
+      "end": 50.59,
+      "text": "guns aimed at the beaches. The guns"
+    },
+    {
+      "start": 50.6,
+      "end": 52.99,
+      "text": "weren't there. So how did the allies"
+    },
+    {
+      "start": 53.0,
+      "end": 54.79,
+      "text": "pull off the most dangerous day of the"
+    },
+    {
+      "start": 54.8,
+      "end": 57.09,
+      "text": "war? But this story doesn't start on the"
+    },
+    {
+      "start": 57.1,
+      "end": 59.39,
+      "text": "beaches of Normandy. It starts with a"
+    },
+    {
+      "start": 59.4,
+      "end": 62.69,
+      "text": "problem. By early 1944, Nazi Germany"
+    },
+    {
+      "start": 62.7,
+      "end": 64.79,
+      "text": "still controlled most of Western Europe."
+    },
+    {
+      "start": 64.8,
+      "end": 66.39,
+      "text": "The Soviet Union had been fighting"
+    },
+    {
+      "start": 66.4,
+      "end": 69.39,
+      "text": "Germany on the Eastern Front since 1941."
+    },
+    {
+      "start": 69.4,
+      "end": 71.69,
+      "text": "Millions of Soviet soldiers were dead."
+    },
+    {
+      "start": 71.7,
+      "end": 73.19,
+      "text": "Stalin had been demanding that the"
+    },
+    {
+      "start": 73.2,
+      "end": 75.49,
+      "text": "Western allies open a second front in"
+    },
+    {
+      "start": 75.5,
+      "end": 78.39,
+      "text": "France for years. The answer kept being"
+    },
+    {
+      "start": 78.4,
+      "end": 81.09,
+      "text": "not yet. At the Tehran Conference in"
+    },
+    {
+      "start": 81.1,
+      "end": 84.09,
+      "text": "late 1943, Roosevelt, Churchill, and"
+    },
+    {
+      "start": 84.1,
+      "end": 86.39,
+      "text": "Stalin finally agreed. The invasion"
+    },
+    {
+      "start": 86.4,
+      "end": 89.29,
+      "text": "would happen by spring 1944. Stalin"
+    },
+    {
+      "start": 89.3,
+      "end": 90.39,
+      "text": "promised a massive [clears throat]"
+    },
+    {
+      "start": 90.4,
+      "end": 92.29,
+      "text": "Soviet offensive at the same time to"
+    },
+    {
+      "start": 92.3,
+      "end": 94.69,
+      "text": "keep Germany from shifting troops west."
+    },
+    {
+      "start": 94.7,
+      "end": 96.39,
+      "text": "But where do you land? The obvious"
+    },
+    {
+      "start": 96.4,
+      "end": 98.79,
+      "text": "choice was Pas-de-Calais right here,"
+    },
+    {
+      "start": 98.8,
+      "end": 100.39,
+      "text": "shortest crossing across the English"
+    },
+    {
+      "start": 100.4,
+      "end": 102.79,
+      "text": "Channel, closest to Germany. Every"
+    },
+    {
+      "start": 102.8,
+      "end": 105.79,
+      "text": "military textbook says go there. But"
+    },
+    {
+      "start": 105.8,
+      "end": 107.99,
+      "text": "obvious to the allies meant obvious to"
+    },
+    {
+      "start": 108.0,
+      "end": 109.69,
+      "text": "the Germans. The planners picked"
+    },
+    {
+      "start": 109.7,
+      "end": 112.39,
+      "text": "Normandy right here instead. Longer"
+    },
+    {
+      "start": 112.4,
+      "end": 115.09,
+      "text": "crossing, weaker defenses. Nobody would"
+    },
+    {
+      "start": 115.1,
+      "end": 116.99,
+      "text": "expect it. Now they just had to make"
+    },
+    {
+      "start": 117.0,
+      "end": 119.49,
+      "text": "sure nobody expected it. So how do you"
+    },
+    {
+      "start": 119.5,
+      "end": 121.28,
+      "text": "invade continent that knows you're"
+    },
+    {
+      "start": 121.29,
+      "end": 124.78,
+      "text": "coming, but doesn't know where? You lie"
+    },
+    {
+      "start": 124.79,
+      "end": 127.48,
+      "text": "on a massive scale. Operation Fortitude"
+    },
+    {
+      "start": 127.49,
+      "end": 129.28,
+      "text": "was the greatest military deception of"
+    },
+    {
+      "start": 129.29,
+      "end": 131.48,
+      "text": "the entire war. The Allies created a"
+    },
+    {
+      "start": 131.49,
+      "end": 133.78,
+      "text": "completely fictional army group called"
+    },
+    {
+      "start": 133.79,
+      "end": 136.58,
+      "text": "FUSAG and positioned it in Southeast"
+    },
+    {
+      "start": 136.59,
+      "end": 138.78,
+      "text": "England right here, aimed straight at"
+    },
+    {
+      "start": 138.79,
+      "end": 141.38,
+      "text": "the Pas de Calais. Inflatable rubber"
+    }
+  ],
+  "full_text": "D-Day was the largest amphibious invasion in history. 156,000 troops, nearly 7,000 ships, over 11,000 aircraft, all aimed at the same stretch of coastline on the same morning. But the whole thing almost got canceled because of the weather. One Scottish meteorologist told the Supreme Allied Commander there would be a brief gap between two storms. If he was wrong, the invasion would fail and the war could drag on for years. Yeah, seriously. The fate of the Western Front came down to a weather forecast. An entire fake army made of inflatable rubber tanks and plywood aircraft convinced Hitler the real invasion was coming somewhere else. Hitler was asleep when the invasion began and nobody would wake him up. 225 men scaled a 100 ft cliff to destroy six guns aimed at the beaches. The guns weren't there. So how did the allies pull off the most dangerous day of the war? But this story doesn't start on the beaches of Normandy. It starts with a problem. By early 1944, Nazi Germany still controlled most of Western Europe. The Soviet Union had been fighting Germany on the Eastern Front since 1941. Millions of Soviet soldiers were dead. Stalin had been demanding that the Western allies open a second front in France for years. The answer kept being not yet. At the Tehran Conference in late 1943, Roosevelt, Churchill, and Stalin finally agreed. The invasion would happen by spring 1944. Stalin promised a massive [clears throat] Soviet offensive at the same time to keep Germany from shifting troops west. But where do you land? The obvious choice was Pas-de-Calais right here, shortest crossing across the English Channel, closest to Germany. Every military textbook says go there. But obvious to the allies meant obvious to the Germans. The planners picked Normandy right here instead. Longer crossing, weaker defenses. Nobody would expect it. Now they just had to make sure nobody expected it. So how do you invade continent that knows you're coming, but doesn't know where? You lie on a massive scale. Operation Fortitude was the greatest military deception of the entire war. The Allies created a completely fictional army group called FUSAG and positioned it in Southeast England right here, aimed straight at the Pas de Calais. Inflatable rubber tanks, plywood aircraft, fake radio traffic buzzing around the clock, and they needed someone the Germans would believe was leading a real invasion force. General Patton, we need you to command an army group. About time. How many divisions? Technically, none. The tanks are inflatable. You want me to command balloons? We want the Germans to believe you're commanding the real invasion. You just have to be loud about it. Being loud has never been a problem. It worked. The Germans considered Patton the best general the Allies had. If Patton was in Southeast England aiming at Calais, that must be where the real attack was coming. But the real masterpiece was a Spanish double agent named Juan Pujol García. The British called him Garbo. The Germans trusted him completely. He ran a fictional spy network of 27 imaginary agents and sent over 500 fake radio messages to German intelligence before D-Day. All of them believed. Garbo's most important message didn't come before D-Day. It came three days after. We'll get to that. Meanwhile, the Germans were arguing about how to stop an invasion they couldn't agree on. The Panzers have to be on the coast. If we don't stop them on the beaches, it's over. Nonsense. We keep the reserve inland and counterattack once we know where the real invasion is. By the time you figure that out, Allied fighters will have turned every tank column into a bonfire. I've been commanding armies longer than you've been relevant, Rommel. That was Rommel versus Rundstedt, two field marshals, two opposite strategies. Hitler split the difference. Some tanks went to the coast under Rommel, the rest stayed inland under Hitler's personal control, which meant nobody could use them without waking Hitler up. Remember that detail. The armies were ready, the deception was running, but none of it mattered if they couldn' get across the channel. Now it's early June 1944. Over 150,000 troops are loaded on ships. Thousands of aircraft are fueled and armed. The invasion is set for June 5th, and the weather is terrible. Group Captain James Stagg, Eisenhower's chief meteorologist, delivered the bad news. High winds, low clouds, rough seas. June 5th was impossible. Eisenhower recalled ships that had already sailed, but Stagg spotted something. A weather station on a ship west of Ireland picked up rising barometric pressure. Sir, there will be brief improvement in the weather on June 6th. How brief? 36 hours, maybe less. And if we wait for better conditions, the next window is June 19th. Spoiler, on June 19th, one of the worst channel storms in decades actually hit. If Eisenhower had waited, the invasion would have been postponed indefinitely. Stagg saved D-Day, and almost nobody remembers his name. At 4:15 in the morning on June 5th, Eisenhower sat in a room full of generals and admirals. Rain hammered the windows. He looked around the room and said, okay, we'll go. That same day, he pulled out a piece of paper and wrote 66 words in case the invasion failed. Our landings in the Cherbourg-Havre area have failed to gain a satisfactory foothold, and I have withdrawn the troops. My decision to attack at this time and place was based upon the best information available. The troops, the air, and the navy did all that bravery and devotion to duty could do. If any blame or fault attaches to the attempt, it is mine alone. He was so exhausted, he dated it July 5th instead of June 5th. He folded the note and put it in his wallet. Now it's just after midnight on June 6th. The invasion starts not on the beaches, but in the sky. Six British gliders carrying 180 men under Major John Howard slammed into the ground next to the Caen Canal Bridge right here. The first glider landed within 50 m of the target. Howard's men stormed the bridge and took it in 10 minutes. Lieutenant Dan Brotheridge was killed. He is often cited as the first allied soldier killed by enemy fire on D-Day. Howard radioed the code word for success, ham and jam. The bridge was captured intact. It would later be renamed Pegasus Bridge. At the same time, over 13,000 American paratroopers from the 82nd and 101st Airborne were jumping into the Cotentin Peninsula over here. Clouds and anti-aircraft fire scattered the drops across the countryside. Paratroopers landed in flooded fields, hedgerows, rooftops. Of roughly 6,000 men in the 101st, only about 2,500 were under divisional control by morning. But the chaos actually helped. The Germans couldn't figure out where the main airborne force was because it was everywhere. Over at Merville Battery right here, Lieutenant Colonel Terence Otway had 750 men assigned to destroy German guns threatening Sword Beach. After the scattered drop, he could only find 150. He attacked anyway. They took the battery. 65 of his 150 men were killed or wounded. That's Normandy in one sentence. That night, thousands of paratroopers landed alone in the dark, miles from where they were supposed to be. Some found each other with a small brass clicker. One click asked who was there. Two clicks answered friend. After that, everything came down to what each man already knew. Could they find north from the stars? Could they stop a buddy's bleeding without a medic? Today, most of us couldn't do either without a phone. And the more we hand over to technology and automation, the less of that knowledge we keep. That's where today's sponsor Hungry Minds comes in with the book, The Ultimate Guide to Rebuilding Civilization. It's part encyclopedia, part art book, and part manual for rebuilding the world. This isn't your typical history book. It's over 400 pages across 23 chapters, packed with hand-drawn illustrations of how humans figured out the things we now take for granted. It shows you how to purify water, grow food, navigate by the stars, treat wounds, and build an engine. And yes, there's even a section on building a tank. On a channel like this one, that was the first page I checked. I didn't expect half of it to be about angles. Slope the armor plates, and an incoming shell has to punch through a lot more steel, or it just glances off. I've watched countless tank documentaries, and somehow a hand-drawn diagram is what finally made it click. It was made by more than 50 artists, scientists, and designers. It raised over $3.3 million on Kickstarter and Indiegogo. And hidden throughout the pages are symbols and puzzles that lead into an actual quest. I won't spoil it. If you want one for yourself or for the history nerd in your life, scan the QR code on screen or click the link in the description and use code Unknown Frequencies for 10% off. Thank you, Hungry Minds, for sponsoring this video. Now, back to Normandy. Because while paratroopers were fighting in the dark, something much bigger was coming across the water. So, what were these men jumping into? Now, it's dawn on June 6th. The largest armada ever assembled is approaching five beaches across 50 miles of Normandy coastline. Utah, Omaha, Gold, Juno, Sword. West to east. At Utah Beach right here, strong currents pushed the first wave over a mile south of the planned landing zone into a much less defended sector. Landing in the wrong place turned out to be the best mistake of the entire day. Brigadier General Theodore Roosevelt Jr. was on that beach, 56 years old, walking with a cane, armed with a pistol. The only general in the first wave of the entire invasion. He had written three separate letters begging for permission to go. When he realized they'd landed in the wrong spot, he didn't hesitate. We'll start the war from right here. The 4th Infantry Division landed 21,000 men at Utah for 197 casualties. The lightest losses of any beach. Roosevelt died of a heart attack 5 weeks later. He was awarded the Medal of Honor. That was the best it would go all day. Omaha Beach right here was a different story. The beach was a killing field. A wide tidal flat backed by 100-ft bluffs packed with bunkers, pillboxes, and machine gun nests. Intelligence had missed that the veteran German 352nd division had reinforced the defenses weeks earlier. Most of the amphibious tanks meant to support the infantry sank into the rough seas before reaching shore. The aerial bombardment missed the German positions entirely, dropping bombs harmlessly inland. The plan assumed the defenses would be softened. They weren't. The first waves were cut to pieces. Some units took 90% casualties before reaching the seawall. Bodies washed in the surf. Burning vehicles blocked the beach exits. Back on the command ship USS Augusta, General Omar Bradley was running out of options. Sir, the first wave at Omaha is pinned down. How bad? Most of the tanks sank. The bombardment missed. The beach is a slaughterhouse. Can we divert to the other beaches? We might have to. Brigadier General Norman Cota landed in the second wave around 7:30 and walked upright through the carnage. He told the Rangers pinned against the seawall four words that became their motto. Rangers lead the way. Small groups of soldiers found gaps in the defenses and clawed their way up the bluffs. By nightfall, 34,000 men were ashore at Omaha. About 2,400 were casualties. One beach, one day, a quarter of all allied losses on D-Day. But the most absurd mission of D-Day wasn't on any beach. Between Utah and Omaha, 225 Army Rangers under Lieutenant Colonel James Rudder scaled the 100-ft cliffs at Pointe du Hoc right here to destroy a battery of six heavy guns aimed at the beaches. They climbed with ropes, grappling hooks, and ladders borrowed from the London Fire Brigade. When they reached the top, they got a surprise. Sir, the casemates are empty. What do you mean empty? The guns are gone. They left telephone poles. We just l",
+  "video_id": "l4M2Y49q9jA",
+  "vtt_file": "l4M2Y49q9jA.en.vtt"
+}

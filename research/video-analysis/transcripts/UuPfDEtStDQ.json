@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 358,
+  "word_count": 2488,
+  "words_per_minute": 167.9,
+  "hook_0_3s": "A dinosaur with an Elvis quiff is shaking snow off its head. That dinosaur",
+  "hook_3_5s": "shaking snow off its head. That dinosaur is you. When you lived here, Antarctica",
+  "hook_5_10s": "is you. When you lived here, Antarctica had forests instead of ice. We put six animals back into today's Antarctica,",
+  "hook_10_30s": "had forests instead of ice. We put six animals back into today's Antarctica, each where its bones were found. An armored dinosaur the size of a car, a penguin as tall as a man, a feathered raptor as long as a sofa, a sea monster with a mouth like a sieve, and a tusked pig that survived the end of the world. Nobody lives in Antarctica for good. One of you will. You first. Run one. They",
+  "hook_30_60s": "Nobody lives in Antarctica for good. One of you will. You first. Run one. They nicknamed you Elvisaurus after a singer with the same hair. Ask your grandparents. That crest runs across your head from ear to ear like a comb stuck on sideways. It was too thin to fight with. It was for showing off. Your real name is Cryolophosaurus, the cold-crested lizard. The rest of you is 6 1/2 m long, about as heavy as a horse. You're 4 km up Mount Kirkpatrick. When your skeleton was cut out of this rock, there were neck bones in your mouth. For",
+  "cues_sample": [
+    {
+      "start": 1.89,
+      "end": 1.9,
+      "text": "A dinosaur with an Elvis quiff is"
+    },
+    {
+      "start": 1.9,
+      "end": 4.39,
+      "text": "shaking snow off its head. That dinosaur"
+    },
+    {
+      "start": 4.4,
+      "end": 7.09,
+      "text": "is you. When you lived here, Antarctica"
+    },
+    {
+      "start": 7.1,
+      "end": 10.09,
+      "text": "had forests instead of ice. We put six"
+    },
+    {
+      "start": 10.1,
+      "end": 12.29,
+      "text": "animals back into today's Antarctica,"
+    },
+    {
+      "start": 12.3,
+      "end": 14.39,
+      "text": "each where its bones were found. An"
+    },
+    {
+      "start": 14.4,
+      "end": 17.19,
+      "text": "armored dinosaur the size of a car, a"
+    },
+    {
+      "start": 17.2,
+      "end": 19.89,
+      "text": "penguin as tall as a man, a feathered"
+    },
+    {
+      "start": 19.9,
+      "end": 22.89,
+      "text": "raptor as long as a sofa, a sea monster"
+    },
+    {
+      "start": 22.9,
+      "end": 25.39,
+      "text": "with a mouth like a sieve, and a tusked"
+    },
+    {
+      "start": 25.4,
+      "end": 27.99,
+      "text": "pig that survived the end of the world."
+    },
+    {
+      "start": 28.0,
+      "end": 30.29,
+      "text": "Nobody lives in Antarctica for good. One"
+    },
+    {
+      "start": 30.3,
+      "end": 33.49,
+      "text": "of you will. You first. Run one. They"
+    },
+    {
+      "start": 33.5,
+      "end": 35.89,
+      "text": "nicknamed you Elvisaurus after a singer"
+    },
+    {
+      "start": 35.9,
+      "end": 37.29,
+      "text": "with the same hair. Ask your"
+    },
+    {
+      "start": 37.3,
+      "end": 39.59,
+      "text": "grandparents. That crest runs across"
+    },
+    {
+      "start": 39.6,
+      "end": 41.69,
+      "text": "your head from ear to ear like a comb"
+    },
+    {
+      "start": 41.7,
+      "end": 44.09,
+      "text": "stuck on sideways. It was too thin to"
+    },
+    {
+      "start": 44.1,
+      "end": 46.49,
+      "text": "fight with. It was for showing off. Your"
+    },
+    {
+      "start": 46.5,
+      "end": 48.79,
+      "text": "real name is Cryolophosaurus, the"
+    },
+    {
+      "start": 48.8,
+      "end": 51.39,
+      "text": "cold-crested lizard. The rest of you is"
+    },
+    {
+      "start": 51.4,
+      "end": 54.89,
+      "text": "6 1/2 m long, about as heavy as a horse."
+    },
+    {
+      "start": 54.9,
+      "end": 57.89,
+      "text": "You're 4 km up Mount Kirkpatrick. When"
+    },
+    {
+      "start": 57.9,
+      "end": 60.19,
+      "text": "your skeleton was cut out of this rock,"
+    },
+    {
+      "start": 60.2,
+      "end": 62.59,
+      "text": "there were neck bones in your mouth. For"
+    },
+    {
+      "start": 62.6,
+      "end": 64.69,
+      "text": "years, the story was that you choked on"
+    },
+    {
+      "start": 64.7,
+      "end": 67.19,
+      "text": "another dinosaur. Then someone looked"
+    },
+    {
+      "start": 67.2,
+      "end": 69.79,
+      "text": "closer. They were your own. Lunch was"
+    },
+    {
+      "start": 69.8,
+      "end": 72.39,
+      "text": "innocent. Back then, this mountain was a"
+    },
+    {
+      "start": 72.4,
+      "end": 75.49,
+      "text": "valley 1,000 km farther north. [music]"
+    },
+    {
+      "start": 75.5,
+      "end": 77.69,
+      "text": "Conifers, ferns, and weather like"
+    },
+    {
+      "start": 77.7,
+      "end": 79.99,
+      "text": "southern Chile's. Now the ice on this"
+    },
+    {
+      "start": 80.0,
+      "end": 82.09,
+      "text": "continent is as thick as six Eiffel"
+    },
+    {
+      "start": 82.1,
+      "end": 84.79,
+      "text": "Towers stacked up. A summer day up here"
+    },
+    {
+      "start": 84.8,
+      "end": 87.29,
+      "text": "is colder than a kitchen freezer. In"
+    },
+    {
+      "start": 87.3,
+      "end": 89.99,
+      "text": "1912, Captain Scott's team came down the"
+    },
+    {
+      "start": 90.0,
+      "end": 92.39,
+      "text": "glacier next door, starving, still"
+    },
+    {
+      "start": 92.4,
+      "end": 95.29,
+      "text": "dragging 16 kilos of fossil leaves."
+    },
+    {
+      "start": 95.3,
+      "end": 97.49,
+      "text": "Proof this place was once green. When"
+    },
+    {
+      "start": 97.5,
+      "end": 99.39,
+      "text": "they were found, the rocks were still"
+    },
+    {
+      "start": 99.4,
+      "end": 101.49,
+      "text": "with them. First to come and look is a"
+    },
+    {
+      "start": 101.5,
+      "end": 104.19,
+      "text": "skua, a big brown gull with the manners"
+    },
+    {
+      "start": 104.2,
+      "end": 105.49,
+      "text": "of a pirate."
+    },
+    {
+      "start": 105.5,
+      "end": 107.29,
+      "text": "Skuas have turned up at the South Pole"
+    },
+    {
+      "start": 107.3,
+      "end": 110.99,
+      "text": "itself, 1,000 km from the sea. They get"
+    },
+    {
+      "start": 111.0,
+      "end": 113.69,
+      "text": "there by following people. So that's the"
+    },
+    {
+      "start": 113.7,
+      "end": 117.49,
+      "text": "plan. Be a skua. Humans have food."
+    },
+    {
+      "start": 117.5,
+      "end": 119.39,
+      "text": "There's a summer camp of geologists down"
+    },
+    {
+      "start": 119.4,
+      "end": 120.38,
+      "text": "on the"
+    },
+    {
+      "start": 120.39,
+      "end": 123.58,
+      "text": "On day two, a pilot lands there on skis."
+    },
+    {
+      "start": 123.59,
+      "end": 126.08,
+      "text": "He sees three-toed footprints, each as"
+    },
+    {
+      "start": 126.09,
+      "end": 129.18,
+      "text": "long as his arm. By day three, you found"
+    },
+    {
+      "start": 129.19,
+      "end": 131.68,
+      "text": "the food tent. Frozen steaks, frozen"
+    },
+    {
+      "start": 131.69,
+      "end": 134.68,
+      "text": "bread, a frozen birthday cake. You eat"
+    },
+    {
+      "start": 134.69,
+      "end": 137.28,
+      "text": "all of it, wrapping included. By day"
+    },
+    {
+      "start": 137.29,
+      "end": 139.08,
+      "text": "five, they're trying to scare you off"
+    },
+    {
+      "start": 139.09,
+      "end": 141.68,
+      "text": "with a snowmobile. You chase it. The"
+    },
+    {
+      "start": 141.69,
+      "end": 144.58,
+      "text": "rules here say people must stay 5 m away"
+    },
+    {
+      "start": 144.59,
+      "end": 147.08,
+      "text": "from any wildlife. The camp manager"
+    },
+    {
+      "start": 147.09,
+      "end": 149.58,
+      "text": "reads the rule book twice. Nothing about"
+    }
+  ],
+  "full_text": "A dinosaur with an Elvis quiff is shaking snow off its head. That dinosaur is you. When you lived here, Antarctica had forests instead of ice. We put six animals back into today's Antarctica, each where its bones were found. An armored dinosaur the size of a car, a penguin as tall as a man, a feathered raptor as long as a sofa, a sea monster with a mouth like a sieve, and a tusked pig that survived the end of the world. Nobody lives in Antarctica for good. One of you will. You first. Run one. They nicknamed you Elvisaurus after a singer with the same hair. Ask your grandparents. That crest runs across your head from ear to ear like a comb stuck on sideways. It was too thin to fight with. It was for showing off. Your real name is Cryolophosaurus, the cold-crested lizard. The rest of you is 6 1/2 m long, about as heavy as a horse. You're 4 km up Mount Kirkpatrick. When your skeleton was cut out of this rock, there were neck bones in your mouth. For years, the story was that you choked on another dinosaur. Then someone looked closer. They were your own. Lunch was innocent. Back then, this mountain was a valley 1,000 km farther north. [music] Conifers, ferns, and weather like southern Chile's. Now the ice on this continent is as thick as six Eiffel Towers stacked up. A summer day up here is colder than a kitchen freezer. In 1912, Captain Scott's team came down the glacier next door, starving, still dragging 16 kilos of fossil leaves. Proof this place was once green. When they were found, the rocks were still with them. First to come and look is a skua, a big brown gull with the manners of a pirate. Skuas have turned up at the South Pole itself, 1,000 km from the sea. They get there by following people. So that's the plan. Be a skua. Humans have food. There's a summer camp of geologists down on the On day two, a pilot lands there on skis. He sees three-toed footprints, each as long as his arm. By day three, you found the food tent. Frozen steaks, frozen bread, a frozen birthday cake. You eat all of it, wrapping included. By day five, they're trying to scare you off with a snowmobile. You chase it. The rules here say people must stay 5 m away from any wildlife. The camp manager reads the rule book twice. Nothing about dinosaurs, but there is a rule about you. Under the Antarctic Treaty, no animal that isn't from here is allowed to stay. In 1994, that rule threw out the sled dogs, the last huskies on the continent. You are from here. You were here first by about 190 million years. There isn't a form for that, so they use the dog one. On day eight, a cargo plane lands on skis. It brings a crate the size of a garage and a pile of steaks. You climb in for the steaks. Cryolophosaurus, eight days. [music] Captured and deported from the only home you ever had. For most of these runs, a crate is as good as it gets. Run two was the first dinosaur ever found in Antarctica, and digging it out took 10 summers. Run two, your Antarctopelta, an armored dinosaur as long as a car, covered in bony plates and spikes. Your tail may have ended in a flat, spiky club like an Aztec sword. Your teeth are the size of a fingernail and shaped like little leaves. You eat plants, [music] you don't run, and nothing on this island is worth hitting with that club. Your slope of gray mud is on James Ross Island, near the tip of the Antarctic Peninsula. You were found first, but the Elvis dinosaur got its name 12 years before you. It's still a sore point. One more thing about where they found you. Your bones weren't in old forest soil. They were in rock that formed on the seabed with a shark's tooth among them. After you died, your body floated to sea. Remember that. Where your forest of conifers and flowering trees once stood, there's bare mud. The whole continent has exactly two kinds of flowering plant. biggest animal living only on land here is a midge. It's smaller than a grain of rice. That makes you the biggest plant eater in Antarctica by about 4 m. Up in the Arctic, Svalbard reindeer live on moss and the crust that grows on rocks. Their trick is barely moving. You try their diet. But moss is mostly water and your 4 m of armor. By the evening of day one, every green patch on this slope is gone. You're still hungry. A Weddell seal on the beach opens one eye, watches you chew a rock, and goes back to sleep. Across the channel to the west is the mainland with more moss. Until 1995, you could have walked there on an ice shelf. Then, after years of warming, it broke up. In summer, all that's left in the channel is thin gray sea ice. On day two, you step onto it. The ice holds for 20 m, then 50. The moss [music] on the far side is almost in sight. Then, the ice makes a sound like a gunshot. Armor is great against teeth. In water, it's an anchor. You sink onto the same kind of seabed where your bones turned up the first time. Antarctopelta. Two days, beaten by a shortcut. The Elvis dinosaur lasted four times as long, and it spent that time eating cake. Run three is a penguin that has never seen ice, and it's about to see plenty. Run three. Scientists call you the mega penguin, and they mean it. From beak to toes, you're about 2 m and you weigh as much as a heavyweight boxer. Last time we had a giant penguin, it lost to a mosquito in New Zealand. Good news, there are no mosquitoes in Antarctica. Your island, Seymour, is brown and muddy with an Argentine air base on top. Its rocks are packed with fossil penguins. Up to 14 kinds lived here side by side. You were the biggest. The first ones were dug up by Swedes whose ship had just been crushed by the ice. They got through the winter by eating penguins, the modern kind. When you lived here 37 million years ago, this coast had beach forests. [music] There was no ice anywhere. The first big ice sheet arrived a few million years after you, and it never left. On the next island, Snow Hill, lives the closest thing you have to family. About 4,000 pairs of emperor penguins, the biggest penguins alive. They were only discovered when a plane happened to fly over. Emperors dive deep, eat fish, and stick together. You join them. It works. You eat well. A helicopter full of tourists comes over. Every photo has one penguin twice the size of the rest. The guide says it's the angle. Weeks go by, then months. New record. In March, the sea starts to freeze. The emperors walk out over the new ice. They'll spend the winter in a huddle, thousands of them pressed together. [music] You've never huddled. Your family never needed to. So you stay at the edge of the ice alone, where the fish are. [music] That edge is where the leopard seal waits. It's as long as a small car with a head like a crocodile's. It hangs under the ice and grabs penguins as they jump in. Your sea never had one. Seals didn't exist yet. Would a leopard seal take on a penguin your size? That part is our guess. But you're alone, you're slow on the ice, and you've never learned to look down before you jump. Twice something big moves under the ice, and you back away. 3 months in, you're hungry enough to jump anyway. Mega penguin. 3 months, beaten by a seal. That's halfway. One flown out, two gone. Of the three left, one is going to vanish. Run four is the only other meat-eating dinosaur ever named from Antarctica. Almost all anyone has of it is one foot. Run four. You're Imperabator. The name means powerful warrior. The first study made you 2 m tall, like the biggest raptors. A newer one cut you down to about the length of a long sofa. We're going with the sofa. You're a feathered cousin of the raptors with long legs and a long snout. Your closest relatives may have caught fish. That foot came out of the northern tip of James Ross Island. The armored dinosaur sank off the other end. The forest and bog you hunted in are bare rock today. There's snow and a beach full of birds. The hunters on this beach are skuas. They eat penguin eggs, chicks, fish, and anything lying dead on the sand. The Elvis dinosaur tried being a skua. You do it properly. Fish in the shallows and clean up the beach. Skuas dive bomb anyone who comes near their nests. One tries it on you once. It works. For 3 weeks you eat like a king. A chick scientist on a quad bike spots you from a distance. In her notebook she writes large bird, species unknown. She's not entirely wrong. Then the skuas start dying. This bit is real. In February 2024 people from that same station found dead skuas near their base. They all had bird flu. The first time it was proved to kill animals this far south. It kills seals, foxes, and cats, too. It isn't picky. For a week you stick to fish and you're fine. One morning the tide brings in another dead skua and it doesn't run away. Week six, you stop eating. Your head feels too heavy to lift. The scientists in white suits come back for more samples. This time they find a lot more than a foot. Imperabator, six weeks beaten by bird flu. Four down, two to go. The penguin's three months are still the record. Run five is a sea monster named after a man from an office. Run five. You're Morturnaria, a plesiosaur, a sea reptile with flippers and a long neck. Your name honors Mort Turner. He spent his career in the office that pays for America's polar science. Scientists know who to be nice to. Your teeth point outward and lock together like two combs. You're the first reptile known to feed like a whale. You suck up mud from the seabed. You squeeze the water out through your teeth. [music] The tiny shrimp stay in. Your bones came out of Seymour, the Penguin's Island. On days so cold, the plaster wouldn't set. Your sea never froze. This one freezes every winter, and that will matter. The skull in the museum belonged to a youngster. Your grown-up cousins passed 10 m. Let's say eight, the size of a minke whale. Keep that in mind. This ocean holds more krill by weight than all the people on Earth. Every summer, the humpbacks come to eat it, and you feed with them. Humpbacks have been filmed lifting a seal onto their chest to keep it away from killer whales. They've stepped in like that more than a hundred times on record. You've got bodyguards. Month four, new record. A cruise ship's naturalist logs you as whale, species unclear. When the sea starts to freeze, the humpbacks leave for the tropics. The orcas stay. Orcas here hunt minke whales. They work as a team, taking turns until the whale is too tired to dive. Once you escape under the new ice and breathe at a crack. Month eight, six black fins. Your teeth were made for shrimp. You have nothing to fight with. Morturnaria, eight months, beaten by killer whales. Last run. To win, it has to last longer than eight months. Run six is older than every dinosaur in this video, and it has already lived through the end of the world. Run six. Your Listrosaurus, not a dinosaur, a distant cousin of mammals, the size of a pig, turtle beak, two tusks. You dig. Some of you were found curled up in burrows. 252 million years ago, volcanoes in Siberia nearly wiped out life on Earth. You came through it. For a while afterwards, almost every land animal was you. In some rock layers, 19 fossils out of 20 are Lystrosaurus. You start by the Shackleton Glacier, about 500 km from the South Pole. Finding you in these mountains helped prove that continents move. You were already known from Africa, India, and China, and you certainly didn't swim here. Those lands had to have been joined. This was a river valley then, with long, dark winters. You got through them by shutting down. Your tusks grew all your life, like an elephant's. The Antarctic ones show long stretches of something like hibernation. It's the oldest sign of that in any animal with a backbone. The river is long gone. What grows on the rocks is lichen, about the only life you can see this far south. It's food, barely. So you live like a marmot. [music] In the Alps, marmots eat all summer, dig in, and sleep half the year. [music] That was your trick long bef",
+  "video_id": "UuPfDEtStDQ",
+  "vtt_file": "UuPfDEtStDQ.en.vtt"
+}

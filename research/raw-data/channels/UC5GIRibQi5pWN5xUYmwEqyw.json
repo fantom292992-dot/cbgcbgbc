@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC5GIRibQi5pWN5xUYmwEqyw",
+  "channel_name": "The Squats",
+  "channel_url": "https://www.youtube.com/channel/UC5GIRibQi5pWN5xUYmwEqyw",
+  "channel_handle": "@The_Squats",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments"
+  ],
+  "subscriber_count": 271,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 149.0,
+  "mean_views": 1256.3,
+  "max_views": 12000,
+  "min_views": 3,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 3271,
+  "best_views_to_subs": 12.07,
+  "recent_videos": [
+    {
+      "video_id": "oO91u9E-7HQ",
+      "title": "$30 Grass Made My AI-Built GSPro Course Look Real (All 18 Holes)",
+      "url": "https://www.youtube.com/watch?v=oO91u9E-7HQ",
+      "view_count": 878,
+      "duration_sec": 598,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mIuYEeFHqQY",
+      "title": "I Hit 2,600 Drives Off One Golf Sim Tee (Sebo Review)",
+      "url": "https://www.youtube.com/watch?v=mIuYEeFHqQY",
+      "view_count": 64,
+      "duration_sec": 466,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OIznTJVmADU",
+      "title": "I Fixed My Golf Sim's Putting With AI (vTrack + Infinite Tees)",
+      "url": "https://www.youtube.com/watch?v=OIznTJVmADU",
+      "view_count": 148,
+      "duration_sec": 366,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5CcrvQKL11I",
+      "title": "12 FPS... Then Arborist Was Still Open (GSPro 3D Rough Fix)",
+      "url": "https://www.youtube.com/watch?v=5CcrvQKL11I",
+      "view_count": 3200,
+      "duration_sec": 400,
+      "tab": "videos"
+    },
+    {
+      "video_id": "78gq-mnK4PA",
+      "title": "USGA + R&A Just Announced Simulator Golf Handicaps (What It Means for GSPro & SGT)",
+      "url": "https://www.youtube.com/watch?v=78gq-mnK4PA",
+      "view_count": 305,
+      "duration_sec": 111,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CtuTYefDBmU",
+      "title": "vTrack Toolkit + Infinite Tees: Shot Replay & Club Data Working",
+      "url": "https://www.youtube.com/watch?v=CtuTYefDBmU",
+      "view_count": 525,
+      "duration_sec": 458,
+      "tab": "videos"
+    },
+    {
+      "video_id": "C95ZP805j7E",
+      "title": "Moving a Giant Overhead Garage Storage Rack to Make Room for Our Golf Sim (Sim Rebuild Ep 4)",
+      "url": "https://www.youtube.com/watch?v=C95ZP805j7E",
+      "view_count": 150,
+      "duration_sec": 482,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wuVjnBIyoi0",
+      "title": "AI Planted 48,896 Trees on My GSPro Course... and One in My Tee Box",
+      "url": "https://www.youtube.com/watch?v=wuVjnBIyoi0",
+      "view_count": 2400,
+      "duration_sec": 476,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AOBQKMIRcxE",
+      "title": "One Night of Apex Ranked: Knocks, Wipes and a Win",
+      "url": "https://www.youtube.com/watch?v=AOBQKMIRcxE",
+      "view_count": 6,
+      "duration_sec": 464,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SUkvlK1KORI",
+      "title": "I Built a Real Golf Course for GSPro in 1 Hour With AI (Step by Step)",
+      "url": "https://www.youtube.com/watch?v=SUkvlK1KORI",
+      "view_count": 4600,
+      "duration_sec": 438,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LFpS8huM0tU",
+      "title": "Installing Green Hinges. They are amazing! Sealing Our Garage Golf Sim (Sim Rebuild Ep 3)",
+      "url": "https://www.youtube.com/watch?v=LFpS8huM0tU",
+      "view_count": 281,
+      "duration_sec": 437,
+      "tab": "videos"
+    },
+    {
+      "video_id": "n7ev5dBKRHE",
+      "title": "I Built My Real Golf Course in GSPro With AI (No Coding)",
+      "url": "https://www.youtube.com/watch?v=n7ev5dBKRHE",
+      "view_count": 12000,
+      "duration_sec": 638,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QpM_692BVvw",
+      "title": "We Got In, We Got Out: 4 Squad Wipes in One Apex Game",
+      "url": "https://www.youtube.com/watch?v=QpM_692BVvw",
+      "view_count": 51,
+      "duration_sec": 480,
+      "tab": "videos"
+    },
+    {
+      "video_id": "i3LYVvUKkAA",
+      "title": "\"Doesn't He Know We're Old?\" Dad Gets Annihilated in Apex",
+      "url": "https://www.youtube.com/watch?v=i3LYVvUKkAA",
+      "view_count": 14,
+      "duration_sec": 417,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zQ6Faw2b2Ms",
+      "title": "We took the afternoon off to play golf at Pilgrim's Oak ⛳",
+      "url": "https://www.youtube.com/watch?v=zQ6Faw2b2Ms",
+      "view_count": 105,
+      "duration_sec": 877,
+      "tab": "videos"
+    },
+    {
+      "video_id": "w6XS9m02Udc",
+      "title": "Side-Mount Garage Door Openers Made Our Garage HUGE (10x13 Sim Rebuild, Ep 2)",
+      "url": "https://www.youtube.com/watch?v=w6XS9m02Udc",
+      "view_count": 345,
+      "duration_sec": 186,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GwO7PJe4cN8",
+      "title": "\"Put Some Respect On Our Names\" - 9 Squad Wipes in One Apex Session",
+      "url": "https://www.youtube.com/watch?v=GwO7PJe4cN8",
+      "view_count": 8,
+      "duration_sec": 663,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wShtIowtMxQ",
+      "title": "13 Squad Wipes and Kill Leader: Late Night Apex (That's How It's Done)",
+      "url": "https://www.youtube.com/watch?v=wShtIowtMxQ",
+      "view_count": 17,
+      "duration_sec": 685,
+      "tab": "videos"
+    },
+    {
+      "video_id": "z8qOn4TGFSE",
+      "title": "40-Year-Old Dad Gets Destroyed in Apex (Missed Shots & Bad Pushes)",
+      "url": "https://www.youtube.com/watch?v=z8qOn4TGFSE",
+      "view_count": 3,
+      "duration_sec": 255,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JDmzkD-x-_M",
+      "title": "Brother vs Sister PING PONG Showdown! (Basement Rules)",
+      "url": "https://www.youtube.com/watch?v=JDmzkD-x-_M",
+      "view_count": 26,
+      "duration_sec": 414,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:45Z",
+  "data_source": "youtube_public_ytdlp"
+}

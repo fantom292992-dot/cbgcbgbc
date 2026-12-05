@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 290,
+  "word_count": 1795,
+  "words_per_minute": 160.5,
+  "hook_0_3s": "Friday, 4:07 p.m. Every door in your school locks at the",
+  "hook_3_5s": "Friday, 4:07 p.m. Every door in your school locks at the same time. Click.",
+  "hook_5_10s": "same time. Click. The last bus is gone. The teachers are gone. There are exactly two people left",
+  "hook_10_30s": "gone. There are exactly two people left inside, you and her. The girl who has said four words to you in three years. You're in my seat. >> Don't [music] talk to me. >> The new smart lock system has glitched. Every door, every window sealed. The company says it takes 30 days to reset.",
+  "hook_30_60s": "company says it takes 30 days to reset. 30 days. Two people, one school. And if anyone forces a single door, [music] the clock starts over from zero. One vending machine with 84 snacks, one cafeteria freezer, and one girl who would rather starve than share a granola bar with you. By day three, the vending machine will be empty. By day 10, 2 million people will be watching you through [music] a window. By day 20, she'll stop talking to you completely. And on day 21, it'll be -15 outside and",
+  "cues_sample": [
+    {
+      "start": 3.09,
+      "end": 3.1,
+      "text": "Friday, 4:07 p.m."
+    },
+    {
+      "start": 3.1,
+      "end": 4.89,
+      "text": "Every door in your school locks at the"
+    },
+    {
+      "start": 4.9,
+      "end": 7.19,
+      "text": "same time. Click."
+    },
+    {
+      "start": 7.2,
+      "end": 9.49,
+      "text": "The last bus is gone. The teachers are"
+    },
+    {
+      "start": 9.5,
+      "end": 12.09,
+      "text": "gone. There are exactly two people left"
+    },
+    {
+      "start": 12.1,
+      "end": 14.99,
+      "text": "inside, you and her."
+    },
+    {
+      "start": 15.0,
+      "end": 16.79,
+      "text": "The girl who has said four words to you"
+    },
+    {
+      "start": 16.8,
+      "end": 19.69,
+      "text": "in three years. You're in my seat."
+    },
+    {
+      "start": 19.7,
+      "end": 22.39,
+      "text": ">> Don't [music] talk to me."
+    },
+    {
+      "start": 22.4,
+      "end": 24.79,
+      "text": ">> The new smart lock system has glitched."
+    },
+    {
+      "start": 24.8,
+      "end": 27.79,
+      "text": "Every door, every window sealed. The"
+    },
+    {
+      "start": 27.8,
+      "end": 30.79,
+      "text": "company says it takes 30 days to reset."
+    },
+    {
+      "start": 30.8,
+      "end": 34.79,
+      "text": "30 days. Two people, one school."
+    },
+    {
+      "start": 34.8,
+      "end": 37.33,
+      "text": "And if anyone forces a single door,"
+    },
+    {
+      "start": 37.34,
+      "end": 40.59,
+      "text": "[music] the clock starts over from zero."
+    },
+    {
+      "start": 40.6,
+      "end": 43.49,
+      "text": "One vending machine with 84 snacks, one"
+    },
+    {
+      "start": 43.5,
+      "end": 45.89,
+      "text": "cafeteria freezer, and one girl who"
+    },
+    {
+      "start": 45.9,
+      "end": 47.79,
+      "text": "would rather starve than share a granola"
+    },
+    {
+      "start": 47.8,
+      "end": 49.09,
+      "text": "bar with you."
+    },
+    {
+      "start": 49.1,
+      "end": 50.99,
+      "text": "By day three, the vending machine will"
+    },
+    {
+      "start": 51.0,
+      "end": 54.19,
+      "text": "be empty. By day 10, 2 million people"
+    },
+    {
+      "start": 54.2,
+      "end": 55.29,
+      "text": "will be watching you through [music] a"
+    },
+    {
+      "start": 55.3,
+      "end": 57.99,
+      "text": "window. By day 20, she'll stop talking"
+    },
+    {
+      "start": 58.0,
+      "end": 59.59,
+      "text": "to you completely."
+    },
+    {
+      "start": 59.6,
+      "end": 62.79,
+      "text": "And on day 21, it'll be -15 outside and"
+    },
+    {
+      "start": 62.8,
+      "end": 64.69,
+      "text": "the heating will die. And for the first"
+    },
+    {
+      "start": 64.7,
+      "end": 68.59,
+      "text": "time, this stops being a game."
+    },
+    {
+      "start": 68.6,
+      "end": 70.69,
+      "text": "But right now, it's day one and your"
+    },
+    {
+      "start": 70.7,
+      "end": 72.39,
+      "text": "best friend is outside the window"
+    },
+    {
+      "start": 72.4,
+      "end": 73.79,
+      "text": "holding a sign."
+    },
+    {
+      "start": 73.8,
+      "end": 76.59,
+      "text": ">> Do you want half my granola bar?"
+    },
+    {
+      "start": 76.6,
+      "end": 77.79,
+      "text": ">> No."
+    },
+    {
+      "start": 77.8,
+      "end": 79.79,
+      "text": ">> Bro."
+    },
+    {
+      "start": 79.8,
+      "end": 82.09,
+      "text": "That night, the fire department tries"
+    },
+    {
+      "start": 82.1,
+      "end": 84.99,
+      "text": "anyway. One saw on the front door."
+    },
+    {
+      "start": 85.0,
+      "end": 87.09,
+      "text": "Sparks [music] everywhere. The glass"
+    },
+    {
+      "start": 87.1,
+      "end": 88.99,
+      "text": "doesn't even scratch, and the little"
+    },
+    {
+      "start": 89.0,
+      "end": 91.39,
+      "text": "screen on the lock flips back."
+    },
+    {
+      "start": 91.4,
+      "end": 92.99,
+      "text": "Day zero."
+    },
+    {
+      "start": 93.0,
+      "end": 96.29,
+      "text": "After that, nobody touches the doors."
+    },
+    {
+      "start": 96.3,
+      "end": 98.79,
+      "text": "Not the fireman, not the principal,"
+    },
+    {
+      "start": 98.8,
+      "end": 100.59,
+      "text": "nobody."
+    },
+    {
+      "start": 100.6,
+      "end": 102.89,
+      "text": "Here's the thing about survival. There's"
+    },
+    {
+      "start": 102.9,
+      "end": 105.69,
+      "text": "a rule for it called the rule of threes."
+    },
+    {
+      "start": 105.7,
+      "end": 107.39,
+      "text": "You can last about 3 minutes without"
+    },
+    {
+      "start": 107.4,
+      "end": 110.69,
+      "text": "air, 3 days without water, and 3 weeks"
+    },
+    {
+      "start": 110.7,
+      "end": 112.09,
+      "text": "without food."
+    },
+    {
+      "start": 112.1,
+      "end": 113.89,
+      "text": "The water fountain still work, so that's"
+    },
+    {
+      "start": 113.9,
+      "end": 115.19,
+      "text": "the easy part."
+    },
+    {
+      "start": 115.2,
+      "end": 117.09,
+      "text": "Food is the problem."
+    },
+    {
+      "start": 117.1,
+      "end": 120.18,
+      "text": "So you do the math. Two people, 30 days,"
+    },
+    {
+      "start": 120.19,
+      "end": 123.88,
+      "text": "three meals a day, that's 180 meals."
+    },
+    {
+      "start": 123.89,
+      "end": 126.08,
+      "text": "The cafeteria freezer has 400 chicken"
+    },
+    {
+      "start": 126.09,
+      "end": 128.78,
+      "text": "nuggets, 90 pudding cups, and one frozen"
+    },
+    {
+      "start": 128.79,
+      "end": 130.78,
+      "text": "turkey nobody can explain."
+    },
+    {
+      "start": 130.79,
+      "end": 132.88,
+      "text": "She writes the rules on the whiteboard."
+    },
+    {
+      "start": 132.89,
+      "end": 134.98,
+      "text": "Rule one, stay on your side of the"
+    },
+    {
+      "start": 134.99,
+      "end": 137.78,
+      "text": "school. Rule two, the pudding is split"
+    },
+    {
+      "start": 137.79,
+      "end": 141.48,
+      "text": "50/50. Rule three, don't talk to me."
+    },
+    {
+      "start": 141.49,
+      "end": 144.38,
+      "text": "You get the gym, she gets the library,"
+    }
+  ],
+  "full_text": "Friday, 4:07 p.m. Every door in your school locks at the same time. Click. The last bus is gone. The teachers are gone. There are exactly two people left inside, you and her. The girl who has said four words to you in three years. You're in my seat. >> Don't [music] talk to me. >> The new smart lock system has glitched. Every door, every window sealed. The company says it takes 30 days to reset. 30 days. Two people, one school. And if anyone forces a single door, [music] the clock starts over from zero. One vending machine with 84 snacks, one cafeteria freezer, and one girl who would rather starve than share a granola bar with you. By day three, the vending machine will be empty. By day 10, 2 million people will be watching you through [music] a window. By day 20, she'll stop talking to you completely. And on day 21, it'll be -15 outside and the heating will die. And for the first time, this stops being a game. But right now, it's day one and your best friend is outside the window holding a sign. >> Do you want half my granola bar? >> No. >> Bro. That night, the fire department tries anyway. One saw on the front door. Sparks [music] everywhere. The glass doesn't even scratch, and the little screen on the lock flips back. Day zero. After that, nobody touches the doors. Not the fireman, not the principal, nobody. Here's the thing about survival. There's a rule for it called the rule of threes. You can last about 3 minutes without air, 3 days without water, and 3 weeks without food. The water fountain still work, so that's the easy part. Food is the problem. So you do the math. Two people, 30 days, three meals a day, that's 180 meals. The cafeteria freezer has 400 chicken nuggets, 90 pudding cups, and one frozen turkey nobody can explain. She writes the rules on the whiteboard. Rule one, stay on your side of the school. Rule two, the pudding is split 50/50. Rule three, don't talk to me. You get the gym, she gets the library, and the cafeteria is the border. And honestly, week one is the best week of your life. You have a whole school to yourself. You slide down the main hallway in your socks. You sit in the principal's chair. You find the button for the speakers. >> Good morning, students. Today's lunch is chicken nuggets. Tomorrow's lunch is also chicken nuggets. >> You play basketball against yourself and lose. You read every note in the teacher's lounge. The chemistry teacher has been writing a romance novel for nine years. Attempt number one. On the speakers, you dedicate a song to the library, her favorite band. You looked it up. >> Turn it off. >> She didn't say which part to turn off, so you only turn off the singing part. That's worse. And then the outside world finds out. Your best friend starts filming through the front window. Day four, locked in with my crush. 10,000 views, 200,000, 2 million. By day six, there's a news van in the parking lot and a crowd on the football field with signs. Team Library, Team Gym. >> Is it true she put tape down the middle of the cafeteria? >> Two strips, in case he can't see the first one. >> The principal goes on TV to say the new locks are extremely safe. Behind him, you wave from his office window in his chair. Very safe. A pizza place sends a drone. It lands on the roof. You climb a ladder, open the hatch, and it's the best pizza anyone has ever eaten. You leave half outside the library door. When you come back, the box is empty, and there's a note. Not bad. About that hatch. It's on the lock system, too. It opens exactly one hand width, enough for a pizza, not for a person. And the next day, the city bans drones over the school. Attempt number two, dinner. You push two cafeteria tables together, light a flashlight under a cup, and cook the frozen turkey for six hours. Here's something scientists found. In one famous study, men crossed a scary, wobbly bridge high over a river. The ones who crossed the shaky bridge were way more likely to call the woman they met on it than the ones who crossed a safe one. Fear and attraction feel almost the same to your brain. So danger is good for you. A locked school is basically a shaky bridge, in theory. >> The turkey is raw in the middle. >> Attempt number three, movie night on the projector in the gym. You let her pick. She picks a four-hour documentary about bees. You learn a lot about bees. Here's the part nobody warns you about. Being trapped messes with your brain. In one study, people were left alone in an empty room for 15 minutes with nothing to do but one button. The button gave them an electric shock. Two out of three men pressed [music] it anyway, just to feel something. By day 12, you understand those men. You start talking to the class hamster. You give him a name, a backstory, and a little sweater made from a sock. You lose track of the days. You draw the tally marks again. You find out you were two days off. And she's not much better. She's read every book in the library. She starts reading the dictionary. She's on the letter K. Then she finds out about the stream. She never had her phone. It died on day one. But on day 14, she borrows yours to check the weather, and the first thing she sees is herself, asleep in the library. 5 million views. >> You knew. You knew he was filming me, and you let him. >> You did know. You told yourself it was fine because the comments [music] were nice. They were. That's not the point. You call your best friend. You tell him to shut it down, all of it, today. >> Do you know how much money we're making? >> He looks at you through the glass for a long time. Then he turns the camera off. He gives the money from the stream to the animal shelter, even the hamster money. But she moves her things to the top floor. And for 6 days, she doesn't say a word, not even don't. And then it gets quiet, really quiet. When you're alone with one person, everything is louder. You hear her footsteps through the ceiling. You hear the vending machine hum. You hear yourself think. And it's mostly about her. Attempt number four. You stop trying. You just leave a pudding cup outside the library door every morning, her half and yours. There's a thing called the mere exposure effect. The more often you see something, the more you like it, even a pudding cup, even a person. Day 19, the pudding cup stopped disappearing. Day 20, there's one outside the gym with a note. Truce? And then the weather report says the coldest night in 40 years is coming, [music] -15. Day 21, 2:00 a.m. The heating makes a sound like a sad trumpet. [music] Then it stops. By 4:00 a.m., you can see your breath in the hallway. The windows are frosting from the inside. Cold is sneaky. Your body is supposed to be 37 degrees. Below 35, that's hypothermia. You get clumsy, then confused. And when you stop shivering, that's not good news. That's the danger sign. You run up to the top floor. She's in the library under two coats and every cretan she could find, and she isn't shivering anymore. >> [sighs] >> I'm fine. I'm just sleepy. >> You call your best friend. He's outside in the snow with the janitor on a video call. >> The heating's in the basement. [music] Big gray box, red button. Hold it 10 seconds. If that doesn't work, it's the [music] pipes. >> You can't leave her up here, so you carry her down. Four flights of stairs. Every step she gets heavier and quieter. >> Talk to her. Keep her awake. >> So you talk about the bees, about the hamster, about the turkey. She says it was raw. You say it was medium rare. You set her down in the gym, on the mats under the stage curtain. Then you run to the basement. Red button. Outside, your best friend has a fire extinguisher pulled back over his head. If he breaks the glass, the paramedics get in and the clock starts over. 30 more days. >> I'M DOING IT. I'M BREAKING IT. >> WAIT. GIVE ME 10 SECONDS. >> YOU HOLD IT. 1 2 3 nothing. 7 8 9 10 The box coughs and somewhere in the walls the heat starts to move. And behind you a frozen pipe bursts. Water expands when it freezes, about 9% and the pipe just can't hold it. The whole basement hallway sprays white. You run back up. You sit down next to her, back to back under the curtain and you keep talking until the vents start breathing warm air. It takes 40 minutes. >> You're You're in my seat. >> It's the best thing anyone has ever said to you. Day 30 4:07 p.m. Every door in the school clicks open at the same time. There are cameras, a crowd, the news van, and your best friend at the front holding a new sign. I'm sorry. Also, bro. She's standing next to you on the steps. She takes a key out of her pocket, a big old metal one, the janitor's master key. >> I found it on day two [music] in the library. It opens the side door. >> The side door >> is the only door in the school that isn't on the system. She could have walked out any day she wanted. >> [laughter] >> Day two? Why didn't you say anything? >> The pudding was unlimited. >> Then she looks at you, not at the cameras, at you. >> No, it wasn't the pudding. >> Bro. Monday morning, there's a man in a gray suit in the principal's office. He's from the lock company. >> We fixed the glitch. We'd like to test the new system. 30 days, a shopping mall. We just need two volunteers. >> So, would you survive 30 days locked in your school with your crush? Tell us in the comments. And if you would have stayed on day two too, hit like and subscribe for more what ifs.",
+  "video_id": "r-0WC9rsC0I",
+  "vtt_file": "r-0WC9rsC0I.en.vtt"
+}

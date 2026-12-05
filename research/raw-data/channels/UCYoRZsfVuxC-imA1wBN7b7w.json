@@ -1,0 +1,63 @@
+{
+  "channel_id": "UCYoRZsfVuxC-imA1wBN7b7w",
+  "channel_name": "Extinction Shift",
+  "channel_url": "https://www.youtube.com/channel/UCYoRZsfVuxC-imA1wBN7b7w",
+  "channel_handle": "@ExtinctionShift",
+  "primary_niche": "prehistoric-paleo-3d",
+  "niches_seen": [
+    "prehistoric-paleo-3d"
+  ],
+  "subscriber_count": 815,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 4,
+  "videos_tab_count": 4,
+  "shorts_tab_count": 0,
+  "median_views": 42000.0,
+  "mean_views": 63500,
+  "max_views": 161000,
+  "min_views": 9000,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 4,
+  "strong_hits_20k": 3,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 33165,
+  "best_views_to_subs": 40.693,
+  "recent_videos": [
+    {
+      "video_id": "IyWv1gGNXvk",
+      "title": "Dinosaur Outbreak Starts in 6 Days And Only YOU Know",
+      "url": "https://www.youtube.com/watch?v=IyWv1gGNXvk",
+      "view_count": 9000,
+      "duration_sec": 644,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XOfYDK2Zefc",
+      "title": "Dinosaur Outbreak: 30 Days Trapped On The 30th Floor",
+      "url": "https://www.youtube.com/watch?v=XOfYDK2Zefc",
+      "view_count": 33000,
+      "duration_sec": 497,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ftMO-FPnNMY",
+      "title": "Dinosaur Outbreak: 30 Days Locked inside a Supermarket",
+      "url": "https://www.youtube.com/watch?v=ftMO-FPnNMY",
+      "view_count": 51000,
+      "duration_sec": 510,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pOFM6_ji4C8",
+      "title": "Dinosaur Outbreak: 30 Days Locked Inside a School",
+      "url": "https://www.youtube.com/watch?v=pOFM6_ji4C8",
+      "view_count": 161000,
+      "duration_sec": 507,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:03Z",
+  "data_source": "youtube_public_ytdlp"
+}

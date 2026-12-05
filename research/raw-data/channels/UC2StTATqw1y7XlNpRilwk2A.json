@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC2StTATqw1y7XlNpRilwk2A",
+  "channel_name": "AI Playbook",
+  "channel_url": "https://www.youtube.com/channel/UC2StTATqw1y7XlNpRilwk2A",
+  "channel_handle": "@AIPlaybook-b5c",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 33000,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 13000.0,
+  "mean_views": 22760,
+  "max_views": 140000,
+  "min_views": 2000,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 2,
+  "best_discovered_views": 139912,
+  "best_views_to_subs": 4.24,
+  "recent_videos": [
+    {
+      "video_id": "1CANOHZAPPg",
+      "title": "I Gave Claude AI One File…. It Built an Entire Video!!",
+      "url": "https://www.youtube.com/watch?v=1CANOHZAPPg",
+      "view_count": 4300,
+      "duration_sec": 615,
+      "tab": "videos"
+    },
+    {
+      "video_id": "R2yZt1Yn8Ag",
+      "title": "I Made a Full AI Movie for $0.99 with AZ8 (Zumi) – 250 Seconds of Video!",
+      "url": "https://www.youtube.com/watch?v=R2yZt1Yn8Ag",
+      "view_count": 2000,
+      "duration_sec": 716,
+      "tab": "videos"
+    },
+    {
+      "video_id": "J0QrtPOtP64",
+      "title": "How I Created Viral Map Animations Using CLAUDE (FREE SKILL FILE)",
+      "url": "https://www.youtube.com/watch?v=J0QrtPOtP64",
+      "view_count": 6300,
+      "duration_sec": 676,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hhQgnra1On8",
+      "title": "How to Make Viral Horror Shorts Using Claude AI!",
+      "url": "https://www.youtube.com/watch?v=hhQgnra1On8",
+      "view_count": 11000,
+      "duration_sec": 645,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DUEsumMhvTY",
+      "title": "Create Viral Historical Animated Shorts Using This New AI Method!",
+      "url": "https://www.youtube.com/watch?v=DUEsumMhvTY",
+      "view_count": 13000,
+      "duration_sec": 636,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aesVVLbqiD4",
+      "title": "Create Viral Story Shorts with Consistent AI Characters Using Agentic Canvas",
+      "url": "https://www.youtube.com/watch?v=aesVVLbqiD4",
+      "view_count": 3500,
+      "duration_sec": 722,
+      "tab": "videos"
+    },
+    {
+      "video_id": "x3_-U2_uv4A",
+      "title": "Create New Viral Food ASMR Videos With Claude AI (FREE Skill!)",
+      "url": "https://www.youtube.com/watch?v=x3_-U2_uv4A",
+      "view_count": 15000,
+      "duration_sec": 351,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2PrjtCq8iHc",
+      "title": "The Future of Filmmaking Is Here… AI Can Now Create Your Entire Movie!",
+      "url": "https://www.youtube.com/watch?v=2PrjtCq8iHc",
+      "view_count": 5900,
+      "duration_sec": 617,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wznK_OiHg8o",
+      "title": "Create Viral Micro Drama Videos with Pollo AI! Full Episodes from Just One Prompt",
+      "url": "https://www.youtube.com/watch?v=wznK_OiHg8o",
+      "view_count": 25000,
+      "duration_sec": 699,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DgAkUWEJAb4",
+      "title": "I Gave Claude ONE Skill… It Created an Entire 2D Documentary! (FREE SKILL )",
+      "url": "https://www.youtube.com/watch?v=DgAkUWEJAb4",
+      "view_count": 59000,
+      "duration_sec": 393,
+      "tab": "videos"
+    },
+    {
+      "video_id": "j9bTE2E_n_s",
+      "title": "Create Stickman Animation Videos That Get MILLIONS of Views Using 100% FREE AI Tools!",
+      "url": "https://www.youtube.com/watch?v=j9bTE2E_n_s",
+      "view_count": 38000,
+      "duration_sec": 942,
+      "tab": "videos"
+    },
+    {
+      "video_id": "geRgXQdug9U",
+      "title": "Just Give Claude AI a Story Idea and Watch It Create a Complete Animated Video!",
+      "url": "https://www.youtube.com/watch?v=geRgXQdug9U",
+      "view_count": 9100,
+      "duration_sec": 458,
+      "tab": "videos"
+    },
+    {
+      "video_id": "w3gkAPqA-kg",
+      "title": "I Turned Claude Opus 5.5 Into an AI Video Creation Machine!",
+      "url": "https://www.youtube.com/watch?v=w3gkAPqA-kg",
+      "view_count": 8200,
+      "duration_sec": 420,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_7yUaAfkvOc",
+      "title": "I Found an EASY Way to Create Viral Stickman Videos With Claude AI!",
+      "url": "https://www.youtube.com/watch?v=_7yUaAfkvOc",
+      "view_count": 20000,
+      "duration_sec": 551,
+      "tab": "videos"
+    },
+    {
+      "video_id": "W3q1_MpWkok",
+      "title": "I Gave Claude AI One Story… It Created an Entire Video!",
+      "url": "https://www.youtube.com/watch?v=W3q1_MpWkok",
+      "view_count": 140000,
+      "duration_sec": 410,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sq5cRA4Zfh0",
+      "title": "Create AI Fashion Videos for Brands & Get Paid for Your Content!",
+      "url": "https://www.youtube.com/watch?v=sq5cRA4Zfh0",
+      "view_count": 2900,
+      "duration_sec": 574,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rcdw1E8PXVM",
+      "title": "This 100% FREE AI Tool Creates Viral Stickman Videos in Minutes!",
+      "url": "https://www.youtube.com/watch?v=rcdw1E8PXVM",
+      "view_count": 32000,
+      "duration_sec": 667,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bfs13XgHRCw",
+      "title": "This AI Just Took My Video Creation to the NEXT LEVEL!",
+      "url": "https://www.youtube.com/watch?v=bfs13XgHRCw",
+      "view_count": 33000,
+      "duration_sec": 712,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FutJCuZUePY",
+      "title": "This 100% FREE AI Tool Creates Viral Stickman Videos in Minutes!",
+      "url": "https://www.youtube.com/watch?v=FutJCuZUePY",
+      "view_count": 14000,
+      "duration_sec": 1101,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5myJSG-ZKqQ",
+      "title": "Turn ANY Topic Into an Animated Video Using AI! (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=5myJSG-ZKqQ",
+      "view_count": 13000,
+      "duration_sec": 732,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:31Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCPSShP1AG_tjLLz7twq1_iw",
+  "channel_name": "INFRATACTICS",
+  "channel_url": "https://www.youtube.com/channel/UCPSShP1AG_tjLLz7twq1_iw",
+  "channel_handle": "@INFRATACTICS",
+  "primary_niche": "architecture-megaprojects",
+  "niches_seen": [
+    "architecture-megaprojects"
+  ],
+  "subscriber_count": 17200,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 25,
+  "videos_tab_count": 6,
+  "shorts_tab_count": 20,
+  "median_views": 3800,
+  "mean_views": 45748.2,
+  "max_views": 649000,
+  "min_views": 86,
+  "outlier_hits_2x_median": 7,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 3249651,
+  "best_views_to_subs": 188.933,
+  "recent_videos": [
+    {
+      "video_id": "XWfl8OoXWTc",
+      "title": "Why Do Materials Deform? | Strength of Materials Explained in 3D (Lecture 01)",
+      "url": "https://www.youtube.com/watch?v=XWfl8OoXWTc",
+      "view_count": 1100,
+      "duration_sec": 310,
+      "tab": "videos"
+    },
+    {
+      "video_id": "efHILuk4Rq4",
+      "title": "How 3,000 Years of Failed Attempts Built the Suez Canal (Part 1)",
+      "url": "https://www.youtube.com/watch?v=efHILuk4Rq4",
+      "view_count": 275,
+      "duration_sec": 492,
+      "tab": "videos"
+    },
+    {
+      "video_id": "V4K8HV_4jbc",
+      "title": "Kansai Airport Is Sinking—So How Is It Still Operating?",
+      "url": "https://www.youtube.com/watch?v=V4K8HV_4jbc",
+      "view_count": 1100,
+      "duration_sec": 1269,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5Q49DsDq_5c",
+      "title": "10 Seconds That Crippled Los Angeles | The 1994 Northridge Earthquake",
+      "url": "https://www.youtube.com/watch?v=5Q49DsDq_5c",
+      "view_count": 86,
+      "duration_sec": 515,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ntHzidwnRm4",
+      "title": "How Dubai Built Burj Al Arab on Sand | Hidden Engineering",
+      "url": "https://www.youtube.com/watch?v=ntHzidwnRm4",
+      "view_count": 905,
+      "duration_sec": 970,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lXQ1pDy_kMQ",
+      "title": "They Almost Blew Up This 214-Foot Dam — Here’s Why",
+      "url": "https://www.youtube.com/watch?v=lXQ1pDy_kMQ",
+      "view_count": 148,
+      "duration_sec": 577,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QQn-BrtjkdI",
+      "title": "Why Cantilevers Don't Fall | Cantilever Beam & Stadium Roof Explained",
+      "url": "https://www.youtube.com/shorts/QQn-BrtjkdI",
+      "view_count": 890,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ldsrgY5cjYU",
+      "title": "One-Way vs Two-Way Slab | Slab Design & Rebar Detailing Explained (ACI 318)",
+      "url": "https://www.youtube.com/shorts/ldsrgY5cjYU",
+      "view_count": 1700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Q4vxvchxM_w",
+      "title": "This Monster Crane Lifts Massive Concrete Beams!",
+      "url": "https://www.youtube.com/shorts/Q4vxvchxM_w",
+      "view_count": 21000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "q_PH4rZkOJo",
+      "title": "No Crane Needed?! How Workers Lower Rebar Beam Cages 🔥 Satisfying Construction #shorts",
+      "url": "https://www.youtube.com/shorts/q_PH4rZkOJo",
+      "view_count": 1800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "P69czREa_wg",
+      "title": "Deep Beam vs Normal Beam: The Hidden Forces Inside Concrete! 🤯",
+      "url": "https://www.youtube.com/shorts/P69czREa_wg",
+      "view_count": 21000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "p_mvV4niZdI",
+      "title": "How Many Bricks Do You Need for a 100 Sq Ft Wall? 🧱 #Shorts",
+      "url": "https://www.youtube.com/shorts/p_mvV4niZdI",
+      "view_count": 1100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Y5mqsIcSUXU",
+      "title": "Incredible Mega Bridge Construction! 🤯",
+      "url": "https://www.youtube.com/shorts/Y5mqsIcSUXU",
+      "view_count": 649000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "x6eXFoweE30",
+      "title": "Why Every Basement Needs Proper Drainage #Engineering #Construction #CivilEngineering #shorts",
+      "url": "https://www.youtube.com/shorts/x6eXFoweE30",
+      "view_count": 3000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "f-yDEoN3U5c",
+      "title": "Steel Weight Calculation Formula in Seconds! | D²/162 Engineering Trick #Shorts #structure",
+      "url": "https://www.youtube.com/shorts/f-yDEoN3U5c",
+      "view_count": 2800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "wanfmlYMMok",
+      "title": "Why Buildings Need Shear Walls | Earthquake Resistant Building Design 🏗️#CivilEngineering #Shorts",
+      "url": "https://www.youtube.com/shorts/wanfmlYMMok",
+      "view_count": 5500,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "YIO-RkHpU9A",
+      "title": "Is Your Building Safe? The Truth About Rebar Corrosion #CivilEngineering #Safety",
+      "url": "https://www.youtube.com/shorts/YIO-RkHpU9A",
+      "view_count": 8100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "xlUDDnNgAhI",
+      "title": "This Is Why Manhole Covers Are Always Round 🤯 #Shorts #Construction",
+      "url": "https://www.youtube.com/shorts/xlUDDnNgAhI",
+      "view_count": 6100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "cjTTbz10hAo",
+      "title": "How This Concrete Chamber Removes Sand Without a Filter!# Engineering #CivilEngineering #SandTrap",
+      "url": "https://www.youtube.com/shorts/cjTTbz10hAo",
+      "view_count": 20000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "JqQ59tPRtqQ",
+      "title": "How Grouted Sleeves Connect Precast Concrete Columns Without Welding  #structuralengineering#shorts",
+      "url": "https://www.youtube.com/shorts/JqQ59tPRtqQ",
+      "view_count": 275000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:56Z",
+  "data_source": "youtube_public_ytdlp"
+}

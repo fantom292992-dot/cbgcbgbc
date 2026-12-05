@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCuyTqd701wPfaLRJY2C_4_A",
+  "channel_name": "RandomAI",
+  "channel_url": "https://www.youtube.com/channel/UCuyTqd701wPfaLRJY2C_4_A",
+  "channel_handle": "@RandomAI_ss",
+  "primary_niche": "medical-3d-anatomy",
+  "niches_seen": [
+    "medical-3d-anatomy"
+  ],
+  "subscriber_count": 20200,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 18500.0,
+  "mean_views": 53890,
+  "max_views": 261000,
+  "min_views": 1000,
+  "outlier_hits_2x_median": 8,
+  "outlier_hits_2x_subs": 8,
+  "strong_hits_20k": 9,
+  "strong_hits_100k": 5,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 64976,
+  "best_views_to_subs": 3.217,
+  "recent_videos": [
+    {
+      "video_id": "7Y656bMpANs",
+      "title": "7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations",
+      "url": "https://www.youtube.com/watch?v=7Y656bMpANs",
+      "view_count": 180000,
+      "duration_sec": 847,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0TJuMmBFu-g",
+      "title": "How to Make Viral Voggle-Style Animations With Claude AI",
+      "url": "https://www.youtube.com/watch?v=0TJuMmBFu-g",
+      "view_count": 5900,
+      "duration_sec": 489,
+      "tab": "videos"
+    },
+    {
+      "video_id": "e5-t0wzlGfE",
+      "title": "How to Make Your First AI Video Ad with Higgsfield AI (MAGI-2 Tutorial)",
+      "url": "https://www.youtube.com/watch?v=e5-t0wzlGfE",
+      "view_count": 1000,
+      "duration_sec": 662,
+      "tab": "videos"
+    },
+    {
+      "video_id": "d25uswjTLis",
+      "title": "Claude AI + MAGI-2 Has Changed AI UGC Forever (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=d25uswjTLis",
+      "view_count": 1600,
+      "duration_sec": 493,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dlKlSKQJOGo",
+      "title": "Claude Opus 5.6 Just Got Leaked and It's INSANE",
+      "url": "https://www.youtube.com/watch?v=dlKlSKQJOGo",
+      "view_count": 20000,
+      "duration_sec": 651,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uIqUz_-RrlQ",
+      "title": "How to Make Viral “In This Town” Roblox Animations With Claude AI",
+      "url": "https://www.youtube.com/watch?v=uIqUz_-RrlQ",
+      "view_count": 143000,
+      "duration_sec": 533,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5IJ2M7BBalY",
+      "title": "Claude Fable 5.2 Is INSANE at Making Documentary Videos (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=5IJ2M7BBalY",
+      "view_count": 19000,
+      "duration_sec": 518,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZYNhRH_cWkY",
+      "title": "How To Make VIRAL AI Micro Dramas That Get Millions of Views (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=ZYNhRH_cWkY",
+      "view_count": 1800,
+      "duration_sec": 625,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ki7n62rhYOg",
+      "title": "Claude Fable 5.2 Is INSANE at 3D Animations",
+      "url": "https://www.youtube.com/watch?v=ki7n62rhYOg",
+      "view_count": 17000,
+      "duration_sec": 736,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iqpqTWW98NU",
+      "title": "Claude Fable 5.2 Can Now Make Viral 3D Roblox Animations (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=iqpqTWW98NU",
+      "view_count": 47000,
+      "duration_sec": 750,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IwXn5UYIt0g",
+      "title": "I Tested Claude Fable 5.2 vs Opus 5.5 on Motion Graphics & Animations (Honest Results)",
+      "url": "https://www.youtube.com/watch?v=IwXn5UYIt0g",
+      "view_count": 261000,
+      "duration_sec": 1069,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8AgNQGP28aU",
+      "title": "Opus 5.5 + Three.js = INSANE Zack D Films Style 3D Animations",
+      "url": "https://www.youtube.com/watch?v=8AgNQGP28aU",
+      "view_count": 64000,
+      "duration_sec": 702,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Wsddp8zf8qc",
+      "title": "I Tested Kling 4.0 on Motion Design (Honest Results)",
+      "url": "https://www.youtube.com/watch?v=Wsddp8zf8qc",
+      "view_count": 2800,
+      "duration_sec": 595,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sB_Q3dhafA0",
+      "title": "Opus 5.5 + Three.js = MEGA Viral 3D Cartoon Animations (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=sB_Q3dhafA0",
+      "view_count": 102000,
+      "duration_sec": 625,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qr8Zg1IPUUk",
+      "title": "I Tested Kling 4.0 vs Seedance 2.5 vs Every AI Video Model (Honest Results)",
+      "url": "https://www.youtube.com/watch?v=qr8Zg1IPUUk",
+      "view_count": 4100,
+      "duration_sec": 682,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PgA4C6J3PZ4",
+      "title": "Claude Opus 5.5 Is INSANE at Creating Viral 2D Animated Videos",
+      "url": "https://www.youtube.com/watch?v=PgA4C6J3PZ4",
+      "view_count": 72000,
+      "duration_sec": 562,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uIHJvUVaB34",
+      "title": "Claude Opus 5.5 Is INSANE at Vox-Style Motion Graphics",
+      "url": "https://www.youtube.com/watch?v=uIHJvUVaB34",
+      "view_count": 110000,
+      "duration_sec": 814,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2oZhdSL-itY",
+      "title": "How To Build Weird AI Influencers That Actually Make Money",
+      "url": "https://www.youtube.com/watch?v=2oZhdSL-itY",
+      "view_count": 1200,
+      "duration_sec": 721,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Ouoiga_Iib8",
+      "title": "Gemini 4 Argon Is Much More Powerful Than People Think",
+      "url": "https://www.youtube.com/watch?v=Ouoiga_Iib8",
+      "view_count": 18000,
+      "duration_sec": 694,
+      "tab": "videos"
+    },
+    {
+      "video_id": "B7y6gnbFTWA",
+      "title": "How To Create VIRAL Video Edits With Opus 5.5 + Higgsfield Katana",
+      "url": "https://www.youtube.com/watch?v=B7y6gnbFTWA",
+      "view_count": 6400,
+      "duration_sec": 577,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:10Z",
+  "data_source": "youtube_public_ytdlp"
+}

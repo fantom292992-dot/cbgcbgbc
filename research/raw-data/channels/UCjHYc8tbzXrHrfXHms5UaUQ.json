@@ -1,0 +1,79 @@
+{
+  "channel_id": "UCjHYc8tbzXrHrfXHms5UaUQ",
+  "channel_name": "Theory Guy",
+  "channel_url": "https://www.youtube.com/channel/UCjHYc8tbzXrHrfXHms5UaUQ",
+  "channel_handle": "@theoryguycbr",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 20100,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 6,
+  "videos_tab_count": 5,
+  "shorts_tab_count": 1,
+  "median_views": 102500.0,
+  "mean_views": 793500,
+  "max_views": 4000000,
+  "min_views": 19000,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 4,
+  "strong_hits_20k": 5,
+  "strong_hits_100k": 3,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 4044210,
+  "best_views_to_subs": 201.204,
+  "recent_videos": [
+    {
+      "video_id": "NZ1gZnncHno",
+      "title": "Spider-Man vs X-Men - Fan Animation",
+      "url": "https://www.youtube.com/watch?v=NZ1gZnncHno",
+      "view_count": 4000000,
+      "duration_sec": 795,
+      "tab": "videos"
+    },
+    {
+      "video_id": "UcLLzjYTLC0",
+      "title": "​THE MULTIVERSE IS COLLAPSING—",
+      "url": "https://www.youtube.com/watch?v=UcLLzjYTLC0",
+      "view_count": 499000,
+      "duration_sec": 47,
+      "tab": "videos"
+    },
+    {
+      "video_id": "H536k7GhqK4",
+      "title": "Spider-Man vs X-Men (Teaser) | Fan Animation",
+      "url": "https://www.youtube.com/watch?v=H536k7GhqK4",
+      "view_count": 38000,
+      "duration_sec": 59,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CEQZUONUsCM",
+      "title": "I Spent TWO MONTHS Animating This Comic",
+      "url": "https://www.youtube.com/watch?v=CEQZUONUsCM",
+      "view_count": 109000,
+      "duration_sec": 867,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XQZ9ksEaCKg",
+      "title": "The Day Superman Changed a Man's Life",
+      "url": "https://www.youtube.com/watch?v=XQZ9ksEaCKg",
+      "view_count": 96000,
+      "duration_sec": 480,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3jQFotk614g",
+      "title": "GIVE 'EM HELL SPIDEY!🗣️ #spiderman #xmen #doomsday #animation #art #drdoom #tobeymaguire",
+      "url": "https://www.youtube.com/shorts/3jQFotk614g",
+      "view_count": 19000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:06Z",
+  "data_source": "youtube_public_ytdlp"
+}

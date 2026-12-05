@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCjnIXMYeQTbpR6FPruyOzWw",
+  "channel_name": "Fission Future",
+  "channel_url": "https://www.youtube.com/channel/UCjnIXMYeQTbpR6FPruyOzWw",
+  "channel_handle": "@FissionFuture",
+  "primary_niche": "evergreen-news-explainers",
+  "niches_seen": [
+    "evergreen-news-explainers"
+  ],
+  "subscriber_count": 1890,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 337.5,
+  "mean_views": 6070.4,
+  "max_views": 98000,
+  "min_views": 33,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 2,
+  "strong_hits_20k": 1,
+  "strong_hits_100k": 0,
+  "repeatability_status": "isolated_viral",
+  "discovered_video_count": 1,
+  "best_discovered_views": 98843,
+  "best_views_to_subs": 52.298,
+  "recent_videos": [
+    {
+      "video_id": "A4GNtTQAZ9s",
+      "title": "America's New Invention Could Replace the Transformer",
+      "url": "https://www.youtube.com/watch?v=A4GNtTQAZ9s",
+      "view_count": 326,
+      "duration_sec": 1333,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EY-6FbXuPgM",
+      "title": "Can We Double Grid Capacity Using Existing Towers",
+      "url": "https://www.youtube.com/watch?v=EY-6FbXuPgM",
+      "view_count": 402,
+      "duration_sec": 1163,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Sw6CeRGTlY0",
+      "title": "The Maryland Company Making Wood Stronger Than Steel",
+      "url": "https://www.youtube.com/watch?v=Sw6CeRGTlY0",
+      "view_count": 281,
+      "duration_sec": 1091,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-oB1zjz9FLg",
+      "title": "America's New Invention Could Replace Copper Forever",
+      "url": "https://www.youtube.com/watch?v=-oB1zjz9FLg",
+      "view_count": 98000,
+      "duration_sec": 1194,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MJEmDMao2Ew",
+      "title": "8 New US Army Weapons That Make Cold War Gear Look Ancient",
+      "url": "https://www.youtube.com/watch?v=MJEmDMao2Ew",
+      "view_count": 222,
+      "duration_sec": 649,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BGg_3ZQ-5uU",
+      "title": "The Rusting Battery Built to Replace Gas Power Plants",
+      "url": "https://www.youtube.com/watch?v=BGg_3ZQ-5uU",
+      "view_count": 232,
+      "duration_sec": 1235,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CncgROJhGiM",
+      "title": "America Is Bringing Three Mile Island Back To Life — To Power Microsoft’s AI",
+      "url": "https://www.youtube.com/watch?v=CncgROJhGiM",
+      "view_count": 33,
+      "duration_sec": 1248,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KamWx_sY118",
+      "title": "Why a Startup Is Building the Biggest Plane in History",
+      "url": "https://www.youtube.com/watch?v=KamWx_sY118",
+      "view_count": 334,
+      "duration_sec": 1964,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qr4Fuo_Nh7w",
+      "title": "America's X-70: Why the Plane of the Future Has No Tail",
+      "url": "https://www.youtube.com/watch?v=qr4Fuo_Nh7w",
+      "view_count": 519,
+      "duration_sec": 1270,
+      "tab": "videos"
+    },
+    {
+      "video_id": "x9PgnhoF7nU",
+      "title": "America Just Put Its Fastest Missile In The Pacific, And Here's Why",
+      "url": "https://www.youtube.com/watch?v=x9PgnhoF7nU",
+      "view_count": 76,
+      "duration_sec": 1134,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Vzy1ij4uHuI",
+      "title": "US Navy's Newest Submarine Has One Job — What It Does That Ohio Can't",
+      "url": "https://www.youtube.com/watch?v=Vzy1ij4uHuI",
+      "view_count": 95,
+      "duration_sec": 1322,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-jxeOGrzfsw",
+      "title": "The Nuclear Plant Rising Next to a Closing Wyoming Coal Plant",
+      "url": "https://www.youtube.com/watch?v=-jxeOGrzfsw",
+      "view_count": 808,
+      "duration_sec": 1709,
+      "tab": "videos"
+    },
+    {
+      "video_id": "N6GtiK4aIGY",
+      "title": "Transparent Aluminum: The Armor You Can See Through",
+      "url": "https://www.youtube.com/watch?v=N6GtiK4aIGY",
+      "view_count": 708,
+      "duration_sec": 1449,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tluL4HNDTPg",
+      "title": "America's Hidden Mineral Deposits and Why They Matter",
+      "url": "https://www.youtube.com/watch?v=tluL4HNDTPg",
+      "view_count": 519,
+      "duration_sec": 1897,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0sEsNoOsWbA",
+      "title": "How Oil Drilling Tools Are Building a New Kind of Geothermal Plant",
+      "url": "https://www.youtube.com/watch?v=0sEsNoOsWbA",
+      "view_count": 494,
+      "duration_sec": 1708,
+      "tab": "videos"
+    },
+    {
+      "video_id": "52gVHhUF1Gc",
+      "title": "The Method Bringing Oil Back From America's Dead Wells",
+      "url": "https://www.youtube.com/watch?v=52gVHhUF1Gc",
+      "view_count": 17000,
+      "duration_sec": 1623,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BS-I3rVrCmM",
+      "title": "Why Boom Supersonic Had to Build Its Own Engine",
+      "url": "https://www.youtube.com/watch?v=BS-I3rVrCmM",
+      "view_count": 571,
+      "duration_sec": 911,
+      "tab": "videos"
+    },
+    {
+      "video_id": "avm4sbt8gkk",
+      "title": "The End of Tube-and-Wing: The Jet Shape That Saves Fuel",
+      "url": "https://www.youtube.com/watch?v=avm4sbt8gkk",
+      "view_count": 241,
+      "duration_sec": 685,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_DK3mN1AStQ",
+      "title": "The Air Force's Plan for 1,000 AI Wingman Jets",
+      "url": "https://www.youtube.com/watch?v=_DK3mN1AStQ",
+      "view_count": 341,
+      "duration_sec": 1032,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SpmoS9CSjYY",
+      "title": "White Hydrogen: The Natural Fuel Hiding Beneath America",
+      "url": "https://www.youtube.com/watch?v=SpmoS9CSjYY",
+      "view_count": 206,
+      "duration_sec": 799,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:47Z",
+  "data_source": "youtube_public_ytdlp"
+}

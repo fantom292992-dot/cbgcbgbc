@@ -1,0 +1,103 @@
+{
+  "channel_id": "UCgRTWM9SfFc9PXOIin69opA",
+  "channel_name": "cap bro",
+  "channel_url": "https://www.youtube.com/channel/UCgRTWM9SfFc9PXOIin69opA",
+  "channel_handle": "@cap__broo",
+  "primary_niche": "business-finance-breakdowns",
+  "niches_seen": [
+    "business-finance-breakdowns"
+  ],
+  "subscriber_count": 2,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 9,
+  "videos_tab_count": 0,
+  "shorts_tab_count": 9,
+  "median_views": 177,
+  "mean_views": 412.4,
+  "max_views": 1400,
+  "min_views": 13,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 9,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 507,
+  "best_views_to_subs": 253.5,
+  "recent_videos": [
+    {
+      "video_id": "RrWQ9aN7Ilc",
+      "title": "GTA 6 Could Be Netflix's Biggest Nightmare!",
+      "url": "https://www.youtube.com/shorts/RrWQ9aN7Ilc",
+      "view_count": 85,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "crVw8CWd8OQ",
+      "title": "Red Bull vs Pepsi: The Battle of Two Giants!",
+      "url": "https://www.youtube.com/shorts/crVw8CWd8OQ",
+      "view_count": 507,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ACqpMtkpJlQ",
+      "title": "CocaCola #Pepsi #CokeVsPepsi #BlindTasteTest #BusinessRivalry #MarketingStrategy #AdvertisingHistory",
+      "url": "https://www.youtube.com/shorts/ACqpMtkpJlQ",
+      "view_count": 177,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "T3n8gQr6aYw",
+      "title": "How Humans Evolved From This to THIS! 🤯🦍",
+      "url": "https://www.youtube.com/shorts/T3n8gQr6aYw",
+      "view_count": 69,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Up4UCWUyKfA",
+      "title": "What Happens If You Sink to the Deepest Part of the Ocean? 🌊😨 #shorts",
+      "url": "https://www.youtube.com/shorts/Up4UCWUyKfA",
+      "view_count": 969,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "BHjHMBRX3s8",
+      "title": "Why Does EVERYTHING Hate the Ocean Sunfish? 🐟💀",
+      "url": "https://www.youtube.com/shorts/BHjHMBRX3s8",
+      "view_count": 1400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "HMpjqdA1XN0",
+      "title": "Why Pirates Feared Islands MORE Than Enemies 🏴‍☠️",
+      "url": "https://www.youtube.com/shorts/HMpjqdA1XN0",
+      "view_count": 458,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "yJR6Hivdwko",
+      "title": "9 reasons why you would be blamed has witch in 1600s",
+      "url": "https://www.youtube.com/shorts/yJR6Hivdwko",
+      "view_count": 34,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "xyepXZhrEzA",
+      "title": "man survived two atomic bombs",
+      "url": "https://www.youtube.com/shorts/xyepXZhrEzA",
+      "view_count": 13,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:27Z",
+  "data_source": "youtube_public_ytdlp"
+}

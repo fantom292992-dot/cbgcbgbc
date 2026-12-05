@@ -1,0 +1,151 @@
+{
+  "channel_id": "UCZurq3QNSMfvhymVNTumhRA",
+  "channel_name": "CauseFrame",
+  "channel_url": "https://www.youtube.com/channel/UCZurq3QNSMfvhymVNTumhRA",
+  "channel_handle": "@CauseFrame3D",
+  "primary_niche": "medical-3d-anatomy",
+  "niches_seen": [
+    "medical-3d-anatomy"
+  ],
+  "subscriber_count": 3100,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 15,
+  "videos_tab_count": 15,
+  "shorts_tab_count": 0,
+  "median_views": 12000,
+  "mean_views": 72616.9,
+  "max_views": 631000,
+  "min_views": 295,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 9,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 93638,
+  "best_views_to_subs": 30.206,
+  "recent_videos": [
+    {
+      "video_id": "7ec6Y5UV1T8",
+      "title": "The Most Disturbing 30 Seconds Inside the Flydubai Cockpit",
+      "url": "https://www.youtube.com/watch?v=7ec6Y5UV1T8",
+      "view_count": 295,
+      "duration_sec": 353,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lo5pUbVrpCs",
+      "title": "Could the World's Best Pilot Have Saved the Florida Learjet? (3D)",
+      "url": "https://www.youtube.com/watch?v=lo5pUbVrpCs",
+      "view_count": 45000,
+      "duration_sec": 484,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JQ40lIfYWwE",
+      "title": "The Disturbing Radar Image Before the Florida Learjet Crash, Explained in 3D",
+      "url": "https://www.youtube.com/watch?v=JQ40lIfYWwE",
+      "view_count": 4800,
+      "duration_sec": 336,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qbxVhHA6jlc",
+      "title": "Disturbing Learjet Black Box Update: Why It Was Sent to Washington",
+      "url": "https://www.youtube.com/watch?v=qbxVhHA6jlc",
+      "view_count": 2000,
+      "duration_sec": 265,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BiyfB8VXKpM",
+      "title": "Why the 55-Year-Old Captain Never Made a Radio Call Before the Florida Learjet Crash",
+      "url": "https://www.youtube.com/watch?v=BiyfB8VXKpM",
+      "view_count": 18000,
+      "duration_sec": 323,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-m4GDdofScI",
+      "title": "What the 20-Year-Old Co-Pilot Was Trying to Tell Her Boyfriend Before the Learjet Crash",
+      "url": "https://www.youtube.com/watch?v=-m4GDdofScI",
+      "view_count": 5000,
+      "duration_sec": 306,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jhJbtbWPOD0",
+      "title": "What the 20-Year-Old Copilot Is Trying to Tell the Captain Seconds Before the Crash: Florida Learjet",
+      "url": "https://www.youtube.com/watch?v=jhJbtbWPOD0",
+      "view_count": 64000,
+      "duration_sec": 348,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0V-cMxx6OdA",
+      "title": "Major FAA Ground Stop Sparks Chaos Across America — What Went Wrong?",
+      "url": "https://www.youtube.com/watch?v=0V-cMxx6OdA",
+      "view_count": 359,
+      "duration_sec": 352,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Bn0l1kIml84",
+      "title": "What the 20-Year-Old Co-Pilot Was Trying to Tell the Captain Before the Florida Learjet Crash",
+      "url": "https://www.youtube.com/watch?v=Bn0l1kIml84",
+      "view_count": 631000,
+      "duration_sec": 338,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ghNMSQcfwi8",
+      "title": "Florida Learjet Crash Update: The Evidence That Could Change Everything",
+      "url": "https://www.youtube.com/watch?v=ghNMSQcfwi8",
+      "view_count": 1200,
+      "duration_sec": 332,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Z1Oywwxtwqk",
+      "title": "The Disturbing 911 Reports After the Florida Learjet Crash",
+      "url": "https://www.youtube.com/watch?v=Z1Oywwxtwqk",
+      "view_count": 8600,
+      "duration_sec": 291,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EgdL5ThvHG8",
+      "title": "The Disturbing Learjet Co-Pilot Rumors — We Checked her FAA Records",
+      "url": "https://www.youtube.com/watch?v=EgdL5ThvHG8",
+      "view_count": 67000,
+      "duration_sec": 294,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Dq-rBcWQzhs",
+      "title": "The Disturbing Radio Call 6 Months Before the Florida Learjet Crash, Explained in 3D",
+      "url": "https://www.youtube.com/watch?v=Dq-rBcWQzhs",
+      "view_count": 12000,
+      "duration_sec": 297,
+      "tab": "videos"
+    },
+    {
+      "video_id": "chfUeo-3RBA",
+      "title": "The Disturbing Black Box Update in the Florida Learjet Crash",
+      "url": "https://www.youtube.com/watch?v=chfUeo-3RBA",
+      "view_count": 137000,
+      "duration_sec": 314,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ocKpwYl0f08",
+      "title": "The Most Disturbing Detail of the Florida Learjet Crash (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=ocKpwYl0f08",
+      "view_count": 93000,
+      "duration_sec": 386,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:07Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,55 @@
+{
+  "channel_id": "UCzqds-Acmqocl6Pg-6GIyrw",
+  "channel_name": "CurioMunduu",
+  "channel_url": "https://www.youtube.com/channel/UCzqds-Acmqocl6Pg-6GIyrw",
+  "channel_handle": "@CurioMundou",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 1720,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 3,
+  "videos_tab_count": 3,
+  "shorts_tab_count": 0,
+  "median_views": 234152.5,
+  "mean_views": 234152.5,
+  "max_views": 468000,
+  "min_views": 305,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 1,
+  "strong_hits_100k": 1,
+  "repeatability_status": "insufficient_data",
+  "discovered_video_count": 1,
+  "best_discovered_views": 468962,
+  "best_views_to_subs": 272.652,
+  "recent_videos": [
+    {
+      "video_id": "8bqmMr_F1VQ",
+      "title": "Your Crush Feels EVERYTHING You Do!🤤",
+      "url": "https://www.youtube.com/watch?v=8bqmMr_F1VQ",
+      "view_count": 305,
+      "duration_sec": 551,
+      "tab": "videos"
+    },
+    {
+      "video_id": "S8L_a3Ba2wQ",
+      "title": "What If ALL Clothes Disappeared (Part -2)",
+      "url": "https://www.youtube.com/watch?v=S8L_a3Ba2wQ",
+      "view_count": null,
+      "duration_sec": 627,
+      "tab": "videos"
+    },
+    {
+      "video_id": "exF2H0zAJjg",
+      "title": "What If All Clothes Disappeared Overnight?",
+      "url": "https://www.youtube.com/watch?v=exF2H0zAJjg",
+      "view_count": 468000,
+      "duration_sec": 583,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:07Z",
+  "data_source": "youtube_public_ytdlp"
+}

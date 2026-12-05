@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCYOj9Efw8CgRWnvw1HBNNwg",
+  "channel_name": "Filmalysis",
+  "channel_url": "https://www.youtube.com/channel/UCYOj9Efw8CgRWnvw1HBNNwg",
+  "channel_handle": "@filmalysis",
+  "primary_niche": "psychology-behavior-essays",
+  "niches_seen": [
+    "psychology-behavior-essays"
+  ],
+  "subscriber_count": 33300,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 62000.0,
+  "mean_views": 85260,
+  "max_views": 408000,
+  "min_views": 2200,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 9,
+  "strong_hits_20k": 15,
+  "strong_hits_100k": 5,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 408695,
+  "best_views_to_subs": 12.273,
+  "recent_videos": [
+    {
+      "video_id": "vezJCvVWBrQ",
+      "title": "The Hidden Philosophy Of Project Hail Mary",
+      "url": "https://www.youtube.com/watch?v=vezJCvVWBrQ",
+      "view_count": 2200,
+      "duration_sec": 848,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2skrO0qeqgA",
+      "title": "The Terrifying Philosophy Of Sunrise on the Reaping",
+      "url": "https://www.youtube.com/watch?v=2skrO0qeqgA",
+      "view_count": 67000,
+      "duration_sec": 881,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XhG4Psi6Qt0",
+      "title": "The Hidden Philosophy Of Wild Horse Nine",
+      "url": "https://www.youtube.com/watch?v=XhG4Psi6Qt0",
+      "view_count": 72000,
+      "duration_sec": 810,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KMPs2DwaCzI",
+      "title": "The Terrifying Psychology Of You Can See Everything",
+      "url": "https://www.youtube.com/watch?v=KMPs2DwaCzI",
+      "view_count": 408000,
+      "duration_sec": 1005,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dMuPs5oTZN0",
+      "title": "The Hidden Philosophy Of Wildwood",
+      "url": "https://www.youtube.com/watch?v=dMuPs5oTZN0",
+      "view_count": 56000,
+      "duration_sec": 816,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JHKglaSEr-I",
+      "title": "This 1 Metaphor Perfectly Explains The Shawshank Redemption",
+      "url": "https://www.youtube.com/watch?v=JHKglaSEr-I",
+      "view_count": 4300,
+      "duration_sec": 924,
+      "tab": "videos"
+    },
+    {
+      "video_id": "V5lbUzs--jA",
+      "title": "Digger Is a Misunderstood Masterpiece",
+      "url": "https://www.youtube.com/watch?v=V5lbUzs--jA",
+      "view_count": 92000,
+      "duration_sec": 712,
+      "tab": "videos"
+    },
+    {
+      "video_id": "f9cFmZHjpQM",
+      "title": "Why The Two Towers Proves Peter Jackson Is GENIUS",
+      "url": "https://www.youtube.com/watch?v=f9cFmZHjpQM",
+      "view_count": 52000,
+      "duration_sec": 781,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cQMfRhgfAgU",
+      "title": "The Haunting Philosophy Of Fellowship of the Ring",
+      "url": "https://www.youtube.com/watch?v=cQMfRhgfAgU",
+      "view_count": 115000,
+      "duration_sec": 869,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ELaxJybmAjc",
+      "title": "Why Fellowship of the Ring's Cinematography Is GENIUS",
+      "url": "https://www.youtube.com/watch?v=ELaxJybmAjc",
+      "view_count": 40000,
+      "duration_sec": 2518,
+      "tab": "videos"
+    },
+    {
+      "video_id": "O3Z5pImJpTg",
+      "title": "Why LOTR’s Weathertop Scene Is GENIUS",
+      "url": "https://www.youtube.com/watch?v=O3Z5pImJpTg",
+      "view_count": 39000,
+      "duration_sec": 877,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bfjBbmvASwY",
+      "title": "Why LOTR's Council Of Elrond Scene Is GENIUS",
+      "url": "https://www.youtube.com/watch?v=bfjBbmvASwY",
+      "view_count": 280000,
+      "duration_sec": 936,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Wtk7zeL1Z4g",
+      "title": "The Haunting Philosophy Of Master And Commander",
+      "url": "https://www.youtube.com/watch?v=Wtk7zeL1Z4g",
+      "view_count": 72000,
+      "duration_sec": 846,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HjIINvSNKY4",
+      "title": "Why Jack Sparrow's Intro Scene Is GENIUS",
+      "url": "https://www.youtube.com/watch?v=HjIINvSNKY4",
+      "view_count": 116000,
+      "duration_sec": 794,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RFGBmtof99c",
+      "title": "Why Spider-Man 2’s Train Fight Is GENIUS",
+      "url": "https://www.youtube.com/watch?v=RFGBmtof99c",
+      "view_count": 8600,
+      "duration_sec": 892,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XmYYdrE1O7c",
+      "title": "Why Spider-Man's Peter vs. Flash Fight Is Genius",
+      "url": "https://www.youtube.com/watch?v=XmYYdrE1O7c",
+      "view_count": 64000,
+      "duration_sec": 1026,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ir4yQChsWPo",
+      "title": "The Haunting Philosophy Of The Odyssey",
+      "url": "https://www.youtube.com/watch?v=ir4yQChsWPo",
+      "view_count": 141000,
+      "duration_sec": 826,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yX1YPzYzgP8",
+      "title": "The Meaning Of Inception Is Buried In One Shot",
+      "url": "https://www.youtube.com/watch?v=yX1YPzYzgP8",
+      "view_count": 8400,
+      "duration_sec": 944,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4mpuMhgp4Bk",
+      "title": "The Meaning Of Interstellar Is Buried In One Scene",
+      "url": "https://www.youtube.com/watch?v=4mpuMhgp4Bk",
+      "view_count": 60000,
+      "duration_sec": 1113,
+      "tab": "videos"
+    },
+    {
+      "video_id": "T8Vir6xl48c",
+      "title": "The Radical Philosophy Of The Dark Knight Rises",
+      "url": "https://www.youtube.com/watch?v=T8Vir6xl48c",
+      "view_count": 7700,
+      "duration_sec": 816,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:59Z",
+  "data_source": "youtube_public_ytdlp"
+}

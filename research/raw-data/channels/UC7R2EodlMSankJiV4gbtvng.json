@@ -1,0 +1,143 @@
+{
+  "channel_id": "UC7R2EodlMSankJiV4gbtvng",
+  "channel_name": "Reel Wealth",
+  "channel_url": "https://www.youtube.com/channel/UC7R2EodlMSankJiV4gbtvng",
+  "channel_handle": "@Reel_Wealth",
+  "primary_niche": "evergreen-news-explainers",
+  "niches_seen": [
+    "evergreen-news-explainers"
+  ],
+  "subscriber_count": 16400,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 14,
+  "videos_tab_count": 14,
+  "shorts_tab_count": 0,
+  "median_views": 224000.0,
+  "mean_views": 472357.1,
+  "max_views": 3000000,
+  "min_views": 11000,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 13,
+  "strong_hits_20k": 13,
+  "strong_hits_100k": 9,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 68525,
+  "best_views_to_subs": 4.178,
+  "recent_videos": [
+    {
+      "video_id": "8heodtaD4z8",
+      "title": "The Real Reason Rockstar Wanted Manni L. Perez in GTA 6",
+      "url": "https://www.youtube.com/watch?v=8heodtaD4z8",
+      "view_count": 11000,
+      "duration_sec": 1370,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6bjYItlMqvM",
+      "title": "How Christopher Nolan's Tenet Changed Hollywood Forever",
+      "url": "https://www.youtube.com/watch?v=6bjYItlMqvM",
+      "view_count": 68000,
+      "duration_sec": 1368,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jFd44YtUg5U",
+      "title": "The Real Reason Amazon Wants Robert Pattinson's James Bond",
+      "url": "https://www.youtube.com/watch?v=jFd44YtUg5U",
+      "view_count": 417000,
+      "duration_sec": 1456,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4J6NqE7lm4g",
+      "title": "The Real Reason Marvel Wanted Inde Navarrette",
+      "url": "https://www.youtube.com/watch?v=4J6NqE7lm4g",
+      "view_count": 312000,
+      "duration_sec": 1254,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OMVKZjJZBCs",
+      "title": "The $100M Lie That Made Ryan Reynolds Rich",
+      "url": "https://www.youtube.com/watch?v=OMVKZjJZBCs",
+      "view_count": 62000,
+      "duration_sec": 1358,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yduSPcxJzmQ",
+      "title": "The Real Reason Marvel Needed Patrick Stewart",
+      "url": "https://www.youtube.com/watch?v=yduSPcxJzmQ",
+      "view_count": 128000,
+      "duration_sec": 1499,
+      "tab": "videos"
+    },
+    {
+      "video_id": "V4Vb2m0N3-U",
+      "title": "How Zendaya \"Stole\" $57M From Hollywood",
+      "url": "https://www.youtube.com/watch?v=V4Vb2m0N3-U",
+      "view_count": 136000,
+      "duration_sec": 1318,
+      "tab": "videos"
+    },
+    {
+      "video_id": "P8nxIVli3qw",
+      "title": "How iShowSpeed Avoided Kai Cenat's $3.7M Trap",
+      "url": "https://www.youtube.com/watch?v=P8nxIVli3qw",
+      "view_count": 3000000,
+      "duration_sec": 1025,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hOVABldyW9g",
+      "title": "The Real Reason Chris Evans Returned To Marvel",
+      "url": "https://www.youtube.com/watch?v=hOVABldyW9g",
+      "view_count": 334000,
+      "duration_sec": 1303,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CjrMZxSg9bo",
+      "title": "Why Breaking Bad Didn't Make Bryan Cranston Rich",
+      "url": "https://www.youtube.com/watch?v=CjrMZxSg9bo",
+      "view_count": 47000,
+      "duration_sec": 1123,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0P7f0i3Ikm8",
+      "title": "How Losing Iron Man Made Robert Downey Jr. $100M Richer",
+      "url": "https://www.youtube.com/watch?v=0P7f0i3Ikm8",
+      "view_count": 510000,
+      "duration_sec": 911,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XlB0WidquIk",
+      "title": "Why LeBron Sold His Soul For a $15M Gambling Deal",
+      "url": "https://www.youtube.com/watch?v=XlB0WidquIk",
+      "view_count": 76000,
+      "duration_sec": 1038,
+      "tab": "videos"
+    },
+    {
+      "video_id": "U1jvqgjDiJc",
+      "title": "The Real Reason Kai Cenat's $3.7M Clover Boys Failed",
+      "url": "https://www.youtube.com/watch?v=U1jvqgjDiJc",
+      "view_count": 721000,
+      "duration_sec": 895,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bKCI8wnn6Gc",
+      "title": "How Losing Spider-Man Made Tom Holland $100M Richer",
+      "url": "https://www.youtube.com/watch?v=bKCI8wnn6Gc",
+      "view_count": 791000,
+      "duration_sec": 768,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:46Z",
+  "data_source": "youtube_public_ytdlp"
+}

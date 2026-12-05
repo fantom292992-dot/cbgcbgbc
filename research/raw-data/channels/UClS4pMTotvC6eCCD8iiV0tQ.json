@@ -1,0 +1,87 @@
+{
+  "channel_id": "UClS4pMTotvC6eCCD8iiV0tQ",
+  "channel_name": "Deep Teardown",
+  "channel_url": "https://www.youtube.com/channel/UClS4pMTotvC6eCCD8iiV0tQ",
+  "channel_handle": "@deepteardown",
+  "primary_niche": "visual-math-cs-education",
+  "niches_seen": [
+    "visual-math-cs-education"
+  ],
+  "subscriber_count": 203,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 7,
+  "videos_tab_count": 7,
+  "shorts_tab_count": 0,
+  "median_views": 645,
+  "mean_views": 3744,
+  "max_views": 15000,
+  "min_views": 473,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 7,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 7454,
+  "best_views_to_subs": 36.719,
+  "recent_videos": [
+    {
+      "video_id": "tsfvHRKEnCE",
+      "title": "Why NVIDIA Charges $30,000 for This AI Chip",
+      "url": "https://www.youtube.com/watch?v=tsfvHRKEnCE",
+      "view_count": 15000,
+      "duration_sec": 751,
+      "tab": "videos"
+    },
+    {
+      "video_id": "e_CccK_r7dw",
+      "title": "Why an $18 PC Struggles to Play YouTube [3D teardown]",
+      "url": "https://www.youtube.com/watch?v=e_CccK_r7dw",
+      "view_count": 7400,
+      "duration_sec": 383,
+      "tab": "videos"
+    },
+    {
+      "video_id": "J9e_TnF5MRo",
+      "title": "Inside a $1 Million Bank Computer [3D teardown]",
+      "url": "https://www.youtube.com/watch?v=J9e_TnF5MRo",
+      "view_count": 473,
+      "duration_sec": 1212,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BvZkxBi5dew",
+      "title": "How Rock Becomes a Microchip [3D teardown]",
+      "url": "https://www.youtube.com/watch?v=BvZkxBi5dew",
+      "view_count": 532,
+      "duration_sec": 741,
+      "tab": "videos"
+    },
+    {
+      "video_id": "34FnQMVh_VY",
+      "title": "How One Box Runs AI for 64 Users [3D teardown]",
+      "url": "https://www.youtube.com/watch?v=34FnQMVh_VY",
+      "view_count": 558,
+      "duration_sec": 898,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wLKBJTC4sq4",
+      "title": "Inside a Folding Phone Hinge [3D teardown]",
+      "url": "https://www.youtube.com/watch?v=wLKBJTC4sq4",
+      "view_count": 645,
+      "duration_sec": 266,
+      "tab": "videos"
+    },
+    {
+      "video_id": "TVFrikS7Wz8",
+      "title": "Inside a Folding iPhone [3D teardown]",
+      "url": "https://www.youtube.com/watch?v=TVFrikS7Wz8",
+      "view_count": 1600,
+      "duration_sec": 1244,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:37Z",
+  "data_source": "youtube_public_ytdlp"
+}

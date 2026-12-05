@@ -1,0 +1,131 @@
+{
+  "transcript_status": "available",
+  "cue_count": 23,
+  "word_count": 23,
+  "words_per_minute": 2.0,
+  "hook_0_3s": "",
+  "hook_3_5s": "",
+  "hook_5_10s": "",
+  "hook_10_30s": "",
+  "hook_30_60s": "Hello. [music]",
+  "cues_sample": [
+    {
+      "start": 55.66,
+      "end": 55.67,
+      "text": "Hello."
+    },
+    {
+      "start": 55.67,
+      "end": 63.52,
+      "text": "[music]"
+    },
+    {
+      "start": 273.79,
+      "end": 292.12,
+      "text": "[bell]"
+    },
+    {
+      "start": 293.43,
+      "end": 293.44,
+      "text": "[music]"
+    },
+    {
+      "start": 293.44,
+      "end": 301.95,
+      "text": "[bell]"
+    },
+    {
+      "start": 330.78,
+      "end": 335.35,
+      "text": "[music]"
+    },
+    {
+      "start": 343.88,
+      "end": 352.38,
+      "text": "[bell]"
+    },
+    {
+      "start": 358.29,
+      "end": 363.52,
+      "text": "[music]"
+    },
+    {
+      "start": 364.83,
+      "end": 364.84,
+      "text": "[bell]"
+    },
+    {
+      "start": 364.84,
+      "end": 372.69,
+      "text": "[music]"
+    },
+    {
+      "start": 377.93,
+      "end": 377.94,
+      "text": "[bell]"
+    },
+    {
+      "start": 377.94,
+      "end": 383.17,
+      "text": "[music]"
+    },
+    {
+      "start": 401.52,
+      "end": 410.02,
+      "text": "[bell]"
+    },
+    {
+      "start": 417.88,
+      "end": 417.89,
+      "text": "[music]"
+    },
+    {
+      "start": 417.89,
+      "end": 422.47,
+      "text": "[bell]"
+    },
+    {
+      "start": 432.3,
+      "end": 438.84,
+      "text": "[music]"
+    },
+    {
+      "start": 527.27,
+      "end": 527.28,
+      "text": "[bell]"
+    },
+    {
+      "start": 527.28,
+      "end": 534.48,
+      "text": "[music]"
+    },
+    {
+      "start": 540.37,
+      "end": 540.38,
+      "text": "[bell]"
+    },
+    {
+      "start": 540.38,
+      "end": 544.96,
+      "text": "[music]"
+    },
+    {
+      "start": 571.82,
+      "end": 576.4,
+      "text": "[bell]"
+    },
+    {
+      "start": 587.53,
+      "end": 587.54,
+      "text": "[music]"
+    },
+    {
+      "start": 587.54,
+      "end": 592.77,
+      "text": "[bell]"
+    }
+  ],
+  "full_text": "Hello. [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell] [music] [bell]",
+  "video_id": "s3PTbH8po5E",
+  "vtt_file": "s3PTbH8po5E.en.vtt"
+}

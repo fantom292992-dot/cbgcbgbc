@@ -1,0 +1,79 @@
+{
+  "channel_id": "UCH-wQtLCQ_ZsMV_1uBRNcBQ",
+  "channel_name": "Red Simula",
+  "channel_url": "https://www.youtube.com/channel/UCH-wQtLCQ_ZsMV_1uBRNcBQ",
+  "channel_handle": "@RedSimula",
+  "primary_niche": "science-physics-simulations",
+  "niches_seen": [
+    "science-physics-simulations"
+  ],
+  "subscriber_count": 996,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 6,
+  "videos_tab_count": 6,
+  "shorts_tab_count": 0,
+  "median_views": 3400.0,
+  "mean_views": 32355.5,
+  "max_views": 153000,
+  "min_views": 120,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 2,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 153145,
+  "best_views_to_subs": 153.76,
+  "recent_videos": [
+    {
+      "video_id": "gQvAD5p2HbQ",
+      "title": "【4K】Most Satisfying Physics Simulations You Can't Stop Watching 【60fps】",
+      "url": "https://www.youtube.com/watch?v=gQvAD5p2HbQ",
+      "view_count": 153000,
+      "duration_sec": 431,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2QTsDk2PiaM",
+      "title": "【4K】High-Quality Satisfying 3D Simulations 【60fps】 Part 2",
+      "url": "https://www.youtube.com/watch?v=2QTsDk2PiaM",
+      "view_count": 34000,
+      "duration_sec": 463,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LK4rkL_8Ito",
+      "title": "【4K】High-Quality Satisfying 3D Simulations 【60fps】",
+      "url": "https://www.youtube.com/watch?v=LK4rkL_8Ito",
+      "view_count": 5100,
+      "duration_sec": 545,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yZpADanBCGQ",
+      "title": "Satisfying 3D Simulations Showcase",
+      "url": "https://www.youtube.com/watch?v=yZpADanBCGQ",
+      "view_count": 1700,
+      "duration_sec": 246,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8fAKKJLHVi0",
+      "title": "How Many Glasses Panes Can AK-47 Penetrate?",
+      "url": "https://www.youtube.com/watch?v=8fAKKJLHVi0",
+      "view_count": 120,
+      "duration_sec": 214,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mq0lNXu-INU",
+      "title": "[4k60fps] Domino bigger than the Burj Khalifa",
+      "url": "https://www.youtube.com/watch?v=mq0lNXu-INU",
+      "view_count": 213,
+      "duration_sec": 221,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:51Z",
+  "data_source": "youtube_public_ytdlp"
+}

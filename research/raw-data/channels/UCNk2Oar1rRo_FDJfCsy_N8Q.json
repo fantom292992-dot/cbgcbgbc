@@ -1,0 +1,95 @@
+{
+  "channel_id": "UCNk2Oar1rRo_FDJfCsy_N8Q",
+  "channel_name": "weme size",
+  "channel_url": "https://www.youtube.com/channel/UCNk2Oar1rRo_FDJfCsy_N8Q",
+  "channel_handle": "@wemesize",
+  "primary_niche": "visual-facts-scale-shorts",
+  "niches_seen": [
+    "visual-facts-scale-shorts"
+  ],
+  "subscriber_count": 7760,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 8,
+  "videos_tab_count": 3,
+  "shorts_tab_count": 5,
+  "median_views": 667000.0,
+  "mean_views": 768450.4,
+  "max_views": 2000000,
+  "min_views": 503,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 5,
+  "strong_hits_100k": 5,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 2014036,
+  "best_views_to_subs": 259.541,
+  "recent_videos": [
+    {
+      "video_id": "gwflHhNmYUA",
+      "title": "Polar Bear 2026 vs Elephant 2028 vs Bird 2027 | Size Comparison",
+      "url": "https://www.youtube.com/watch?v=gwflHhNmYUA",
+      "view_count": 11000,
+      "duration_sec": 187,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GZARORmcUWY",
+      "title": "Analog Horror Scare Levels From Creepy to TERRIFYING | Scare Percentage",
+      "url": "https://www.youtube.com/watch?v=GZARORmcUWY",
+      "view_count": 2100,
+      "duration_sec": 176,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iT2QOVjRK-Y",
+      "title": "My First 1.5 Second Stickman Laser Animation ⚡ (Frame by Frame)Or",
+      "url": "https://www.youtube.com/watch?v=iT2QOVjRK-Y",
+      "view_count": 503,
+      "duration_sec": 7,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FkXlbgnDVaE",
+      "title": "Size Comparison: Earth 2100 vs Dog 2030 vs Polar Bear 2026 #horror #sizecomparison #shorts",
+      "url": "https://www.youtube.com/shorts/FkXlbgnDVaE",
+      "view_count": 771000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "AmsXh2bEai8",
+      "title": "Size Comparison: Peacock 2031 vs Elephant 2028 vs Polar Bear 2026 #horror #sizecomparison #shorts",
+      "url": "https://www.youtube.com/shorts/AmsXh2bEai8",
+      "view_count": 2000000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "TXaVF0yq_4o",
+      "title": "Size Comparison: Panda 2030 vs Bird 2027 vs Polar Bear 2026 #horror #sizecomparison #usashorts",
+      "url": "https://www.youtube.com/shorts/TXaVF0yq_4o",
+      "view_count": 563000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "U3LnG9h_gqk",
+      "title": "Size Comparison: Bird 2027 vs Tiger 2031 vs Flamingos 2042 #horror #sizecomparison #shorts",
+      "url": "https://www.youtube.com/shorts/U3LnG9h_gqk",
+      "view_count": 1300000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "0qIVzPWW18g",
+      "title": "Size Comparison: Polar Bear 2026 vs Bird 2027 vs Elephant 2028 #horror #sizecomparison #shorts",
+      "url": "https://www.youtube.com/shorts/0qIVzPWW18g",
+      "view_count": 1500000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:27Z",
+  "data_source": "youtube_public_ytdlp"
+}

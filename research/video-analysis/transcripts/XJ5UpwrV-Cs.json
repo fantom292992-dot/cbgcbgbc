@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 222,
+  "word_count": 1358,
+  "words_per_minute": 177.1,
+  "hook_0_3s": "What if the second you were born, you were the strongest [music] living thing",
+  "hook_3_5s": "were the strongest [music] living thing on Earth? Bright light, cold air, somebody in",
+  "hook_5_10s": "on Earth? Bright light, cold air, somebody in green is holding you, and everyone in the room is smiling. Then the doctor",
+  "hook_10_30s": "the room is smiling. Then the doctor offers you one finger, and you grab it. The doctor's feet leave the floor. >> Okay. Okay. [music] Strong grip. Very strong grip. Somebody get him off me. >> Here's the thing. [music] Real newborns already have a grip reflex. Something hang on to a bar for [music] a few seconds. Yours could hang on to a truck.",
+  "hook_30_60s": "seconds. Yours could hang on to a truck. Infinite strength and zero control. Your brain is one day old. It doesn't know the difference between hold and crush. Day two, somebody hands you a rattle. You [music] get it one tiny shake, and now it's dust. >> Did he just >> It was a cheap rattle. >> [music] >> It was metal. >> The ride home is very quiet, mostly because you snapped the car seat buckle in half, and dad is driving at 8 mph. Month one, you learn that everything",
+  "cues_sample": [
+    {
+      "start": 2.39,
+      "end": 2.4,
+      "text": "What if the second you were born, you"
+    },
+    {
+      "start": 2.4,
+      "end": 3.89,
+      "text": "were the strongest [music] living thing"
+    },
+    {
+      "start": 3.9,
+      "end": 5.09,
+      "text": "on Earth?"
+    },
+    {
+      "start": 5.1,
+      "end": 7.39,
+      "text": "Bright light, cold air, somebody in"
+    },
+    {
+      "start": 7.4,
+      "end": 9.89,
+      "text": "green is holding you, and everyone in"
+    },
+    {
+      "start": 9.9,
+      "end": 12.19,
+      "text": "the room is smiling. Then the doctor"
+    },
+    {
+      "start": 12.2,
+      "end": 14.99,
+      "text": "offers you one finger, and you grab it."
+    },
+    {
+      "start": 15.0,
+      "end": 17.19,
+      "text": "The doctor's feet leave the floor."
+    },
+    {
+      "start": 17.2,
+      "end": 18.99,
+      "text": ">> Okay. Okay. [music]"
+    },
+    {
+      "start": 19.0,
+      "end": 22.29,
+      "text": "Strong grip. Very strong grip. Somebody"
+    },
+    {
+      "start": 22.3,
+      "end": 23.49,
+      "text": "get him off me."
+    },
+    {
+      "start": 23.5,
+      "end": 25.69,
+      "text": ">> Here's the thing. [music] Real newborns"
+    },
+    {
+      "start": 25.7,
+      "end": 27.69,
+      "text": "already have a grip reflex. Something"
+    },
+    {
+      "start": 27.7,
+      "end": 29.29,
+      "text": "hang on to a bar for [music] a few"
+    },
+    {
+      "start": 29.3,
+      "end": 31.99,
+      "text": "seconds. Yours could hang on to a truck."
+    },
+    {
+      "start": 32.0,
+      "end": 34.79,
+      "text": "Infinite strength and zero control. Your"
+    },
+    {
+      "start": 34.8,
+      "end": 36.79,
+      "text": "brain is one day old. It doesn't know"
+    },
+    {
+      "start": 36.8,
+      "end": 42.79,
+      "text": "the difference between hold and crush."
+    },
+    {
+      "start": 45.09,
+      "end": 45.1,
+      "text": "Day two, somebody hands you a rattle."
+    },
+    {
+      "start": 45.1,
+      "end": 46.99,
+      "text": "You [music] get it one tiny shake, and"
+    },
+    {
+      "start": 47.0,
+      "end": 48.19,
+      "text": "now it's dust."
+    },
+    {
+      "start": 48.2,
+      "end": 49.09,
+      "text": ">> Did he just"
+    },
+    {
+      "start": 49.1,
+      "end": 50.42,
+      "text": ">> It was a cheap rattle."
+    },
+    {
+      "start": 50.44,
+      "end": 50.69,
+      "text": ">> [music]"
+    },
+    {
+      "start": 50.7,
+      "end": 51.99,
+      "text": ">> It was metal."
+    },
+    {
+      "start": 52.0,
+      "end": 54.49,
+      "text": ">> The ride home is very quiet, mostly"
+    },
+    {
+      "start": 54.5,
+      "end": 56.49,
+      "text": "because you snapped the car seat buckle"
+    },
+    {
+      "start": 56.5,
+      "end": 59.99,
+      "text": "in half, and dad is driving at 8 mph."
+    },
+    {
+      "start": 60.0,
+      "end": 61.79,
+      "text": "Month one, you learn that everything"
+    },
+    {
+      "start": 61.8,
+      "end": 63.79,
+      "text": "breaks. The crib bars bend like"
+    },
+    {
+      "start": 63.8,
+      "end": 65.99,
+      "text": "spaghetti. The bottle explodes when you"
+    },
+    {
+      "start": 66.0,
+      "end": 68.29,
+      "text": "squeeze it. [music] Milk on the ceiling,"
+    },
+    {
+      "start": 68.3,
+      "end": 70.59,
+      "text": "milk on the window, milk on dad. Then"
+    },
+    {
+      "start": 70.6,
+      "end": 72.89,
+      "text": "you sneeze, and the crib rolls across"
+    },
+    {
+      "start": 72.9,
+      "end": 74.19,
+      "text": "the room [music] and straight through"
+    },
+    {
+      "start": 74.2,
+      "end": 75.09,
+      "text": "the wall."
+    },
+    {
+      "start": 75.1,
+      "end": 76.79,
+      "text": ">> We need a stronger crib."
+    },
+    {
+      "start": 76.8,
+      "end": 78.89,
+      "text": ">> We need a stronger house."
+    },
+    {
+      "start": 78.9,
+      "end": 81.09,
+      "text": ">> So dad [music] gets to work. Steel crib,"
+    },
+    {
+      "start": 81.1,
+      "end": 84.29,
+      "text": "steel spoons, rubber walls, a high chair"
+    },
+    {
+      "start": 84.3,
+      "end": 86.09,
+      "text": "bolted [music] into the concrete. By"
+    },
+    {
+      "start": 86.1,
+      "end": 88.49,
+      "text": "month six, your nursery looks less like"
+    },
+    {
+      "start": 88.5,
+      "end": 90.19,
+      "text": "a bedroom [music] and more like a bank"
+    },
+    {
+      "start": 90.2,
+      "end": 91.09,
+      "text": "vault."
+    },
+    {
+      "start": 91.1,
+      "end": 94.19,
+      "text": "Month 10, your first steps. Step one,"
+    },
+    {
+      "start": 94.2,
+      "end": 96.89,
+      "text": "the floor cracks. Step two, the floor"
+    },
+    {
+      "start": 96.9,
+      "end": 99.29,
+      "text": "snaps. [music] Step three, you're in the"
+    },
+    {
+      "start": 99.3,
+      "end": 100.19,
+      "text": "basement."
+    },
+    {
+      "start": 100.2,
+      "end": 103.39,
+      "text": ">> He's okay. He's okay. The floor is not"
+    },
+    {
+      "start": 103.4,
+      "end": 104.59,
+      "text": "okay."
+    },
+    {
+      "start": 104.6,
+      "end": 106.19,
+      "text": ">> That night, your parents sit on the"
+    },
+    {
+      "start": 106.2,
+      "end": 108.07,
+      "text": "kitchen floor, surrounded by broken"
+    },
+    {
+      "start": 108.08,
+      "end": 109.19,
+      "text": "[music] things."
+    },
+    {
+      "start": 109.2,
+      "end": 111.59,
+      "text": ">> One day, he's going to hurt someone, not"
+    },
+    {
+      "start": 111.6,
+      "end": 113.79,
+      "text": "on purpose. [music] He just won't know"
+    },
+    {
+      "start": 113.8,
+      "end": 114.89,
+      "text": "how not to."
+    },
+    {
+      "start": 114.9,
+      "end": 117.69,
+      "text": ">> Then we teach him one thing, [music] the"
+    },
+    {
+      "start": 117.7,
+      "end": 120.88,
+      "text": "only thing that matters. Gentle."
+    },
+    {
+      "start": 120.89,
+      "end": 122.78,
+      "text": ">> The next morning, mom puts an egg in"
+    },
+    {
+      "start": 122.79,
+      "end": 123.68,
+      "text": "your hand."
+    }
+  ],
+  "full_text": "What if the second you were born, you were the strongest [music] living thing on Earth? Bright light, cold air, somebody in green is holding you, and everyone in the room is smiling. Then the doctor offers you one finger, and you grab it. The doctor's feet leave the floor. >> Okay. Okay. [music] Strong grip. Very strong grip. Somebody get him off me. >> Here's the thing. [music] Real newborns already have a grip reflex. Something hang on to a bar for [music] a few seconds. Yours could hang on to a truck. Infinite strength and zero control. Your brain is one day old. It doesn't know the difference between hold and crush. Day two, somebody hands you a rattle. You [music] get it one tiny shake, and now it's dust. >> Did he just >> It was a cheap rattle. >> [music] >> It was metal. >> The ride home is very quiet, mostly because you snapped the car seat buckle in half, and dad is driving at 8 mph. Month one, you learn that everything breaks. The crib bars bend like spaghetti. The bottle explodes when you squeeze it. [music] Milk on the ceiling, milk on the window, milk on dad. Then you sneeze, and the crib rolls across the room [music] and straight through the wall. >> We need a stronger crib. >> We need a stronger house. >> So dad [music] gets to work. Steel crib, steel spoons, rubber walls, a high chair bolted [music] into the concrete. By month six, your nursery looks less like a bedroom [music] and more like a bank vault. Month 10, your first steps. Step one, the floor cracks. Step two, the floor snaps. [music] Step three, you're in the basement. >> He's okay. He's okay. The floor is not okay. >> That night, your parents sit on the kitchen floor, surrounded by broken [music] things. >> One day, he's going to hurt someone, not on purpose. [music] He just won't know how not to. >> Then we teach him one thing, [music] the only thing that matters. Gentle. >> The next morning, mom puts an egg in your hand. >> Gentle, [music] like it's a tiny bird. >> Crack. She hands you another one. Crack. And another one. [music] Crack. By your first birthday, you've broken 300 eggs. By your second birthday, 900. Your family eats a lot of omelets. Here's what nobody [music] tells you about infinite strength. Lifting a car is easy. Lifting [music] a car gently, that's the hard part. Your strength has no limit, but your control is the size of a toddler. And then at 3 years old, sitting at the kitchen table, you hold an egg and nothing happens. No crack, no miss, just an egg sitting in your hand. Mom stares [music] at it, then she starts crying and laughing at the same time. Egg number 1,042, the first one you didn't break. At 5, you start [music] school and your parents make you promise one thing. >> Act normal, half strength, no less than half, like a sleepy kid. >> Turns out [music] acting weak is exhausting. You open doors like they're made of paper because to you they are. You hold your pencil with two fingers and you still break six of them a day. Then a girl sits down next to you, rolling up her sleeve. >> I'm Ruby. I'm the strongest kid in this whole school. Arm wrestle me. >> You look at her tiny arm. You look at the desk which you could fold like a sandwich. And you let her win. >> Ha, undefeated. >> She challenges you [music] every single day for 3 years. You let her win every single time. It's the best part of your day. But there are close calls. [music] Age 6, sports day. You kick a football as softly as you possibly can. It clears the school, [music] clears the town, and lands in a lake 2 miles away. >> Wind, very [music] windy today. >> Age 7, your cousin's birthday party. You get one swing at the piñata and you swing [music] so gently. The piñata survives. The tree was hanging from his knot. >> It was an old tree. >> AJ, [music] a Tuesday, you and Ruby are walking home past the bottom of Cobble Hill. At the top of the hill, a delivery truck's [music] handbrake snaps. Thousands of kilos of metal rolling straight down, [music] and Ruby is in the road tying her shoe. You don't think, you just move. One hand. The truck stops [music] like it hit a mountain. The bumper folds around your palm. You haven't even dropped your backpack. >> Okay, so you've been letting me win. >> Across the street, a man is holding up his phone. By dinner, the video has a million views. By morning, 100 million. >> Breaking news. An 8-year-old [music] child has stopped a runaway truck with one hand. >> Your face is on every screen on the planet. Strangers argue online about whether you're even real. And then the offers start. [music] Football teams, construction companies, a billionaire who wants you to push his rocket into space. But one visitor [music] doesn't send a letter. He comes himself. >> Your son is the most powerful weapon ever born. [music] With our training, he could end any war in a single afternoon. >> Your parents look at you, [music] then they look at him. >> He's not a weapon. He's a kid who's still learning how to hold an egg. >> [music] >> He leaves, but he doesn't go away. A black car parks across the street every night. Letters from lawyers, men in suits at the school gate. And slowly, you understand something. Everyone looks at you and sees what you could [music] break. Nobody ever asks what you could hold. Then at 10 years old, [music] on a quiet Sunday morning, the ground starts shaking. An earthquake, the biggest one [music] in 100 years. The old bridge over the river groans and starts to fall, and there are still [music] people on it. You run. You've never run at full speed before. Windows rattle behind you. You jump into the river, plant your feet on the riverbed, and put both hands under the bridge. And you hold [music] it. Not crush, not break, hold. Every bolt, every car, perfectly still. [music] 10,000 tons balanced like an egg. Then an aftershock hits. The bridge lurches. A little blue car starts sliding [music] toward the edge. So you tilt the whole bridge one single degree, and the car rolls slowly back to the middle. 20 minutes later, the last person walks off the bridge. A firefighter starts clapping, [music] then everybody does. On the riverbank, the black car is watching. The man in the uniform watches for a long, long time. [music] Then he takes off his hat, and the car drives away. A weapon breaks things, and the whole world just watch you hold [music] them together. That night, mom finds you on the porch. >> Can I ask you something? [music] You've never hugged me. Not really. Not once. >> It's true. 10 years, and you've never hugged anyone. You [music] were always too scared. You think about the eggs, all 1,042 of them. And then you hug her gently, [music] like she's a tiny bird. >> You can squeeze a little harder, you know. >> So you do, just a little. >> [music] >> There you are. >> 8 years later, you're 18. You don't fight wars. You don't push rockets [music] into space. You work with rescue teams, lifting rubble after earthquakes and floods. Ruby [music] still arm wrestles you every Friday, and you still let her win, mostly. >> [music] >> I saw that. You let me win again. >> Infinite strength could lift almost anything, but the strongest [music] thing you ever learned was how to be gentle. If you were born with infinite [music] strength, what's the first thing you'd break? Tell me in the comments.",
+  "video_id": "XJ5UpwrV-Cs",
+  "vtt_file": "XJ5UpwrV-Cs.en.vtt"
+}

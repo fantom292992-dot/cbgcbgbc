@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCwQCj6Kd7IjybUf04pOh-sQ",
+  "channel_name": "Mesh & Motion",
+  "channel_url": "https://www.youtube.com/channel/UCwQCj6Kd7IjybUf04pOh-sQ",
+  "channel_handle": "@MeshMotionyt",
+  "primary_niche": "science-physics-simulations",
+  "niches_seen": [
+    "science-physics-simulations"
+  ],
+  "subscriber_count": 3030,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 7400.0,
+  "mean_views": 32227.5,
+  "max_views": 290000,
+  "min_views": 700,
+  "outlier_hits_2x_median": 7,
+  "outlier_hits_2x_subs": 10,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 57439,
+  "best_views_to_subs": 18.957,
+  "recent_videos": [
+    {
+      "video_id": "FzDnBihtFFM",
+      "title": "How Many Is Too Many? 11 Satisfying Physics Simulations [4K]",
+      "url": "https://www.youtube.com/watch?v=FzDnBihtFFM",
+      "view_count": 4000,
+      "duration_sec": 512,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NKEw1pacrKA",
+      "title": "59,989 Marbles, 8 Colors, 1 Cup: Which Color Escapes First? ❰4K❱",
+      "url": "https://www.youtube.com/watch?v=NKEw1pacrKA",
+      "view_count": 72000,
+      "duration_sec": 610,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SJmtyUD-QeQ",
+      "title": "From 1 kg to 10,000 kg: 10 Satisfying Physics Simulations [4k]",
+      "url": "https://www.youtube.com/watch?v=SJmtyUD-QeQ",
+      "view_count": 16000,
+      "duration_sec": 495,
+      "tab": "videos"
+    },
+    {
+      "video_id": "08nRAmfY5K0",
+      "title": "How Much Weight Can It Take? 10 Satisfying 3D Physics Simulations",
+      "url": "https://www.youtube.com/watch?v=08nRAmfY5K0",
+      "view_count": 57000,
+      "duration_sec": 486,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8klD8z-Pocs",
+      "title": "From 8 to 32,768: 8 Minutes of Satisfying Physics Simulations",
+      "url": "https://www.youtube.com/watch?v=8klD8z-Pocs",
+      "view_count": 290000,
+      "duration_sec": 514,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cul9x2EaUeM",
+      "title": "Can You Score 12/12? Guess 4 Paintings Before the Marbles Finish",
+      "url": "https://www.youtube.com/watch?v=cul9x2EaUeM",
+      "view_count": 1800,
+      "duration_sec": 614,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iY25BeB6_Hc",
+      "title": "Black vs White Liquid Maze Race | Best of 3 (Oddly Satisfying)",
+      "url": "https://www.youtube.com/watch?v=iY25BeB6_Hc",
+      "view_count": 4800,
+      "duration_sec": 232,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1ljV6tUwj0w",
+      "title": "40 Countries Marble Race Elimination: Who Will Win? (20 Stages)",
+      "url": "https://www.youtube.com/watch?v=1ljV6tUwj0w",
+      "view_count": 1200,
+      "duration_sec": 860,
+      "tab": "videos"
+    },
+    {
+      "video_id": "r3OUpSfPSgs",
+      "title": "The Most Satisfying Mandala You'll Watch Today",
+      "url": "https://www.youtube.com/watch?v=r3OUpSfPSgs",
+      "view_count": 850,
+      "duration_sec": 323,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EjavJpp0o9I",
+      "title": "Can 88,000 Marbles Escape 5 Mazes? Who Wins Each Race?",
+      "url": "https://www.youtube.com/watch?v=EjavJpp0o9I",
+      "view_count": 86000,
+      "duration_sec": 292,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JHpBqIyFV4Y",
+      "title": "Sun & Moon Marbles Fill 2 Dark Mazes | Calm Ambient Music",
+      "url": "https://www.youtube.com/watch?v=JHpBqIyFV4Y",
+      "view_count": 1400,
+      "duration_sec": 442,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tI7vXovbgUg",
+      "title": "Which Country Survives Halloween? 32 Countries Marble Race",
+      "url": "https://www.youtube.com/watch?v=tI7vXovbgUg",
+      "view_count": 2600,
+      "duration_sec": 763,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5vnoA88WJCA",
+      "title": "Mercury vs 3 Mazes: Oddly Satisfying Physics Simulation",
+      "url": "https://www.youtube.com/watch?v=5vnoA88WJCA",
+      "view_count": 4400,
+      "duration_sec": 193,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6yc6srwIVQM",
+      "title": "62,000 Marbles vs 3 Circle Mazes: Can They Reach the Center?",
+      "url": "https://www.youtube.com/watch?v=6yc6srwIVQM",
+      "view_count": 5100,
+      "duration_sec": 355,
+      "tab": "videos"
+    },
+    {
+      "video_id": "heSA7GLyhQ4",
+      "title": "32 Emojis Race, one winner 🏆",
+      "url": "https://www.youtube.com/watch?v=heSA7GLyhQ4",
+      "view_count": 700,
+      "duration_sec": 1032,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Uwfn2fdhHyk",
+      "title": "This Toxic Liquid Gets Lost in the Maze (Oddly Satisfying)",
+      "url": "https://www.youtube.com/watch?v=Uwfn2fdhHyk",
+      "view_count": 32000,
+      "duration_sec": 466,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Cdou4l0D_aY",
+      "title": "Marble World Cup: Which Country Wins? (48 Countries Marble Race)",
+      "url": "https://www.youtube.com/watch?v=Cdou4l0D_aY",
+      "view_count": 9700,
+      "duration_sec": 1746,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9I4RgFoGSQQ",
+      "title": "Will ANY of These 70,000+ Marbles Escape the 4-Level Maze?",
+      "url": "https://www.youtube.com/watch?v=9I4RgFoGSQQ",
+      "view_count": 13000,
+      "duration_sec": 260,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eV7mYfEfhm0",
+      "title": "Who Wins? Purple vs Gold Marble Race (3 Rounds)",
+      "url": "https://www.youtube.com/watch?v=eV7mYfEfhm0",
+      "view_count": 11000,
+      "duration_sec": 156,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9rSHmiVwwoI",
+      "title": "Golden Liquid Simulation Escapes 3 Mazes — Small, Medium & Big 🟡",
+      "url": "https://www.youtube.com/watch?v=9rSHmiVwwoI",
+      "view_count": 31000,
+      "duration_sec": 355,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:50Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,192 @@
+{
+  "channel_id": "UC5g1kvyNO83VDWfb6sOVHeg",
+  "channel_name": "Zane Hoyer",
+  "channel_url": "https://www.youtube.com/channel/UC5g1kvyNO83VDWfb6sOVHeg",
+  "channel_handle": "@zanehoyer",
+  "primary_niche": "ai-tech-workflows",
+  "niches_seen": [
+    "ai-tech-workflows",
+    "gaming-essays-challenges"
+  ],
+  "subscriber_count": 143000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 118500.0,
+  "mean_views": 160300,
+  "max_views": 614000,
+  "min_views": 29000,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 2,
+  "strong_hits_20k": 20,
+  "strong_hits_100k": 14,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 387884,
+  "best_views_to_subs": 2.712,
+  "recent_videos": [
+    {
+      "video_id": "vPSpDpBTQAk",
+      "title": "Claude Edits Like MrBeast with This Prompt (Real Footage)",
+      "url": "https://www.youtube.com/watch?v=vPSpDpBTQAk",
+      "view_count": 235000,
+      "duration_sec": 477,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qgZsNSs5qX0",
+      "title": "I Pushed Claude Animations to the Max (Copy My Prompt)",
+      "url": "https://www.youtube.com/watch?v=qgZsNSs5qX0",
+      "view_count": 184000,
+      "duration_sec": 353,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PveJ61xUs4c",
+      "title": "Claude Made a Fern-Style 3D Documentary in One Click (Copy Me)",
+      "url": "https://www.youtube.com/watch?v=PveJ61xUs4c",
+      "view_count": 236000,
+      "duration_sec": 415,
+      "tab": "videos"
+    },
+    {
+      "video_id": "e2Fykz51Nxg",
+      "title": "Claude Edited This Netflix-Level Documentary (Copy Me)",
+      "url": "https://www.youtube.com/watch?v=e2Fykz51Nxg",
+      "view_count": 387000,
+      "duration_sec": 343,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RXN9ci0SvIo",
+      "title": "How to Automate Your ENTIRE Editing Job ($49,540/Mo)",
+      "url": "https://www.youtube.com/watch?v=RXN9ci0SvIo",
+      "view_count": 103000,
+      "duration_sec": 439,
+      "tab": "videos"
+    },
+    {
+      "video_id": "An0bnSmS6DE",
+      "title": "ChatGPT vs Claude Motion Graphics (Scary Good)",
+      "url": "https://www.youtube.com/watch?v=An0bnSmS6DE",
+      "view_count": 113000,
+      "duration_sec": 302,
+      "tab": "videos"
+    },
+    {
+      "video_id": "P_NL_hg-y_4",
+      "title": "AI Edited My ENTIRE Video in DaVinci Resolve (One Prompt)",
+      "url": "https://www.youtube.com/watch?v=P_NL_hg-y_4",
+      "view_count": 266000,
+      "duration_sec": 367,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8D9aWgGAkew",
+      "title": "AI Just Changed Sound Design Forever",
+      "url": "https://www.youtube.com/watch?v=8D9aWgGAkew",
+      "view_count": 34000,
+      "duration_sec": 394,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zmmKLWSkzdc",
+      "title": "How to Edit Intros That Are Impossible to Skip | DaVinci Resolve",
+      "url": "https://www.youtube.com/watch?v=zmmKLWSkzdc",
+      "view_count": 151000,
+      "duration_sec": 947,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pJLPpB_zueg",
+      "title": "GPT 6 Astra Forever Changed 3D Animations",
+      "url": "https://www.youtube.com/watch?v=pJLPpB_zueg",
+      "view_count": 63000,
+      "duration_sec": 495,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MheQ2Ww7EMQ",
+      "title": "DaVinci Resolve Full Course (3+ Hours)",
+      "url": "https://www.youtube.com/watch?v=MheQ2Ww7EMQ",
+      "view_count": 614000,
+      "duration_sec": 13730,
+      "tab": "videos"
+    },
+    {
+      "video_id": "TXpXlFdI1B0",
+      "title": "Professional Client Reels Masterclass | DaVinci Resolve",
+      "url": "https://www.youtube.com/watch?v=TXpXlFdI1B0",
+      "view_count": 116000,
+      "duration_sec": 1110,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6_IKSUwIqqM",
+      "title": "Is AI Going to Steal Editing Jobs? (I tested it to find out)",
+      "url": "https://www.youtube.com/watch?v=6_IKSUwIqqM",
+      "view_count": 116000,
+      "duration_sec": 629,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JNTLEj46KPI",
+      "title": "Motion Graphics Just Changed Forever (Insane Quality)",
+      "url": "https://www.youtube.com/watch?v=JNTLEj46KPI",
+      "view_count": 121000,
+      "duration_sec": 342,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Xbhu8l_tH6U",
+      "title": "3D Cinematic Animation Breakdown from Start to Finish | DaVinci Resolve",
+      "url": "https://www.youtube.com/watch?v=Xbhu8l_tH6U",
+      "view_count": 199000,
+      "duration_sec": 872,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CEvYIsTyrqI",
+      "title": "How to Edit HIGH Quality Short Form Animations | DaVinci Resolve",
+      "url": "https://www.youtube.com/watch?v=CEvYIsTyrqI",
+      "view_count": 138000,
+      "duration_sec": 893,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6ulorWvaUy8",
+      "title": "Hollywood Level VFX in 1 Click (Photorealistic)",
+      "url": "https://www.youtube.com/watch?v=6ulorWvaUy8",
+      "view_count": 35000,
+      "duration_sec": 274,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YVNdKumawEM",
+      "title": "I Found the Perfect Music & SFX (Steal This)",
+      "url": "https://www.youtube.com/watch?v=YVNdKumawEM",
+      "view_count": 29000,
+      "duration_sec": 450,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wKA-3djqMIQ",
+      "title": "This DaVinci Resolve Plug-in Edits FOR You",
+      "url": "https://www.youtube.com/watch?v=wKA-3djqMIQ",
+      "view_count": 29000,
+      "duration_sec": 349,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0rEk4hUiWHc",
+      "title": "Cinematic Editing Masterclass | DaVinci Resolve + Custom Agents",
+      "url": "https://www.youtube.com/watch?v=0rEk4hUiWHc",
+      "view_count": 37000,
+      "duration_sec": 1370,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:22Z",
+  "data_source": "youtube_public_ytdlp"
+}

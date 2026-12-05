@@ -1,0 +1,191 @@
+{
+  "channel_id": "UChpL5Reqb5lsIjJAjecGWAQ",
+  "channel_name": "BlendRealm 3D",
+  "channel_url": "https://www.youtube.com/channel/UChpL5Reqb5lsIjJAjecGWAQ",
+  "channel_handle": "@BlendRealm3D",
+  "primary_niche": "science-physics-simulations",
+  "niches_seen": [
+    "science-physics-simulations"
+  ],
+  "subscriber_count": 6290,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 25,
+  "videos_tab_count": 5,
+  "shorts_tab_count": 20,
+  "median_views": 106000,
+  "mean_views": 136880,
+  "max_views": 940000,
+  "min_views": 2500,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 23,
+  "strong_hits_20k": 23,
+  "strong_hits_100k": 13,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 20133,
+  "best_views_to_subs": 3.201,
+  "recent_videos": [
+    {
+      "video_id": "i6bszQbW2oY",
+      "title": "[4k] Super Satisfying Simulation at different viscosity levels? 🤯",
+      "url": "https://www.youtube.com/watch?v=i6bszQbW2oY",
+      "view_count": 5500,
+      "duration_sec": 82,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pZjfoMFWS1A",
+      "title": "[4k] Super Satisfying Viscosity Can Change Everything 🫠 Part-2 ( Blender 3D )",
+      "url": "https://www.youtube.com/watch?v=pZjfoMFWS1A",
+      "view_count": 20000,
+      "duration_sec": 84,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VeUzBt5LZ0U",
+      "title": "  [ 4k ]   What If Minecraft Had Realistic Physics?",
+      "url": "https://www.youtube.com/watch?v=VeUzBt5LZ0U",
+      "view_count": 2500,
+      "duration_sec": 79,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AGhYWbD_0Xs",
+      "title": "  [4k]  How Viscosity Changes Everything 🍔 (Blender 3D)",
+      "url": "https://www.youtube.com/watch?v=AGhYWbD_0Xs",
+      "view_count": 34000,
+      "duration_sec": 97,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VFeE1vRBZsU",
+      "title": "  { 4K }   Hypnotic Viscosity Simulations in Blender | Satisfying 3D Food Physics [60fps]",
+      "url": "https://www.youtube.com/watch?v=VFeE1vRBZsU",
+      "view_count": 20000,
+      "duration_sec": 266,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qJ8fyaLvmqw",
+      "title": "🤯 Jam on Toast: Viscosity 0% vs 100% 😳",
+      "url": "https://www.youtube.com/shorts/qJ8fyaLvmqw",
+      "view_count": 26000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "E0zbnrjU9IA",
+      "title": "😱 Food Viscosity: 0.1% to 100%Simulation 🤯",
+      "url": "https://www.youtube.com/shorts/E0zbnrjU9IA",
+      "view_count": 28000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ZEG_ogXFtJw",
+      "title": "🤯 Caramel Vs Bread 🍞",
+      "url": "https://www.youtube.com/shorts/ZEG_ogXFtJw",
+      "view_count": 57000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ehVduYlrH5A",
+      "title": "How Thick Can Caramel Get? 🤯",
+      "url": "https://www.youtube.com/shorts/ehVduYlrH5A",
+      "view_count": 29000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "YpYFOGfRjqQ",
+      "title": "Green Slime : 10% to 100% VISCOSITY🤯",
+      "url": "https://www.youtube.com/shorts/YpYFOGfRjqQ",
+      "view_count": 28000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "D9W4YvpIrm8",
+      "title": "How can this Happened ? 🤯",
+      "url": "https://www.youtube.com/shorts/D9W4YvpIrm8",
+      "view_count": 20000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "rBJU9SJY9wg",
+      "title": "Cheese VS Toast : Viscosity  0.001% to 100% 🤯",
+      "url": "https://www.youtube.com/shorts/rBJU9SJY9wg",
+      "view_count": 127000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ZbT_xO3gWnQ",
+      "title": "Caramel : 0.01% VS 100% Viscosity 🫠",
+      "url": "https://www.youtube.com/shorts/ZbT_xO3gWnQ",
+      "view_count": 299000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "RTd836-Jmjk",
+      "title": "Which Material Would You Sleep Under? 🤯",
+      "url": "https://www.youtube.com/shorts/RTd836-Jmjk",
+      "view_count": 151000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "UWEEuMbH63I",
+      "title": "What is the perfect Breakfast ? 🥪",
+      "url": "https://www.youtube.com/shorts/UWEEuMbH63I",
+      "view_count": 123000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "sSUa3KMUTeM",
+      "title": "Chocolate Viscosity: 0% to 100%🍫🤯",
+      "url": "https://www.youtube.com/shorts/sSUa3KMUTeM",
+      "view_count": 171000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "k39muDiT964",
+      "title": "Can Steve Survive 5 Different Liquids? 🤯",
+      "url": "https://www.youtube.com/shorts/k39muDiT964",
+      "view_count": 106000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qX33Pakg5uY",
+      "title": "🤯 Steve Can’t sleep ?",
+      "url": "https://www.youtube.com/shorts/qX33Pakg5uY",
+      "view_count": 42000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "VsrLgbr6n4I",
+      "title": "Cheese vs Bread : What Happens When Viscosity Reaches 100%? 😱",
+      "url": "https://www.youtube.com/shorts/VsrLgbr6n4I",
+      "view_count": 280000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "SAHrSdi_Mak",
+      "title": "Why Is This Cheese vs Bread is So Satisfying? 🤤",
+      "url": "https://www.youtube.com/shorts/SAHrSdi_Mak",
+      "view_count": 119000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:53Z",
+  "data_source": "youtube_public_ytdlp"
+}

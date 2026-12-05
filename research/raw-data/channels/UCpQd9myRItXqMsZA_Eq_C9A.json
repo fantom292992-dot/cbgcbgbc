@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCpQd9myRItXqMsZA_Eq_C9A",
+  "channel_name": "Prime Insights",
+  "channel_url": "https://www.youtube.com/channel/UCpQd9myRItXqMsZA_Eq_C9A",
+  "channel_handle": "@primeinsights01",
+  "primary_niche": "evergreen-news-explainers",
+  "niches_seen": [
+    "evergreen-news-explainers"
+  ],
+  "subscriber_count": 113000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 17000.0,
+  "mean_views": 145612.0,
+  "max_views": 1600000,
+  "min_views": 941,
+  "outlier_hits_2x_median": 7,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 9,
+  "strong_hits_100k": 4,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 1613409,
+  "best_views_to_subs": 14.278,
+  "recent_videos": [
+    {
+      "video_id": "7yfrEjU9yg8",
+      "title": "China Just Solved One of the Desert's Biggest Problems With Salt Water!",
+      "url": "https://www.youtube.com/watch?v=7yfrEjU9yg8",
+      "view_count": 941,
+      "duration_sec": 1459,
+      "tab": "videos"
+    },
+    {
+      "video_id": "K-lAQ8uQBsQ",
+      "title": "China's New IRON Robot Is Shocking the Entire World!",
+      "url": "https://www.youtube.com/watch?v=K-lAQ8uQBsQ",
+      "view_count": 1600,
+      "duration_sec": 1549,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ilnNbYvgAxM",
+      "title": "China's Cities Are 100 Years Ahead — America's Look Stuck in the Past!",
+      "url": "https://www.youtube.com/watch?v=ilnNbYvgAxM",
+      "view_count": 30000,
+      "duration_sec": 1580,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DEbZd9CwaUA",
+      "title": "Nobody Saw China's Digital Cameras Coming - Now They're Selling Like Crazy",
+      "url": "https://www.youtube.com/watch?v=DEbZd9CwaUA",
+      "view_count": 17000,
+      "duration_sec": 1598,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PxaYlh4f-Fc",
+      "title": "China's New Electric Aircraft Just Flew — But Can It Fly High Enough?",
+      "url": "https://www.youtube.com/watch?v=PxaYlh4f-Fc",
+      "view_count": 7300,
+      "duration_sec": 1458,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nu9n_08DYfo",
+      "title": "Nobody Saw China's New Music Players Coming — Now They're Selling Like Crazy!",
+      "url": "https://www.youtube.com/watch?v=nu9n_08DYfo",
+      "view_count": 7900,
+      "duration_sec": 1600,
+      "tab": "videos"
+    },
+    {
+      "video_id": "s7UsOE4MLG8",
+      "title": "Tesla's Flying Roadster Is Cool... But These 5 Chinese Cars Are INSANE!",
+      "url": "https://www.youtube.com/watch?v=s7UsOE4MLG8",
+      "view_count": 65000,
+      "duration_sec": 1536,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qTgOK9NrYjg",
+      "title": "China's New TV Technology Could Make Traditional Televisions Obsolete",
+      "url": "https://www.youtube.com/watch?v=qTgOK9NrYjg",
+      "view_count": 1600000,
+      "duration_sec": 1621,
+      "tab": "videos"
+    },
+    {
+      "video_id": "G0vzXCKxvWo",
+      "title": "China's Red Dragon: The DF-26 Missile Built to Destroy America's Aircraft Carriers",
+      "url": "https://www.youtube.com/watch?v=G0vzXCKxvWo",
+      "view_count": 6300,
+      "duration_sec": 1715,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5iFsRHIfTUQ",
+      "title": "China's New Humanoid Robot Is Shocking The Entire World!",
+      "url": "https://www.youtube.com/watch?v=5iFsRHIfTUQ",
+      "view_count": 591000,
+      "duration_sec": 1743,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tduj7z_TjvI",
+      "title": "America's Biggest Fear? China's Terrifying J-36 Black Dragon!",
+      "url": "https://www.youtube.com/watch?v=tduj7z_TjvI",
+      "view_count": 32000,
+      "duration_sec": 1595,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2Mqfa4SH0aE",
+      "title": "Nobody Saw China's New Boomboxes Coming — Now They're Taking Over!",
+      "url": "https://www.youtube.com/watch?v=2Mqfa4SH0aE",
+      "view_count": 17000,
+      "duration_sec": 1585,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vPQPkHNelcE",
+      "title": "China's New Road Train Is About to Shake Up Australia's Trucking Industry!",
+      "url": "https://www.youtube.com/watch?v=vPQPkHNelcE",
+      "view_count": 69000,
+      "duration_sec": 1793,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xS0cEQEkLjU",
+      "title": "China Just Brought Back the 1967 Mustang — But It's Not What You Think!",
+      "url": "https://www.youtube.com/watch?v=xS0cEQEkLjU",
+      "view_count": 7900,
+      "duration_sec": 1622,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9ePY-4txAbs",
+      "title": "China's Geely Just Launched a Car That Mixes Two Fuels in One Tank",
+      "url": "https://www.youtube.com/watch?v=9ePY-4txAbs",
+      "view_count": 2100,
+      "duration_sec": 1635,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mxv7Nd-Ojdo",
+      "title": "China Just Shocked The World With An Undersea Tunnel",
+      "url": "https://www.youtube.com/watch?v=mxv7Nd-Ojdo",
+      "view_count": 8200,
+      "duration_sec": 1598,
+      "tab": "videos"
+    },
+    {
+      "video_id": "B4gzNCtR_Qs",
+      "title": "BYD Is Quietly Taking Over London — And No One Saw This Coming",
+      "url": "https://www.youtube.com/watch?v=B4gzNCtR_Qs",
+      "view_count": 125000,
+      "duration_sec": 1749,
+      "tab": "videos"
+    },
+    {
+      "video_id": "oT1UuOFriPo",
+      "title": "Huawei Just Unleashed a BOMBSHELL Phone That Could DESTROY the Entire iPhone Industry!",
+      "url": "https://www.youtube.com/watch?v=oT1UuOFriPo",
+      "view_count": 254000,
+      "duration_sec": 1617,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RQyEboi88Fw",
+      "title": "Not Restored — Brand New: China Is Building The VW Bus You Drove In The 60s Again!",
+      "url": "https://www.youtube.com/watch?v=RQyEboi88Fw",
+      "view_count": 59000,
+      "duration_sec": 1328,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Sqzt_oRnMcA",
+      "title": "China’s Trackless Train Could Change How Cities Move",
+      "url": "https://www.youtube.com/watch?v=Sqzt_oRnMcA",
+      "view_count": 11000,
+      "duration_sec": 1478,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:44Z",
+  "data_source": "youtube_public_ytdlp"
+}

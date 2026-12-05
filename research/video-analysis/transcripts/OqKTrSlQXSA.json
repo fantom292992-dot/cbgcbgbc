@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 474,
+  "word_count": 2944,
+  "words_per_minute": 173.0,
+  "hook_0_3s": "A narrow ladder on a rooftop in Saigon. At the top, one American helicopter with",
+  "hook_3_5s": "At the top, one American helicopter with room for about a dozen people. Below it,",
+  "hook_5_10s": "room for about a dozen people. Below it, a line that does not end. April 29th, 1975.",
+  "hook_10_30s": "April 29th, 1975. 10 years earlier, American Marines came ashore here to win. So how did the strongest army on earth end up on this roof? This is the Vietnam War explained. [music] Independence Day. The road to that roof starts 30 years earlier on September 2nd, 1945 in a square in Hanoi.",
+  "hook_30_60s": "square in Hanoi. Japan has just surrendered and a thin man with a wispy beard stands before a huge crowd. His name is Ho Chi Minh and he leads the Viet Minh, a communist-led movement that fought the Japanese occupation. His first words come straight from the American Declaration of Independence. All men are created equal. Vietnam, he says, is free. France, which ruled the country for decades before the war, does not agree. French troops come back and by December 1946, the two sides are at war. For the",
+  "cues_sample": [
+    {
+      "start": 2.69,
+      "end": 2.7,
+      "text": "A narrow ladder on a rooftop in Saigon."
+    },
+    {
+      "start": 2.7,
+      "end": 4.99,
+      "text": "At the top, one American helicopter with"
+    },
+    {
+      "start": 5.0,
+      "end": 7.59,
+      "text": "room for about a dozen people. Below it,"
+    },
+    {
+      "start": 7.6,
+      "end": 9.89,
+      "text": "a line that does not end."
+    },
+    {
+      "start": 9.9,
+      "end": 12.59,
+      "text": "April 29th, 1975."
+    },
+    {
+      "start": 12.6,
+      "end": 14.69,
+      "text": "10 years earlier, American Marines came"
+    },
+    {
+      "start": 14.7,
+      "end": 16.49,
+      "text": "ashore here to win."
+    },
+    {
+      "start": 16.5,
+      "end": 18.39,
+      "text": "So how did the strongest army on earth"
+    },
+    {
+      "start": 18.4,
+      "end": 21.19,
+      "text": "end up on this roof? This is the Vietnam"
+    },
+    {
+      "start": 21.2,
+      "end": 24.19,
+      "text": "War explained. [music] Independence Day."
+    },
+    {
+      "start": 24.2,
+      "end": 26.09,
+      "text": "The road to that roof starts 30 years"
+    },
+    {
+      "start": 26.1,
+      "end": 29.19,
+      "text": "earlier on September 2nd, 1945 in a"
+    },
+    {
+      "start": 29.2,
+      "end": 30.89,
+      "text": "square in Hanoi."
+    },
+    {
+      "start": 30.9,
+      "end": 32.89,
+      "text": "Japan has just surrendered and a thin"
+    },
+    {
+      "start": 32.9,
+      "end": 34.99,
+      "text": "man with a wispy beard stands before a"
+    },
+    {
+      "start": 35.0,
+      "end": 37.99,
+      "text": "huge crowd. His name is Ho Chi Minh and"
+    },
+    {
+      "start": 38.0,
+      "end": 40.19,
+      "text": "he leads the Viet Minh, a communist-led"
+    },
+    {
+      "start": 40.2,
+      "end": 41.59,
+      "text": "movement that fought the Japanese"
+    },
+    {
+      "start": 41.6,
+      "end": 42.79,
+      "text": "occupation."
+    },
+    {
+      "start": 42.8,
+      "end": 44.39,
+      "text": "His first words come straight from the"
+    },
+    {
+      "start": 44.4,
+      "end": 46.69,
+      "text": "American Declaration of Independence."
+    },
+    {
+      "start": 46.7,
+      "end": 49.59,
+      "text": "All men are created equal. Vietnam, he"
+    },
+    {
+      "start": 49.6,
+      "end": 51.39,
+      "text": "says, is free."
+    },
+    {
+      "start": 51.4,
+      "end": 52.89,
+      "text": "France, which ruled the country for"
+    },
+    {
+      "start": 52.9,
+      "end": 55.59,
+      "text": "decades before the war, does not agree."
+    },
+    {
+      "start": 55.6,
+      "end": 57.49,
+      "text": "French troops come back and by December"
+    },
+    {
+      "start": 57.5,
+      "end": 60.59,
+      "text": "1946, the two sides are at war. For the"
+    },
+    {
+      "start": 60.6,
+      "end": 63.29,
+      "text": "first years, Washington stays out of it."
+    },
+    {
+      "start": 63.3,
+      "end": 66.19,
+      "text": "Then in 1949, the communists win the"
+    },
+    {
+      "start": 66.2,
+      "end": 69.09,
+      "text": "civil war in China and in 1950, war"
+    },
+    {
+      "start": 69.1,
+      "end": 70.89,
+      "text": "breaks out in Korea."
+    },
+    {
+      "start": 70.9,
+      "end": 72.79,
+      "text": "Suddenly, Vietnam looks like the next"
+    },
+    {
+      "start": 72.8,
+      "end": 75.39,
+      "text": "domino in a row of falling countries."
+    },
+    {
+      "start": 75.4,
+      "end": 77.69,
+      "text": "America starts paying for the French war"
+    },
+    {
+      "start": 77.7,
+      "end": 79.99,
+      "text": "and by 1954, it covers around three"
+    },
+    {
+      "start": 80.0,
+      "end": 81.59,
+      "text": "quarters of the bill."
+    },
+    {
+      "start": 81.6,
+      "end": 84.09,
+      "text": "The money does not buy a victory. In a"
+    },
+    {
+      "start": 84.1,
+      "end": 85.49,
+      "text": "mountain valley near the border with"
+    },
+    {
+      "start": 85.5,
+      "end": 87.59,
+      "text": "Laos, the French build a fortress to"
+    },
+    {
+      "start": 87.6,
+      "end": 90.29,
+      "text": "lure the Viet Minh into one big battle"
+    },
+    {
+      "start": 90.3,
+      "end": 91.89,
+      "text": "and they get exactly what they asked"
+    },
+    {
+      "start": 91.9,
+      "end": 92.79,
+      "text": "for."
+    },
+    {
+      "start": 92.8,
+      "end": 94.79,
+      "text": "Dien Bien Phu. The French commanders"
+    },
+    {
+      "start": 94.8,
+      "end": 96.79,
+      "text": "believe the enemy can never drag heavy"
+    },
+    {
+      "start": 96.8,
+      "end": 98.39,
+      "text": "guns through the jungle hills around the"
+    },
+    {
+      "start": 98.4,
+      "end": 99.39,
+      "text": "valley."
+    },
+    {
+      "start": 99.4,
+      "end": 101.52,
+      "text": "General Vo Nguyen Giap does exactly"
+    },
+    {
+      "start": 101.53,
+      "end": 104.49,
+      "text": "[music] that, piece by piece, on carts,"
+    },
+    {
+      "start": 104.5,
+      "end": 106.69,
+      "text": "on bicycles, and on the backs of tens of"
+    },
+    {
+      "start": 106.7,
+      "end": 108.59,
+      "text": "thousands of porters."
+    },
+    {
+      "start": 108.6,
+      "end": 111.79,
+      "text": "On March 13th, 1954, his artillery opens"
+    },
+    {
+      "start": 111.8,
+      "end": 113.79,
+      "text": "fire from the slopes above the camp."
+    },
+    {
+      "start": 113.8,
+      "end": 115.79,
+      "text": "Within days, the French airstrip is out"
+    },
+    {
+      "start": 115.8,
+      "end": 116.59,
+      "text": "of action [music]"
+    },
+    {
+      "start": 116.6,
+      "end": 118.89,
+      "text": "and every shell, every can of food, and"
+    },
+    {
+      "start": 118.9,
+      "end": 120.78,
+      "text": "every new soldier to come down by"
+    },
+    {
+      "start": 120.79,
+      "end": 122.98,
+      "text": "parachute. French officers beg"
+    },
+    {
+      "start": 122.99,
+      "end": 125.08,
+      "text": "Washington for air strikes. President"
+    },
+    {
+      "start": 125.09,
+      "end": 127.78,
+      "text": "Eisenhower refuses to go in alone."
+    },
+    {
+      "start": 127.79,
+      "end": 130.28,
+      "text": "On May 7th, after almost two months, the"
+    }
+  ],
+  "full_text": "A narrow ladder on a rooftop in Saigon. At the top, one American helicopter with room for about a dozen people. Below it, a line that does not end. April 29th, 1975. 10 years earlier, American Marines came ashore here to win. So how did the strongest army on earth end up on this roof? This is the Vietnam War explained. [music] Independence Day. The road to that roof starts 30 years earlier on September 2nd, 1945 in a square in Hanoi. Japan has just surrendered and a thin man with a wispy beard stands before a huge crowd. His name is Ho Chi Minh and he leads the Viet Minh, a communist-led movement that fought the Japanese occupation. His first words come straight from the American Declaration of Independence. All men are created equal. Vietnam, he says, is free. France, which ruled the country for decades before the war, does not agree. French troops come back and by December 1946, the two sides are at war. For the first years, Washington stays out of it. Then in 1949, the communists win the civil war in China and in 1950, war breaks out in Korea. Suddenly, Vietnam looks like the next domino in a row of falling countries. America starts paying for the French war and by 1954, it covers around three quarters of the bill. The money does not buy a victory. In a mountain valley near the border with Laos, the French build a fortress to lure the Viet Minh into one big battle and they get exactly what they asked for. Dien Bien Phu. The French commanders believe the enemy can never drag heavy guns through the jungle hills around the valley. General Vo Nguyen Giap does exactly [music] that, piece by piece, on carts, on bicycles, and on the backs of tens of thousands of porters. On March 13th, 1954, his artillery opens fire from the slopes above the camp. Within days, the French airstrip is out of action [music] and every shell, every can of food, and every new soldier to come down by parachute. French officers beg Washington for air strikes. President Eisenhower refuses to go in alone. On May 7th, after almost two months, the garrison surrenders. The very next day, talks on Indochina open in Geneva. On July 21st, the deal is done. Vietnam is cut in two at the 17th parallel. The communists in the north, a government friendly to the west in the south, and an election in 1956 will unite the country. America does not sign. And in the south, a new leader quietly decides that the election will never take place. The New South. His name is Ngo Dinh Diem, a stern Catholic in a mostly Buddhist [music] country. In October 1955, a referendum makes him president of the new Republic of Vietnam. The official result gives him more than 98% of the vote. And in Saigon, he wins more votes than there are registered voters. America backs him with money, weapons, and a team of military advisors who build a South Vietnamese army in the image of their own. Diem jails thousands of suspected communists, and in the countryside, the arrests fall on whole villages. In the north, Ho Chi Minh's government makes its choice in 1959. Its soldiers start cutting a network of jungle paths through neighboring Laos so men and supplies can walk south around the border. Americans will call it the Ho Chi Minh Trail. In December 1960, the fighters in the south get a name of their own, the National Liberation Front. Saigon calls them the Viet Cong, short for Vietnamese communists. [music] One month later, a new American president takes the oath, determined that South Vietnam will not be the place where communism wins. The advisors. John F. Kennedy will not send combat troops, but he sends almost everything else. When he takes office, there are fewer than 1,000 American advisors in South Vietnam. By late 1963, there are about 16,000 flying helicopters, training units, and going out on operations. On January 2nd, 1963, the plan meets its first real test at a hamlet called Ap Bac in the Mekong Delta, a much larger South Vietnamese force with American helicopters and armored carriers attacks a few hundred Viet Cong. The guerrillas hold their ground, [music] shoot down five helicopters, and slip away in the night. Three Americans are killed. Saigon's government is cracking too. In June, a Buddhist monk named Thich Quang Duc sits down at a busy crossroads in Saigon and burns [music] himself to death in protest against Diem, and the photograph goes around the world. Washington lets it be known that it will not stand in the way of a coup. On November 2nd, Diem and his brother are shot dead in the back of an armored carrier. The general who leads the coup is Duong Van Minh, known as Big Minh. Keep that name in mind. Three weeks later, Kennedy himself is killed in Dallas, and the war passes to a man who wants anything except to be the president who lost it, Tonkin Gulf. Lyndon Johnson inherits about 16,000 advisers and a southern government that keeps changing hands, coup after coup. On August 2nd, 1964, North Vietnamese torpedo boats attack the American destroyer Maddox in the Gulf of Tonkin off the northern coast. Two nights later, in rain and darkness, the Maddox and a second destroyer report another attack and fire for hours at targets on their radar screens. The captain of the Maddox soon cables his doubts. Freak weather and overeager sonar men may explain the reports. Decades later, a historian at the National Security Agency concluded that the second attack never happened. But Johnson has already gone on television. On August 7th, Congress passes the Gulf of Tonkin Resolution. The House votes 416 to nothing, the Senate 88 to two. It lets the president use armed force in Southeast Asia without any declaration of war. In February 1965, the Viet Cong hit an American base at Pleiku, and Johnson answers with Rolling Thunder, a bombing campaign against the north that will run for more than three years. Bombers need airfields. Airfields need guards, and so a fleet turns toward the beach at Da Nang. Red Beach. On the morning of March 8th, 1965, landing craft carry the 9th Marine Expeditionary Brigade onto a beach just north of Da Nang, about 3,500 men. They are the first American combat troops sent to Vietnam. They come ashore in full battle gear through 4-ft waves into a crowd of local officials, girls with garlands of flowers, and photographers. Their orders are to guard the airfield and nothing more. Those orders last a few weeks. In July, Johnson announces that American strength will rise to 125,000 men, and the monthly draft calls will double. By the end of the year, there are about 184,000 Americans in Vietnam. The commander, General William Westmoreland, has a plan built on numbers. If American firepower kills the enemy faster than the north can send new men down the trail, the enemy must one day give up. Every unit reports its body count, and the count becomes the measure of the war. In November, in a valley called Ia Drang, the plan gets its first big test. Ia Drang. On November 14th, 1965, Huey helicopters drop about 450 men of the 1st Cavalry Division into a clearing in the Central Highlands called Landing Zone X-Ray. Their commander, Lieutenant Colonel Hal Moore, expects to hunt for an enemy that keeps slipping away. This channel tells each war from its first shot to its last. And if you want the rest of this one, subscribe now because around that clearing, the enemy is not slipping away at all. [music] About two North Vietnamese regiments are waiting, some 2,000 men. For 3 days, Moore's men hold a small circle of grass while artillery, fighter bombers, and for the first time in direct support of troops, giant B-52 bombers pound the hills around them. The North Vietnamese learn a lesson of their own. Fight so close to the Americans that their firepower cannot be used without hitting their own men. [music] They call it grabbing the enemy by the belt. 1 day after Moore's men are lifted out, another battalion, marching to a clearing called Albany, walks into an ambush in the tall grass and loses about 150 men in a single afternoon. Westmoreland counts the bodies and sees a ratio of around 10 to one. To him, that is proof the plan will work. Both sides walk away from Ia Drang sure they know how to win, and both are about to test it with hundreds of thousands of men, half a million. By the end of 1967, nearly half a million Americans are in Vietnam. An army tour lasts 12 months and a marine tour 13. So most men arrive alone, learn the war, and leave just as they get [music] good at it. They patrol rice paddies and jungle trails where mines and booby traps cause a large share of the wounds. Many carry a new rifle, the M16, and in 1967, reports pour in that it jams in battle. That rifle has a story of its own. Over the north, the bombs fall on bridges, roads, and depots, and the north rebuilds them by hand with supplies from the Soviet Union and China. At home, the draft reaches into every town and the protests grow. [music] In October 1967, tens of thousands of protesters march on the Pentagon. The government answers with optimism. [music] In November, Westmoreland flies home and tells the National Press Club that the end begins to come into view. Two months later, on the Lunar New Year, the enemy he has been counting shows how many of them are left. Tet. On January 21st, 1968, North Vietnamese divisions surround the marine base at Khe Sanh near the border, and Westmoreland's eyes are fixed on it. 10 days later, in the early hours of January 31st, during the holiday truce, around 80,000 Viet Cong and North Vietnamese troops strike more than 100 cities and towns across South Vietnam at once. In Saigon, 19 commandos blow a hole in the wall of the new American embassy and fight in its courtyard for about 6 hours. They never get inside the main building, and by morning, every one of them is dead or captured. In Hue, the old imperial capital, the battle lasts almost a month. Marines and South Vietnamese troops take the city back house by house, and after the Communists are driven out, mass graves are found, holding about 2,800 civilians they executed. On the battlefield, Tet is a disaster for the attackers. The Viet Cong lose many of their best fighters and never fully recover. But Americans have watched their own embassy under fire on the evening news. On February 27th, Walter Cronkite, the most trusted newsman in the country, tells viewers that the war is mired in stalemate. On March 31st, Johnson goes on television and announces that he will not run for president again. The man who wins in November promises Americans an honorable way out, and it will take him four more years to find it. Coming home. Richard Nixon calls his plan Vietnamization. Train and arm the South Vietnamese army until it can fight alone while American troops go home. American strength peaks in April 1969 at about 543,000, and in June, Nixon announces the first withdrawal of 25,000 men. On September 2nd, 1969, 24 years to the day after his speech in Hanoi, Ho Chi Minh dies, and his successors fight on. In November, Americans learn what happened in a village called My Lai a year and a half earlier. An American infantry company killed hundreds of unarmed villagers, most of them women, children, and old men. In April 1970, Nixon sends troops into Cambodia to hit the enemy's bases there. On May 4th, at Kent State University in Ohio, National Guardsmen fire on protesting students and kill four of them. Year by year, the American army in Vietnam shrinks. On March 30th, 1972, with fewer than 100,000 Americans left in the country, the North sends tanks across the border in its biggest attack yet, the Easter Offensive. South Vietnamese troops, backed by American air power, hold the towns of An Loc and Kontum and take back the city of Quang Tri. In December, B-52 bombers hit Hanoi and Ha Phong for 11 nights, and the talks start again. The question is what a peace signed in Paris is really Paris. On January 27th, 1973, the Paris peace accords are signed. America will pull",
+  "video_id": "OqKTrSlQXSA",
+  "vtt_file": "OqKTrSlQXSA.en.vtt"
+}

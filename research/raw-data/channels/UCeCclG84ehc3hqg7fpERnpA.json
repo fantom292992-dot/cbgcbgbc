@@ -1,0 +1,79 @@
+{
+  "channel_id": "UCeCclG84ehc3hqg7fpERnpA",
+  "channel_name": "Mooky",
+  "channel_url": "https://www.youtube.com/channel/UCeCclG84ehc3hqg7fpERnpA",
+  "channel_handle": "@mookytown",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 48200,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 6,
+  "videos_tab_count": 6,
+  "shorts_tab_count": 0,
+  "median_views": 17000.0,
+  "mean_views": 21133.3,
+  "max_views": 60000,
+  "min_views": 1000,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 3,
+  "strong_hits_100k": 0,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 60315,
+  "best_views_to_subs": 1.251,
+  "recent_videos": [
+    {
+      "video_id": "6Rn_4LicJKE",
+      "title": "In This Town Compilation! ( 20 Minutes )📚",
+      "url": "https://www.youtube.com/watch?v=6Rn_4LicJKE",
+      "view_count": 1000,
+      "duration_sec": 1268,
+      "tab": "videos"
+    },
+    {
+      "video_id": "z-ue2-XjKhc",
+      "title": "I Make Roblox In This Town Story Shorts with Claude + Google Flow (Free Prompt) Works on Phone",
+      "url": "https://www.youtube.com/watch?v=z-ue2-XjKhc",
+      "view_count": 6000,
+      "duration_sec": 492,
+      "tab": "videos"
+    },
+    {
+      "video_id": "h_Kma4xY8hc",
+      "title": "In This Town..I Gave Claude Story, It Created It into Roblox Shorts (100% Free Skill)",
+      "url": "https://www.youtube.com/watch?v=h_Kma4xY8hc",
+      "view_count": 29000,
+      "duration_sec": 325,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jc9YrkyAKyM",
+      "title": "I Gave Claude My Brain. And It Turns into Fully Animated Short | Long Content (Free Enhanced Skill)",
+      "url": "https://www.youtube.com/watch?v=jc9YrkyAKyM",
+      "view_count": 2800,
+      "duration_sec": 356,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2AKN9Hp73fM",
+      "title": "I Made Viral AI Animation Shorts 100% Free Using Google Flow + Claude (Free Script)",
+      "url": "https://www.youtube.com/watch?v=2AKN9Hp73fM",
+      "view_count": 28000,
+      "duration_sec": 519,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4GSyS8vsp_4",
+      "title": "I Gave Claude Story And It Created It into Animated Shorts - Videos (100% Free Plugin)",
+      "url": "https://www.youtube.com/watch?v=4GSyS8vsp_4",
+      "view_count": 60000,
+      "duration_sec": 343,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:31Z",
+  "data_source": "youtube_public_ytdlp"
+}

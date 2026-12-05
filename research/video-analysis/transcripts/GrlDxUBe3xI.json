@@ -1,0 +1,21 @@
+{
+  "transcript_status": "available",
+  "cue_count": 1,
+  "word_count": 1,
+  "words_per_minute": 2.9,
+  "hook_0_3s": "Bruh.",
+  "hook_3_5s": "",
+  "hook_5_10s": "",
+  "hook_10_30s": "",
+  "hook_30_60s": "",
+  "cues_sample": [
+    {
+      "start": 2.39,
+      "end": 2.4,
+      "text": "Bruh."
+    }
+  ],
+  "full_text": "Bruh.",
+  "video_id": "GrlDxUBe3xI",
+  "vtt_file": "GrlDxUBe3xI.en.vtt"
+}

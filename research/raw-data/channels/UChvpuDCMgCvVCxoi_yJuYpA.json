@@ -1,0 +1,119 @@
+{
+  "channel_id": "UChvpuDCMgCvVCxoi_yJuYpA",
+  "channel_name": "SizeRush",
+  "channel_url": "https://www.youtube.com/channel/UChvpuDCMgCvVCxoi_yJuYpA",
+  "channel_handle": "@sizerush",
+  "primary_niche": "prehistoric-paleo-3d",
+  "niches_seen": [
+    "prehistoric-paleo-3d"
+  ],
+  "subscriber_count": 312,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 11,
+  "videos_tab_count": 11,
+  "shorts_tab_count": 0,
+  "median_views": 14000,
+  "mean_views": 17940.8,
+  "max_views": 52000,
+  "min_views": 549,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 10,
+  "strong_hits_20k": 5,
+  "strong_hits_100k": 0,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 28880,
+  "best_views_to_subs": 92.564,
+  "recent_videos": [
+    {
+      "video_id": "mp5p7jhtNy0",
+      "title": "Can Anyone Beat Santa's Sleigh? 🎅 31 Racers vs Santa | 3D Speed Comparison",
+      "url": "https://www.youtube.com/watch?v=mp5p7jhtNy0",
+      "view_count": 1600,
+      "duration_sec": 293,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Tr9-Ig7YqUc",
+      "title": "Ice Age Characters vs Real Ice Age Animals | Size Comparison, Smallest to Biggest (3D)",
+      "url": "https://www.youtube.com/watch?v=Tr9-Ig7YqUc",
+      "view_count": 28000,
+      "duration_sec": 345,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3740pJHWEhM",
+      "title": "Ben 10 Aliens Size Comparison | Smallest to Biggest in First Person View (3D)",
+      "url": "https://www.youtube.com/watch?v=3740pJHWEhM",
+      "view_count": 24000,
+      "duration_sec": 406,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YrGiKSB9r8Y",
+      "title": "Fastest Speedsters in Fiction ⚡ Sonic vs The Flash vs Quicksilver | 3D Comparison",
+      "url": "https://www.youtube.com/watch?v=YrGiKSB9r8Y",
+      "view_count": 24000,
+      "duration_sec": 336,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mvqBGvhHIbk",
+      "title": "Fastest Human vs 30 Animals 🏁 Cheetah, Lion, Elephant & More | 3D Speed Comparison",
+      "url": "https://www.youtube.com/watch?v=mvqBGvhHIbk",
+      "view_count": 52000,
+      "duration_sec": 326,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mHtCEGilAhg",
+      "title": "34 Toy Monsters, Smallest to Biggest 🧸 First-Person 3D Size Comparison | Poppy Playtime Fan Video",
+      "url": "https://www.youtube.com/watch?v=mHtCEGilAhg",
+      "view_count": 1800,
+      "duration_sec": 360,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ELIAzXT3SiE",
+      "title": "Who Is the Fastest Cartoon Character? 🏁 SpongeBob, Shrek, Goku & 48 More | 3D Speed Comparison",
+      "url": "https://www.youtube.com/watch?v=ELIAzXT3SiE",
+      "view_count": 34000,
+      "duration_sec": 412,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0voQVwbjgSM",
+      "title": "Monster Size Comparison in First Person View 👹 Godzilla, Kong, Pennywise & 33 More (3D)",
+      "url": "https://www.youtube.com/watch?v=0voQVwbjgSM",
+      "view_count": 7400,
+      "duration_sec": 413,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KDJit5eoatY",
+      "title": "Sonic vs 32 Video Game Characters | Speed Comparison",
+      "url": "https://www.youtube.com/watch?v=KDJit5eoatY",
+      "view_count": 14000,
+      "duration_sec": 380,
+      "tab": "videos"
+    },
+    {
+      "video_id": "i3czh2rsnXI",
+      "title": "Who Is the Fastest Video Game Character? 🏁 3D Speed Comparison",
+      "url": "https://www.youtube.com/watch?v=i3czh2rsnXI",
+      "view_count": 10000,
+      "duration_sec": 385,
+      "tab": "videos"
+    },
+    {
+      "video_id": "c-Pc9IMZrgg",
+      "title": "Skydiving Nut Job",
+      "url": "https://www.youtube.com/watch?v=c-Pc9IMZrgg",
+      "view_count": 549,
+      "duration_sec": 316,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:03Z",
+  "data_source": "youtube_public_ytdlp"
+}

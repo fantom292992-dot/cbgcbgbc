@@ -1,0 +1,103 @@
+{
+  "channel_id": "UCbGUe2Zjdfjs-rzQfI5XT6w",
+  "channel_name": "4phy",
+  "channel_url": "https://www.youtube.com/channel/UCbGUe2Zjdfjs-rzQfI5XT6w",
+  "channel_handle": "@4physics-tomath",
+  "primary_niche": "science-physics-simulations",
+  "niches_seen": [
+    "science-physics-simulations"
+  ],
+  "subscriber_count": 8420,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 9,
+  "videos_tab_count": 9,
+  "shorts_tab_count": 0,
+  "median_views": 3700,
+  "mean_views": 166660,
+  "max_views": 1100000,
+  "min_views": 640,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 3,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 1128540,
+  "best_views_to_subs": 134.031,
+  "recent_videos": [
+    {
+      "video_id": "XKCVKxv2LXs",
+      "title": "this is not the first time you've clicked on this video..",
+      "url": "https://www.youtube.com/watch?v=XKCVKxv2LXs",
+      "view_count": 21000,
+      "duration_sec": 1737,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sTBTLr9IXIc",
+      "title": "the math mistake that changed how we see the world",
+      "url": "https://www.youtube.com/watch?v=sTBTLr9IXIc",
+      "view_count": 8700,
+      "duration_sec": 335,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xwaJQPytXuY",
+      "title": "the most beautiful idea in physics we can’t prove",
+      "url": "https://www.youtube.com/watch?v=xwaJQPytXuY",
+      "view_count": 1100000,
+      "duration_sec": 679,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gw7kzVwIra4",
+      "title": "why is electricity instant?",
+      "url": "https://www.youtube.com/watch?v=gw7kzVwIra4",
+      "view_count": 360000,
+      "duration_sec": 314,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bnVbVsH9pCg",
+      "title": "the strange liquid that defies our reality",
+      "url": "https://www.youtube.com/watch?v=bnVbVsH9pCg",
+      "view_count": 3700,
+      "duration_sec": 242,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8YVOtmuGTYc",
+      "title": "the hidden engineering behind a bicycle",
+      "url": "https://www.youtube.com/watch?v=8YVOtmuGTYc",
+      "view_count": 1700,
+      "duration_sec": 271,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XGG19yWGTD8",
+      "title": "how do submarines stay under water? (the answer is not what you think)",
+      "url": "https://www.youtube.com/watch?v=XGG19yWGTD8",
+      "view_count": 640,
+      "duration_sec": 236,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_tAgc2Le878",
+      "title": "how atoms work (and why they are everywhere)",
+      "url": "https://www.youtube.com/watch?v=_tAgc2Le878",
+      "view_count": 1500,
+      "duration_sec": 819,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LLY26z4ozjY",
+      "title": "theory of relativity and why the earth is round",
+      "url": "https://www.youtube.com/watch?v=LLY26z4ozjY",
+      "view_count": 2700,
+      "duration_sec": 493,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:52Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 206,
+  "word_count": 1359,
+  "words_per_minute": 164.4,
+  "hook_0_3s": "Day one, 7:12 in the morning. Your old wind-up",
+  "hook_3_5s": "7:12 in the morning. Your old wind-up alarm clock rings, the one that never",
+  "hook_5_10s": "alarm clock rings, the one that never needs charging. You carry your cocoa to the window, 30th floor. Below you, the",
+  "hook_10_30s": "the window, 30th floor. Below you, the whole city is waking up. [music] Then the cocoa ripples. Far below, car alarms go off one after another like dominoes. Something crosses the intersection. The cars look like toys next to it. Your phone screams, emergency alert. Stay indoors. Do not go outside. >> Where are you? Are you home? >> Yeah.",
+  "hook_30_60s": ">> Yeah. 30th floor. >> Good. Stay up high, whatever happens. >> So, what if you were trapped 30 days on the 30th floor during a dinosaur outbreak? Here's how that would really go. The news has no answers. Dinosaurs in every street overnight. Nobody knows where they came from. The radio says three things. Stay inside, fill your bathtub, wait for rescue. So you fill the tub right to the top. Here's the one",
+  "cues_sample": [
+    {
+      "start": 1.59,
+      "end": 1.6,
+      "text": "Day one,"
+    },
+    {
+      "start": 1.6,
+      "end": 3.89,
+      "text": "7:12 in the morning. Your old wind-up"
+    },
+    {
+      "start": 3.9,
+      "end": 5.99,
+      "text": "alarm clock rings, the one that never"
+    },
+    {
+      "start": 6.0,
+      "end": 8.09,
+      "text": "needs charging. You carry your cocoa to"
+    },
+    {
+      "start": 8.1,
+      "end": 10.79,
+      "text": "the window, 30th floor. Below you, the"
+    },
+    {
+      "start": 10.8,
+      "end": 13.09,
+      "text": "whole city is waking up. [music] Then"
+    },
+    {
+      "start": 13.1,
+      "end": 15.69,
+      "text": "the cocoa ripples. Far below, car alarms"
+    },
+    {
+      "start": 15.7,
+      "end": 18.29,
+      "text": "go off one after another like dominoes."
+    },
+    {
+      "start": 18.3,
+      "end": 19.99,
+      "text": "Something crosses the intersection. The"
+    },
+    {
+      "start": 20.0,
+      "end": 21.99,
+      "text": "cars look like toys next to it. Your"
+    },
+    {
+      "start": 22.0,
+      "end": 24.69,
+      "text": "phone screams, emergency alert. Stay"
+    },
+    {
+      "start": 24.7,
+      "end": 27.09,
+      "text": "indoors. Do not go outside."
+    },
+    {
+      "start": 27.1,
+      "end": 29.79,
+      "text": ">> Where are you? Are you home?"
+    },
+    {
+      "start": 29.8,
+      "end": 30.99,
+      "text": ">> Yeah."
+    },
+    {
+      "start": 31.0,
+      "end": 32.49,
+      "text": "30th floor."
+    },
+    {
+      "start": 32.5,
+      "end": 36.39,
+      "text": ">> Good. Stay up high, whatever happens."
+    },
+    {
+      "start": 36.4,
+      "end": 39.29,
+      "text": ">> So, what if you were trapped 30 days on"
+    },
+    {
+      "start": 39.3,
+      "end": 41.59,
+      "text": "the 30th floor during a dinosaur"
+    },
+    {
+      "start": 41.6,
+      "end": 42.69,
+      "text": "outbreak?"
+    },
+    {
+      "start": 42.7,
+      "end": 44.89,
+      "text": "Here's how that would really go."
+    },
+    {
+      "start": 44.9,
+      "end": 47.79,
+      "text": "The news has no answers. Dinosaurs in"
+    },
+    {
+      "start": 47.8,
+      "end": 50.49,
+      "text": "every street overnight. Nobody knows"
+    },
+    {
+      "start": 50.5,
+      "end": 52.69,
+      "text": "where they came from. The radio says"
+    },
+    {
+      "start": 52.7,
+      "end": 55.19,
+      "text": "three things. Stay inside, fill your"
+    },
+    {
+      "start": 55.2,
+      "end": 57.99,
+      "text": "bathtub, wait for rescue. So you fill"
+    },
+    {
+      "start": 58.0,
+      "end": 60.49,
+      "text": "the tub right to the top. Here's the one"
+    },
+    {
+      "start": 60.5,
+      "end": 63.79,
+      "text": "piece of good news. You are 90 m up. A T"
+    },
+    {
+      "start": 63.8,
+      "end": 65.89,
+      "text": "Rex holds its head about 4 m off the"
+    },
+    {
+      "start": 65.9,
+      "end": 67.89,
+      "text": "ground. The tallest one down there, a"
+    },
+    {
+      "start": 67.9,
+      "end": 70.19,
+      "text": "brachiosaurus, can just about reach the"
+    },
+    {
+      "start": 70.2,
+      "end": 72.59,
+      "text": "fourth floor. Nothing that walks can"
+    },
+    {
+      "start": 72.6,
+      "end": 75.49,
+      "text": "reach the 30th floor. Hold on to that."
+    },
+    {
+      "start": 75.5,
+      "end": 78.39,
+      "text": "Day two, the power dies. The fridge goes"
+    },
+    {
+      "start": 78.4,
+      "end": 81.59,
+      "text": "quiet. The elevator stops for good. 30"
+    },
+    {
+      "start": 81.6,
+      "end": 84.49,
+      "text": "floors of stairs is about 600 steps, and"
+    },
+    {
+      "start": 84.5,
+      "end": 86.89,
+      "text": "at the bottom are the dinosaurs. So you"
+    },
+    {
+      "start": 86.9,
+      "end": 89.39,
+      "text": "stay. You check the kitchen. Enough food"
+    },
+    {
+      "start": 89.4,
+      "end": 92.59,
+      "text": "for one week. You need 30 days. So every"
+    },
+    {
+      "start": 92.6,
+      "end": 95.09,
+      "text": "can gets cut into thirds. Breakfast is a"
+    },
+    {
+      "start": 95.1,
+      "end": 97.19,
+      "text": "third of a can of beans. Lunch is the"
+    },
+    {
+      "start": 97.2,
+      "end": 99.99,
+      "text": "next third. Dinner, you can guess. Then"
+    },
+    {
+      "start": 100.0,
+      "end": 103.09,
+      "text": "the tap coughs, spits, and stops. Here's"
+    },
+    {
+      "start": 103.1,
+      "end": 105.29,
+      "text": "something most people never learn. Above"
+    },
+    {
+      "start": 105.3,
+      "end": 107.19,
+      "text": "about the sixth floor, water only"
+    },
+    {
+      "start": 107.2,
+      "end": 109.19,
+      "text": "reaches you because electric pumps push"
+    },
+    {
+      "start": 109.2,
+      "end": 112.09,
+      "text": "it up. No power, no pumps. Good thing"
+    },
+    {
+      "start": 112.1,
+      "end": 115.59,
+      "text": "you filled the tub, about 150 L. At 3 L"
+    },
+    {
+      "start": 115.6,
+      "end": 118.09,
+      "text": "a day, that's 50 days of water. With"
+    },
+    {
+      "start": 118.1,
+      "end": 120.48,
+      "text": "nothing else to do, you watch the"
+    },
+    {
+      "start": 120.49,
+      "end": 122.88,
+      "text": "and you learn the neighbors. The T. rex"
+    },
+    {
+      "start": 122.89,
+      "end": 125.28,
+      "text": "walks the avenue every evening. One car"
+    },
+    {
+      "start": 125.29,
+      "end": 127.68,
+      "text": "alarm, and it comes running. It hunts by"
+    },
+    {
+      "start": 127.69,
+      "end": 130.88,
+      "text": "sound. The raptors hunt in threes, 3 m"
+    },
+    {
+      "start": 130.89,
+      "end": 133.18,
+      "text": "long, nose to tail, and they've learned"
+    },
+    {
+      "start": 133.19,
+      "end": 137.68,
+      "text": "something terrible, door handles."
+    },
+    {
+      "start": 139.88,
+      "end": 139.89,
+      "text": "The brachiosaurus eats the park, one"
+    },
+    {
+      "start": 139.89,
+      "end": 141.78,
+      "text": "tree a day. It's the only neighbor you"
+    },
+    {
+      "start": 141.79,
+      "end": 143.98,
+      "text": "actually like. So you write the rules on"
+    },
+    {
+      "start": 143.99,
+      "end": 147.28,
+      "text": "the wall. [music] One, no noise. Two, no"
+    },
+    {
+      "start": 147.29,
+      "end": 150.48,
+      "text": "lights at night. Three, never ever open"
+    }
+  ],
+  "full_text": "Day one, 7:12 in the morning. Your old wind-up alarm clock rings, the one that never needs charging. You carry your cocoa to the window, 30th floor. Below you, the whole city is waking up. [music] Then the cocoa ripples. Far below, car alarms go off one after another like dominoes. Something crosses the intersection. The cars look like toys next to it. Your phone screams, emergency alert. Stay indoors. Do not go outside. >> Where are you? Are you home? >> Yeah. 30th floor. >> Good. Stay up high, whatever happens. >> So, what if you were trapped 30 days on the 30th floor during a dinosaur outbreak? Here's how that would really go. The news has no answers. Dinosaurs in every street overnight. Nobody knows where they came from. The radio says three things. Stay inside, fill your bathtub, wait for rescue. So you fill the tub right to the top. Here's the one piece of good news. You are 90 m up. A T Rex holds its head about 4 m off the ground. The tallest one down there, a brachiosaurus, can just about reach the fourth floor. Nothing that walks can reach the 30th floor. Hold on to that. Day two, the power dies. The fridge goes quiet. The elevator stops for good. 30 floors of stairs is about 600 steps, and at the bottom are the dinosaurs. So you stay. You check the kitchen. Enough food for one week. You need 30 days. So every can gets cut into thirds. Breakfast is a third of a can of beans. Lunch is the next third. Dinner, you can guess. Then the tap coughs, spits, and stops. Here's something most people never learn. Above about the sixth floor, water only reaches you because electric pumps push it up. No power, no pumps. Good thing you filled the tub, about 150 L. At 3 L a day, that's 50 days of water. With nothing else to do, you watch the and you learn the neighbors. The T. rex walks the avenue every evening. One car alarm, and it comes running. It hunts by sound. The raptors hunt in threes, 3 m long, nose to tail, and they've learned something terrible, door handles. The brachiosaurus eats the park, one tree a day. It's the only neighbor you actually like. So you write the rules on the wall. [music] One, no noise. Two, no lights at night. Three, never ever open the door. [music] Day five, the quiet is the worst part. No cars, no voices, just wind against the glass. Your mom calls every night at 9:00. The battery is at 40%, so you keep it to 2 minutes. >> Are you eating? >> A third of a can at a time. >> Day six, in the tower across the street, a light blinks. Someone else is up there. A girl holds a sign to the glass. You write back with a marker on an old pizza box. I'm alone, too. Her answer comes a minute later. Not anymore. From then on, you talk every evening in signs. She draws the dinosaurs she sees. You rate them, 7 out of 10. Her T. rex has too many arms. Then the problems come, one at a time. Day eight, the phone network dies in the middle of a call. >> Listen to me. Whatever you do, stay up high. >> Then nothing. You call back 40 times. Nothing. Day 11, 3 in the morning, something taps along the hallway outside your door. Tick, tick, tick. Your door handle moves slowly all the way down. The lock holds, but now they know someone is in here. So you go silent, socks only, no talking. You even chew quietly. Day 14, the last can. The only food left is in other apartments, downstairs. You sneak down one floor. The door on 29 is open. Inside, crackers, rice, peanut butter. On the way back up, a raptor stands two flights below you, listening. Your stomach growls. The raptor tilts its head. 10 long seconds. Then a car alarm goes off down the street and it runs for the sound. Rule one still works. Noise is a weapon. It just has to be somebody else's. [music] Every night you crank the emergency radio. Same voice, same message. >> Survivors, rescue will collect you from rooftops on day 30. 9:00 a.m. Be ready. >> Same words, same little pause after rooftops, every single night. But none of that is what keeps you awake. Day 16. At sunset, a shadow slides across the window, then another, then 20 pteranodons, each one with wings wider than a car is long. Remember, nothing that walks can reach the 30th floor. These don't walk. Technically, they're not even dinosaurs. They're pterosaurs, flying reptiles, which doesn't help at all. One lands on your balcony. It stares at you through the glass. Day 18. It rains and you need the water. So you go out onto the balcony with every pot you own. Something lands behind you. The whole balcony shakes. Quetzalcoatlus. Standing up, it's as tall as a giraffe. Its wings are as wide as a small plane and its head is longer than you are. Scientists think it hunted on the ground like a giant stork, swallowing small animals whole. You're a small animal. Across the street, a flashlight flashes. Nova. The giant turns toward the light. You slide back inside and the giant does something strange. It attacks the window, not you, its own reflection. Some birds do this. They see their reflection and think it's a rival. You're alive because of a flashlight and a mirror image, pure luck. So you study them like homework. The walkers find you by sound. The flyers find you by sight. [music] You tape newspaper over the windows. You cover every mirror. You only move after dark, but you keep the big hallway mirror, just in case. New rule. Be quiet for the ones that walk. Be invisible for the ones that fly. Day 27. Nova's sign is different. They're in my building. You write back. Roof. Day 30. 9 a.m. She holds up her thumb. Day 29. You check your own roof. One floor up. There's a helipad and on it, asleep, the quetzalcoatlus. And on the stairs between you and the roof, the raptors have moved in. Stay hidden and wait for a rescue that can't reach you or walk past the raptors onto a roof with a giant. Safe or saved? Day 30. 8:52. You drink your last cocoa. You saved it for today. You wind the old alarm clock and set it for 8:58. You open the door without a sound and drop the clock down the middle of the stairwell. It falls 10 floors. Then at 8:58 it rings. Noise is a weapon. The raptors pour down the stairs after it. You climb one [music] flight, the roof door. Outside a helicopter is coming and the quetzalcoatlus wakes up. You carry out the hallway mirror and stand it up in the morning sun. The giant sees a rival. It strikes once, twice, three times. Glass everywhere. You run. The helicopter touches down. You climb in. You look across at Nova's roof. Nobody's there. Wait! There's a girl over there. The pilot doesn't answer. The helicopter lifts off. From up here you finally see all of it. Dinosaurs in every street, nests on every roof. You fly past Nova's tower. Her window is dark. Then you see the words on her glass written from the inside. Don't get in the helicopter. But you're already in it. The helicopter has no markings. The pilot still hasn't said a word. And now you remember the radio. Same words every night, same pause like a recording. The pilot slowly turns around. So, what would you have done on day one? And Nova's warning, was she trying to save you or did she know more than she said? Tell me in the comments. If you want part two, you know what to do. See you in the next What If?",
+  "video_id": "XOfYDK2Zefc",
+  "vtt_file": "XOfYDK2Zefc.en.vtt"
+}

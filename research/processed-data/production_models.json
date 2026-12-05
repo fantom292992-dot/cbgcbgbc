@@ -1,0 +1,261 @@
+[
+  {
+    "niche_slug": "extreme-survival-scenarios",
+    "niche_name": "Extreme Survival & What-If 3D Scenarios",
+    "stages_hours": {
+      "research": 1.5,
+      "scripting": 2.0,
+      "voice_recording": 0.75,
+      "visual_production": 3.5,
+      "editing": 2.0,
+      "thumbnail": 0.75,
+      "qc": 0.5
+    },
+    "total_hours_per_video": 11.0,
+    "weekly_output_capacity": "2 Long-Form videos/week (22 hrs) OR 1 LF + 3 Shorts/week (20 hrs)",
+    "estimated_cost_per_video_usd": 8.0,
+    "cost_breakdown": "Free Blender/Remotion/Three.js + own mic ($0) + optional $5-$8 AI image/SFX credits",
+    "best_tools": [
+      "Blender (low-poly capsule/environment rigs)",
+      "Remotion (timeline counters, day cards, oxygen bars)",
+      "AI image gen for 2D cutout props (Mr. Extinct style)",
+      "DaVinci Resolve / Premiere",
+      "Own English voiceover"
+    ],
+    "free_alternatives": [
+      "Blender 4.x ($0)",
+      "Remotion open-source ($0)",
+      "DaVinci Resolve Free ($0)",
+      "Audacity ($0)",
+      "Photopea / Figma Free ($0)"
+    ],
+    "automation_potential": "High (Remotion JSON-driven HUD/stat templates, reusable Blender island/room/ocean rigs)",
+    "human_creative_core": "Absurd/compelling survival logic, escalation twists, tight 165-171 WPM comedic/dramatic delivery, high-contrast thumbnail hook",
+    "technical_difficulty": "Medium",
+    "bottlenecks": [
+      "Custom per-episode 3D poses/environments if not kept modular (use Extinction Shift capsule-stickman or Mr. Extinct 2D cutout discipline)"
+    ],
+    "scalability_rating": "9/10",
+    "fits_budget_and_time": true
+  },
+  {
+    "niche_slug": "prehistoric-paleo-3d",
+    "niche_name": "Prehistoric & Paleontology 3D Creature Survival",
+    "stages_hours": {
+      "research": 1.5,
+      "scripting": 1.75,
+      "voice_recording": 0.75,
+      "visual_production": 3.5,
+      "editing": 1.75,
+      "thumbnail": 0.75,
+      "qc": 0.5
+    },
+    "total_hours_per_video": 10.5,
+    "weekly_output_capacity": "2 Long-Form videos/week + 2 Shorts cutdowns (24 hrs)",
+    "estimated_cost_per_video_usd": 10.0,
+    "cost_breakdown": "Amortized 3D creature packs / Sketchfab CC assets ($0-$10/vid) + Blender + Remotion ($0)",
+    "best_tools": [
+      "Blender (reusable rigged dino/marine biomes)",
+      "Three.js (automated scale comparison lineups)",
+      "Remotion (stat cards, oxygen/bite-force gauges)",
+      "Own English voiceover"
+    ],
+    "free_alternatives": [
+      "Blender ($0)",
+      "Sketchfab CC0/CC-BY paleo models ($0)",
+      "Three.js ($0)",
+      "DaVinci Resolve ($0)"
+    ],
+    "automation_potential": "Very High (build 3 base biomes: Ocean, Snowy Valley, City Street; swap rigged creature assets + Remotion stat plates)",
+    "human_creative_core": "Fossil accuracy, pass/fail survival narrative framing (never silent charts!), charismatic predator-scale thumbnails",
+    "technical_difficulty": "Medium",
+    "bottlenecks": [
+      "Week 1 upfront setup of 10-15 reusable creature rigs; fast once library exists"
+    ],
+    "scalability_rating": "8.5/10",
+    "fits_budget_and_time": true
+  },
+  {
+    "niche_slug": "monte-carlo-simulations",
+    "niche_name": "Large-Scale Computational & Physics Simulations",
+    "stages_hours": {
+      "research": 0.75,
+      "scripting": 1.25,
+      "voice_recording": 0.5,
+      "visual_production": 2.5,
+      "editing": 1.25,
+      "thumbnail": 0.5,
+      "qc": 0.5
+    },
+    "total_hours_per_video": 7.25,
+    "weekly_output_capacity": "3 Long-Form videos/week (21.75 hrs) OR 2 LF + 4 Shorts (23 hrs)",
+    "estimated_cost_per_video_usd": 3.0,
+    "cost_breakdown": "$0-$3 (Three.js/Python/Blender runs locally for free)",
+    "best_tools": [
+      "Three.js + headless Chromium/WebGL capture",
+      "Python simulation scripts",
+      "Blender Geometry Nodes / Rigid Body",
+      "Remotion live probability graphs",
+      "Own English voiceover"
+    ],
+    "free_alternatives": [
+      "Three.js ($0)",
+      "Python NumPy/Matplotlib ($0)",
+      "Blender ($0)",
+      "Remotion ($0)"
+    ],
+    "automation_potential": "Maximum (90% of visual footage is procedurally simulated from code parameters!)",
+    "human_creative_core": "Designing intriguing real-world/counterintuitive experiments ('We Sailed Titanic 1,000 Times') + mandatory engaging storytelling voiceover",
+    "technical_difficulty": "Medium-High (requires JavaScript/Three.js or Blender physics coding — direct match for this creator!)",
+    "bottlenecks": [
+      "Preventing visual monotony across episodes; requires changing 3D environments & framing the stakes verbally"
+    ],
+    "scalability_rating": "9.5/10",
+    "fits_budget_and_time": true
+  },
+  {
+    "niche_slug": "3d-engineering-explainers",
+    "niche_name": "3D Engineering & Industrial Explainers",
+    "stages_hours": {
+      "research": 2.5,
+      "scripting": 2.5,
+      "voice_recording": 1.0,
+      "visual_production": 5.5,
+      "editing": 2.25,
+      "thumbnail": 0.75,
+      "qc": 0.5
+    },
+    "total_hours_per_video": 15.0,
+    "weekly_output_capacity": "1.5 Long-Form videos/week (1 video every 4-5 days at 22-25 hrs/week)",
+    "estimated_cost_per_video_usd": 12.0,
+    "cost_breakdown": "Optional CAD/KitBash/BlenderMarket props amortized ($5-$12/vid) + local Blender render ($0)",
+    "best_tools": [
+      "Blender (clean stylized matte shaders & exploded cutaways)",
+      "Three.js (interactive particle/electron/signal flows)",
+      "Remotion (HUD gauges, pointer labels, equations)",
+      "Own English voiceover"
+    ],
+    "free_alternatives": [
+      "Blender ($0)",
+      "GrabCAD / Free3D mechanical parts ($0)",
+      "Three.js ($0)",
+      "Remotion ($0)"
+    ],
+    "automation_potential": "Moderate-High (reusable wire/electron/gear/PCB procedural shader nodes & Remotion label components)",
+    "human_creative_core": "Simplifying complex physics/engineering into crystal-clear visual metaphors and tight 165 WPM scripts",
+    "technical_difficulty": "High",
+    "bottlenecks": [
+      "3D modeling custom mechanisms takes longest; solved by keeping 8-12 min tighter episodes initially and reusing modular mechanical parts"
+    ],
+    "scalability_rating": "8/10",
+    "fits_budget_and_time": true
+  },
+  {
+    "niche_slug": "history-visual-docs",
+    "niche_name": "Visual & Animated History Documentaries",
+    "stages_hours": {
+      "research": 2.5,
+      "scripting": 2.25,
+      "voice_recording": 1.0,
+      "visual_production": 3.5,
+      "editing": 2.25,
+      "thumbnail": 0.75,
+      "qc": 0.5
+    },
+    "total_hours_per_video": 12.75,
+    "weekly_output_capacity": "1.5-2 Long-Form documentaries/week (25.5 hrs for 2)",
+    "estimated_cost_per_video_usd": 18.0,
+    "cost_breakdown": "AI illustration generation credits (~$10-$18 for 80-120 consistent comic-style frames) + Remotion/maps ($0)",
+    "best_tools": [
+      "Consistent-style AI illustration (Flux/Midjourney style-ref)",
+      "Remotion / Mapbox / Three.js animated troop & border maps",
+      "Hand-lettered comic overlay templates",
+      "Own English voiceover"
+    ],
+    "free_alternatives": [
+      "Local Flux/SDXL image generation ($0 GPU)",
+      "QGIS / Natural Earth vector maps ($0)",
+      "Wikimedia Commons public domain maps ($0)"
+    ],
+    "automation_potential": "High (batch-prompted scene plates + Remotion Ken Burns & map-arrow animation components)",
+    "human_creative_core": "Historical verification, narrative compression ('ENTIRE History in 17 Min'), gripping climax-first openings",
+    "technical_difficulty": "Low-Medium",
+    "bottlenecks": [
+      "Maintaining consistent historical illustration style & avoiding hallucinations in uniforms/maps"
+    ],
+    "scalability_rating": "8/10",
+    "fits_budget_and_time": true
+  },
+  {
+    "niche_slug": "internet-culture-docs",
+    "niche_name": "Internet Culture & Creator Documentaries",
+    "stages_hours": {
+      "research": 3.0,
+      "scripting": 2.5,
+      "voice_recording": 1.25,
+      "visual_production": 2.25,
+      "editing": 2.5,
+      "thumbnail": 0.75,
+      "qc": 0.5
+    },
+    "total_hours_per_video": 12.75,
+    "weekly_output_capacity": "1.5-2 Long-Form documentaries/week (25.5 hrs for 2)",
+    "estimated_cost_per_video_usd": 5.0,
+    "cost_breakdown": "$0-$5 (screenshots, public tweets/archived articles, Remotion motion cards, own voice)",
+    "best_tools": [
+      "Remotion (animated tweet/Reddit/headline evidence cards)",
+      "DaVinci Resolve",
+      "Optional Higgsfield persona/talking-head or faceless desk",
+      "Own English voiceover"
+    ],
+    "free_alternatives": [
+      "OBS / browser capture ($0)",
+      "Remotion ($0)",
+      "DaVinci Resolve ($0)"
+    ],
+    "automation_potential": "Moderate (Remotion automated tweet/article highlight generators)",
+    "human_creative_core": "Deep internet sleuthing, verifying primary sources, compelling investigative voice & ethical framing",
+    "technical_difficulty": "Low-Medium",
+    "bottlenecks": [
+      "Time spent verifying timelines & clearing third-party clip fair-use commentary ratios"
+    ],
+    "scalability_rating": "7/10",
+    "fits_budget_and_time": true
+  },
+  {
+    "niche_slug": "animated-storytelling",
+    "niche_name": "Stylized Animated Storytelling & Tales",
+    "stages_hours": {
+      "research": 1.0,
+      "scripting": 2.5,
+      "voice_recording": 1.0,
+      "visual_production": 8.0,
+      "editing": 2.5,
+      "thumbnail": 0.75,
+      "qc": 0.75
+    },
+    "total_hours_per_video": 16.5,
+    "weekly_output_capacity": "1 Long-Form short film every 5-6 days (at 21-25 hrs/week); faster for <60s Shorts",
+    "estimated_cost_per_video_usd": 24.0,
+    "cost_breakdown": "$15-$24 in AI video/image generation credits (Kling/Runway/Luma/Higgsfield) if doing cinematic AI sci-fi, or $0 in pure stylized Blender",
+    "best_tools": [
+      "Blender + AI-assisted keyframe/video generation",
+      "Higgsfield (optional character/face consistency)",
+      "Sound design / atmospheric SFX layering",
+      "Own voice acting"
+    ],
+    "free_alternatives": [
+      "Pure stylized Blender low-poly ($0)",
+      "Free SFX libraries (Freesound CC0)",
+      "DaVinci Resolve ($0)"
+    ],
+    "automation_potential": "Low-Moderate (requires tight per-shot artistic direction to avoid incoherent AI artifacts)",
+    "human_creative_core": "Original fiction writing, atmospheric pacing, audio-visual horror/sci-fi tension",
+    "technical_difficulty": "High",
+    "bottlenecks": [
+      "AI video generation credit burn easily approaches/exceeds $25/video cap on 8-10 min films; high shot-consistency effort"
+    ],
+    "scalability_rating": "6.5/10",
+    "fits_budget_and_time": true
+  }
+]

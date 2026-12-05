@@ -1,0 +1,111 @@
+{
+  "channel_id": "UCA9NLGmYjIJPblLEd1GeSyQ",
+  "channel_name": "Goldhaven Files",
+  "channel_url": "https://www.youtube.com/channel/UCA9NLGmYjIJPblLEd1GeSyQ",
+  "channel_handle": "@GoldhavenFiles",
+  "primary_niche": "business-finance-breakdowns",
+  "niches_seen": [
+    "business-finance-breakdowns"
+  ],
+  "subscriber_count": 1950,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 10,
+  "videos_tab_count": 10,
+  "shorts_tab_count": 0,
+  "median_views": 1900.0,
+  "mean_views": 2008.9,
+  "max_views": 5000,
+  "min_views": 389,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 5033,
+  "best_views_to_subs": 2.581,
+  "recent_videos": [
+    {
+      "video_id": "NbF-IGUWJcQ",
+      "title": "Volkswagen's Darkest Secret: The 365 Babies Who Never Came Home",
+      "url": "https://www.youtube.com/watch?v=NbF-IGUWJcQ",
+      "view_count": 389,
+      "duration_sec": 302,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jS7SagoQ-g4",
+      "title": "Why Gold Rises During Trade Wars: The US-China Billion-Dollar Battle",
+      "url": "https://www.youtube.com/watch?v=jS7SagoQ-g4",
+      "view_count": 1900,
+      "duration_sec": 362,
+      "tab": "videos"
+    },
+    {
+      "video_id": "a60KZEOMp58",
+      "title": "Dwayne Johnson Had Just $7 - How He Built a Global Empire",
+      "url": "https://www.youtube.com/watch?v=a60KZEOMp58",
+      "view_count": 1400,
+      "duration_sec": 333,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DatxmDR3Cnw",
+      "title": "From Poverty to Rolls-Royce: The Man Who Built a Legacy of Perfection",
+      "url": "https://www.youtube.com/watch?v=DatxmDR3Cnw",
+      "view_count": 3000,
+      "duration_sec": 325,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KD0g-roEyr0",
+      "title": "How FedEx Almost Went Bankrupt Before Becoming a Logistics Giant",
+      "url": "https://www.youtube.com/watch?v=KD0g-roEyr0",
+      "view_count": 5000,
+      "duration_sec": 391,
+      "tab": "videos"
+    },
+    {
+      "video_id": "X0dKWOWZVME",
+      "title": "NVIDIA Almost Failed - Then Its Biggest Bet Changed Everything",
+      "url": "https://www.youtube.com/watch?v=X0dKWOWZVME",
+      "view_count": 2400,
+      "duration_sec": 366,
+      "tab": "videos"
+    },
+    {
+      "video_id": "F-GWh5zoR8I",
+      "title": "Amazon Lost Money for Years—Then Built an Empire",
+      "url": "https://www.youtube.com/watch?v=F-GWh5zoR8I",
+      "view_count": 1000,
+      "duration_sec": 301,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-YyIeRygQHQ",
+      "title": "Ferrari Insulted Him. He Built Lamborghini to Compete.",
+      "url": "https://www.youtube.com/watch?v=-YyIeRygQHQ",
+      "view_count": 2100,
+      "duration_sec": 422,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JP8f594n0Nk",
+      "title": "Google Bought YouTube for $1.65 Billion—Now It Makes $60B a Year",
+      "url": "https://www.youtube.com/watch?v=JP8f594n0Nk",
+      "view_count": 1900,
+      "duration_sec": 321,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3afPPK62lwk",
+      "title": "Shark Tank Rejected Him | Then Amazon Bought His Company",
+      "url": "https://www.youtube.com/watch?v=3afPPK62lwk",
+      "view_count": 1000,
+      "duration_sec": 272,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:34Z",
+  "data_source": "youtube_public_ytdlp"
+}

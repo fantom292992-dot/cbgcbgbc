@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC8rLcwA54BVLI66wGuyA6nw",
+  "channel_name": "Samuraibar",
+  "channel_url": "https://www.youtube.com/channel/UC8rLcwA54BVLI66wGuyA6nw",
+  "channel_handle": "@samuraibarvidessays",
+  "primary_niche": "gaming-essays-challenges",
+  "niches_seen": [
+    "gaming-essays-challenges"
+  ],
+  "subscriber_count": 2460,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 863.5,
+  "mean_views": 13393.8,
+  "max_views": 232000,
+  "min_views": 410,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 1,
+  "strong_hits_100k": 1,
+  "repeatability_status": "isolated_viral",
+  "discovered_video_count": 1,
+  "best_discovered_views": 232787,
+  "best_views_to_subs": 94.629,
+  "recent_videos": [
+    {
+      "video_id": "pZf_BUMT3zA",
+      "title": "Rockstar Games' America | GTA Video Essay",
+      "url": "https://www.youtube.com/watch?v=pZf_BUMT3zA",
+      "view_count": 232000,
+      "duration_sec": 1800,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KTNnhJXXmbA",
+      "title": "Expedition 33 is a Studio Ghibli Movie | Video Essay",
+      "url": "https://www.youtube.com/watch?v=KTNnhJXXmbA",
+      "view_count": 1000,
+      "duration_sec": 1140,
+      "tab": "videos"
+    },
+    {
+      "video_id": "U9jj0vwTVwU",
+      "title": "Why is Everything Goonerbait?",
+      "url": "https://www.youtube.com/watch?v=U9jj0vwTVwU",
+      "view_count": 490,
+      "duration_sec": 762,
+      "tab": "videos"
+    },
+    {
+      "video_id": "T-BTPLEeIFM",
+      "title": "How Religion Shaped Daredevil | Video Essay",
+      "url": "https://www.youtube.com/watch?v=T-BTPLEeIFM",
+      "view_count": 9600,
+      "duration_sec": 1683,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iwPulfblDjQ",
+      "title": "Strangers in Strange Lands | Shogun & Lawrence of Arabia Analysis",
+      "url": "https://www.youtube.com/watch?v=iwPulfblDjQ",
+      "view_count": 528,
+      "duration_sec": 1340,
+      "tab": "videos"
+    },
+    {
+      "video_id": "fqqRYWrEF7M",
+      "title": "Elon Musk & Empathy | Video Essay",
+      "url": "https://www.youtube.com/watch?v=fqqRYWrEF7M",
+      "view_count": 745,
+      "duration_sec": 710,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9JVzBMlRT2E",
+      "title": "Can Things Change? | Video Essay",
+      "url": "https://www.youtube.com/watch?v=9JVzBMlRT2E",
+      "view_count": 3200,
+      "duration_sec": 660,
+      "tab": "videos"
+    },
+    {
+      "video_id": "r_YydHNpxio",
+      "title": "What Makes A Martyr? | Video Essay",
+      "url": "https://www.youtube.com/watch?v=r_YydHNpxio",
+      "view_count": 577,
+      "duration_sec": 1090,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EtUr9rrjP4g",
+      "title": "When Reality Breaks Fiction | House of the Dragon Season 2 Episode 2 Discussion",
+      "url": "https://www.youtube.com/watch?v=EtUr9rrjP4g",
+      "view_count": 946,
+      "duration_sec": 315,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JXNfzV0nmZs",
+      "title": "Regret in Scavengers Reign",
+      "url": "https://www.youtube.com/watch?v=JXNfzV0nmZs",
+      "view_count": 1100,
+      "duration_sec": 450,
+      "tab": "videos"
+    },
+    {
+      "video_id": "W_f1LF63DLc",
+      "title": "Invincible's Main Issue | Season 2  SPOILER Review",
+      "url": "https://www.youtube.com/watch?v=W_f1LF63DLc",
+      "view_count": 732,
+      "duration_sec": 490,
+      "tab": "videos"
+    },
+    {
+      "video_id": "I0kpoDIefi8",
+      "title": "Attack on Titan's True Freedom",
+      "url": "https://www.youtube.com/watch?v=I0kpoDIefi8",
+      "view_count": 582,
+      "duration_sec": 1080,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zT1iQb0VSX4",
+      "title": "Feminism in Fiction | Video Essay",
+      "url": "https://www.youtube.com/watch?v=zT1iQb0VSX4",
+      "view_count": 879,
+      "duration_sec": 1410,
+      "tab": "videos"
+    },
+    {
+      "video_id": "weLwaRnAwAs",
+      "title": "The Point of Perfect Blue | Unraveling Illusions Part Two",
+      "url": "https://www.youtube.com/watch?v=weLwaRnAwAs",
+      "view_count": 848,
+      "duration_sec": 1010,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Kcio9vIvo5I",
+      "title": "Ahsoka's Message of Hope | 'Shadow Warrior' Discussion",
+      "url": "https://www.youtube.com/watch?v=Kcio9vIvo5I",
+      "view_count": 410,
+      "duration_sec": 450,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gXEWTqB3RBk",
+      "title": "Belle: Authenticity in a Digital World | Unraveling Illusions Part One",
+      "url": "https://www.youtube.com/watch?v=gXEWTqB3RBk",
+      "view_count": 1000,
+      "duration_sec": 890,
+      "tab": "videos"
+    },
+    {
+      "video_id": "g0ZRooHDv6U",
+      "title": "The Force of Loss | Jedi Survivor Analysis",
+      "url": "https://www.youtube.com/watch?v=g0ZRooHDv6U",
+      "view_count": 760,
+      "duration_sec": 1240,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GpcRxx8nICY",
+      "title": "NETFLIX Is Killing Itself | #SaveWarriorNun",
+      "url": "https://www.youtube.com/watch?v=GpcRxx8nICY",
+      "view_count": 2300,
+      "duration_sec": 330,
+      "tab": "videos"
+    },
+    {
+      "video_id": "7BujlCF3TNI",
+      "title": "The Humanity of Andor (Video Essay)",
+      "url": "https://www.youtube.com/watch?v=7BujlCF3TNI",
+      "view_count": 579,
+      "duration_sec": 300,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8YPRnvwwUAE",
+      "title": "The Last of Us' Perfect Change: Sam & Henry Scene",
+      "url": "https://www.youtube.com/watch?v=8YPRnvwwUAE",
+      "view_count": 9600,
+      "duration_sec": 120,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:10Z",
+  "data_source": "youtube_public_ytdlp"
+}

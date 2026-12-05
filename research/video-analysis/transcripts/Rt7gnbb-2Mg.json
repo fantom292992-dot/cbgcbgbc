@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 78,
+  "word_count": 540,
+  "words_per_minute": 88.5,
+  "hook_0_3s": "",
+  "hook_3_5s": "",
+  "hook_5_10s": "",
+  "hook_10_30s": "Nets stopped working before I was born. Whatever lives in these waters now chews right through them, so they send men down instead. Men are cheaper than nets. There's towers like this all over the world, coral coming up out of the trenches like dead trees.",
+  "hook_30_60s": "There's towers like this all over the world, coral coming up out of the trenches like dead trees. Nobody's ever touched the bottom. Nobody that came back, anyway. Thing is, a man's legs give out halfway down. So we cut them off and bolt on steel. I'm still paying for mine. All that for a stone. If you're lucky, you find one deep down the sides, and the ink inside still moves. You crack it, put the ink under your tongue, and you forget. A face. A day.",
+  "cues_sample": [
+    {
+      "start": 14.2,
+      "end": 16.35,
+      "text": "Nets stopped working before I was born."
+    },
+    {
+      "start": 17.03,
+      "end": 19.93,
+      "text": "Whatever lives in these waters now chews right through them,"
+    },
+    {
+      "start": 20.51,
+      "end": 22.51,
+      "text": "so they send men down instead."
+    },
+    {
+      "start": 23.31,
+      "end": 25.2,
+      "text": "Men are cheaper than nets."
+    },
+    {
+      "start": 27.9,
+      "end": 30.16,
+      "text": "There's towers like this all over the world,"
+    },
+    {
+      "start": 30.42,
+      "end": 33.22,
+      "text": "coral coming up out of the trenches like dead trees."
+    },
+    {
+      "start": 33.8,
+      "end": 35.41,
+      "text": "Nobody's ever touched the bottom."
+    },
+    {
+      "start": 36.27,
+      "end": 38.31,
+      "text": "Nobody that came back, anyway."
+    },
+    {
+      "start": 40.0,
+      "end": 42.52,
+      "text": "Thing is, a man's legs give out halfway down."
+    },
+    {
+      "start": 43.11,
+      "end": 45.41,
+      "text": "So we cut them off and bolt on steel."
+    },
+    {
+      "start": 46.21,
+      "end": 47.99,
+      "text": "I'm still paying for mine."
+    },
+    {
+      "start": 48.11,
+      "end": 49.43,
+      "text": "All that for a stone."
+    },
+    {
+      "start": 50.05,
+      "end": 53.1,
+      "text": "If you're lucky, you find one deep down the sides,"
+    },
+    {
+      "start": 53.26,
+      "end": 55.59,
+      "text": "and the ink inside still moves."
+    },
+    {
+      "start": 55.83,
+      "end": 59.47,
+      "text": "You crack it, put the ink under your tongue, and you forget."
+    },
+    {
+      "start": 60.15,
+      "end": 61.12,
+      "text": "A face. A day."
+    },
+    {
+      "start": 61.16,
+      "end": 65.18,
+      "text": "A whole year, if you take enough."
+    },
+    {
+      "start": 71.3,
+      "end": 72.46,
+      "text": "There's always a buyer."
+    },
+    {
+      "start": 73.12,
+      "end": 76.78,
+      "text": "Everybody's carrying something they want to forget."
+    },
+    {
+      "start": 76.81,
+      "end": 78.77,
+      "text": "One stone feeds my family till spring,"
+    },
+    {
+      "start": 79.09,
+      "end": 81.54,
+      "text": "and my boy still thinks I catch fish."
+    },
+    {
+      "start": 81.61,
+      "end": 83.04,
+      "text": "Never tried one myself."
+    },
+    {
+      "start": 83.71,
+      "end": 85.16,
+      "text": "Some nights I want to, I won't lie."
+    },
+    {
+      "start": 85.38,
+      "end": 90.73,
+      "text": "But a stone's worth more in a buyer's hand than under my tongue."
+    },
+    {
+      "start": 91.91,
+      "end": 94.48,
+      "text": "And nobody goes down without a machine up top."
+    },
+    {
+      "start": 95.06,
+      "end": 99.02,
+      "text": "It reads the weather, the currents, whatever's sleeping below."
+    },
+    {
+      "start": 99.21,
+      "end": 103.33,
+      "text": "We dress them, give them names. Ours is Sam."
+    },
+    {
+      "start": 104.19,
+      "end": 106.97,
+      "text": "I've told Sam things I never told my wife."
+    },
+    {
+      "start": 107.61,
+      "end": 110.07,
+      "text": "Up here, a man's worth what he brings up."
+    },
+    {
+      "start": 110.93,
+      "end": 113.06,
+      "text": "Down there, he's just weight."
+    },
+    {
+      "start": 114.6,
+      "end": 116.89,
+      "text": "And every time I go down, there's something under me."
+    },
+    {
+      "start": 117.51,
+      "end": 118.51,
+      "text": "Not a sound."
+    },
+    {
+      "start": 119.3,
+      "end": 121.14,
+      "text": "More like being listened to."
+    },
+    {
+      "start": 122.4,
+      "end": 124.24,
+      "text": "Nobody knows what lives down here."
+    },
+    {
+      "start": 124.92,
+      "end": 127.8,
+      "text": "Some of it eats you, some of it just watches."
+    },
+    {
+      "start": 128.63,
+      "end": 130.57,
+      "text": "Like it's deciding who gets a stone,"
+    },
+    {
+      "start": 130.71,
+      "end": 132.52,
+      "text": "and who doesn't come back up."
+    },
+    {
+      "start": 133.6,
+      "end": 135.37,
+      "text": "I never told Sam any of this."
+    },
+    {
+      "start": 136.21,
+      "end": 138.37,
+      "text": "Sam would only try to measure it."
+    },
+    {
+      "start": 141.51,
+      "end": 142.95,
+      "text": "And then there's the giants."
+    },
+    {
+      "start": 143.6,
+      "end": 146.14,
+      "text": "Crews swear they've seen one out past the shelf,"
+    },
+    {
+      "start": 146.25,
+      "end": 147.55,
+      "text": "walking the sea floor."
+    },
+    {
+      "start": 148.37,
+      "end": 151.19,
+      "text": "And everything in the water just gets out of its way."
+    },
+    {
+      "start": 162.5,
+      "end": 165.2,
+      "text": "One boat came back saying everything down there stopped,"
+    },
+    {
+      "start": 166.1,
+      "end": 167.99,
+      "text": "and turned to watch it pass."
+    },
+    {
+      "start": 168.4,
+      "end": 170.84,
+      "text": "They say the weather goes mad when one's close."
+    },
+    {
+      "start": 171.4,
+      "end": 173.62,
+      "text": "Storms out of nowhere, then nothing."
+    },
+    {
+      "start": 174.28,
+      "end": 177.95,
+      "text": "Some swear they've seen one just vanish."
+    },
+    {
+      "start": 178.24,
+      "end": 180.16,
+      "text": "Me? I've only heard the stories."
+    },
+    {
+      "start": 180.5,
+      "end": 182.65,
+      "text": "That day, the weather went mad."
+    },
+    {
+      "start": 183.29,
+      "end": 185.29,
+      "text": "And Sam said the reef was sleeping."
+    },
+    {
+      "start": 185.95,
+      "end": 187.5,
+      "text": "Said I had time."
+    },
+    {
+      "start": 189.31,
+      "end": 190.33,
+      "text": "And I believed it."
+    },
+    {
+      "start": 191.01,
+      "end": 194.32,
+      "text": "That machine can hear a heart beating on the far side of the reef."
+    },
+    {
+      "start": 195.1,
+      "end": 196.81,
+      "text": "Didn't hear a thing that day."
+    },
+    {
+      "start": 206.01,
+      "end": 207.76,
+      "text": "Most dives, you come up empty."
+    },
+    {
+      "start": 208.66,
+      "end": 210.59,
+      "text": "And you go down again anyway."
+    },
+    {
+      "start": 212.63,
+      "end": 215.81,
+      "text": "The stones are always one breath deeper than your air."
+    },
+    {
+      "start": 225.29,
+      "end": 227.18,
+      "text": "So I went one breath deeper."
+    },
+    {
+      "start": 228.04,
+      "end": 229.24,
+      "text": "And found him."
+    }
+  ],
+  "full_text": "Nets stopped working before I was born. Whatever lives in these waters now chews right through them, so they send men down instead. Men are cheaper than nets. There's towers like this all over the world, coral coming up out of the trenches like dead trees. Nobody's ever touched the bottom. Nobody that came back, anyway. Thing is, a man's legs give out halfway down. So we cut them off and bolt on steel. I'm still paying for mine. All that for a stone. If you're lucky, you find one deep down the sides, and the ink inside still moves. You crack it, put the ink under your tongue, and you forget. A face. A day. A whole year, if you take enough. There's always a buyer. Everybody's carrying something they want to forget. One stone feeds my family till spring, and my boy still thinks I catch fish. Never tried one myself. Some nights I want to, I won't lie. But a stone's worth more in a buyer's hand than under my tongue. And nobody goes down without a machine up top. It reads the weather, the currents, whatever's sleeping below. We dress them, give them names. Ours is Sam. I've told Sam things I never told my wife. Up here, a man's worth what he brings up. Down there, he's just weight. And every time I go down, there's something under me. Not a sound. More like being listened to. Nobody knows what lives down here. Some of it eats you, some of it just watches. Like it's deciding who gets a stone, and who doesn't come back up. I never told Sam any of this. Sam would only try to measure it. And then there's the giants. Crews swear they've seen one out past the shelf, walking the sea floor. And everything in the water just gets out of its way. One boat came back saying everything down there stopped, and turned to watch it pass. They say the weather goes mad when one's close. Storms out of nowhere, then nothing. Some swear they've seen one just vanish. Me? I've only heard the stories. That day, the weather went mad. And Sam said the reef was sleeping. Said I had time. And I believed it. That machine can hear a heart beating on the far side of the reef. Didn't hear a thing that day. Most dives, you come up empty. And you go down again anyway. The stones are always one breath deeper than your air. So I went one breath deeper. And found him. Another boat's man. His lamp still burning. His machine up top was still waiting on him. He did the hard part. I just took it. I had what I came for. Down here, the dead don't stay long. Something always comes for them. Sam said the reef was sleeping. It wasn't a reef. No air left. The machine didn't panic. It just pulled. A machine doesn't drink, doesn't lie. And it doesn't die on you. Up here, a man's worth what he brings up. And I left the dead man down there. I came up with a stone, and his face in my head. Only one of them I can sell.",
+  "video_id": "Rt7gnbb-2Mg",
+  "vtt_file": "Rt7gnbb-2Mg.en-US.vtt"
+}

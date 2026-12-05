@@ -1,0 +1,159 @@
+{
+  "channel_id": "UCajCRRSirKAyuTI-5t5XLCw",
+  "channel_name": "Mapocalypse",
+  "channel_url": "https://www.youtube.com/channel/UCajCRRSirKAyuTI-5t5XLCw",
+  "channel_handle": "@MapocaIypse",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 17000,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 16,
+  "videos_tab_count": 16,
+  "shorts_tab_count": 0,
+  "median_views": 63500.0,
+  "mean_views": 148518.8,
+  "max_views": 605000,
+  "min_views": 7100,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 11,
+  "strong_hits_20k": 13,
+  "strong_hits_100k": 6,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 605718,
+  "best_views_to_subs": 35.63,
+  "recent_videos": [
+    {
+      "video_id": "UOOlNape5c4",
+      "title": "I Simulated the First Interstellar Flight to Proxima Centauri (3D)",
+      "url": "https://www.youtube.com/watch?v=UOOlNape5c4",
+      "view_count": 128000,
+      "duration_sec": 2111,
+      "tab": "videos"
+    },
+    {
+      "video_id": "akvCI31Qq2U",
+      "title": "I Simulated a Black Hole Hitting Earth in 3D, Day by Day",
+      "url": "https://www.youtube.com/watch?v=akvCI31Qq2U",
+      "view_count": 605000,
+      "duration_sec": 2074,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-wsm1jcJ0zw",
+      "title": "I Simulated WW2 With the USSR on the Axis Side",
+      "url": "https://www.youtube.com/watch?v=-wsm1jcJ0zw",
+      "view_count": 144000,
+      "duration_sec": 3421,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nzBsfTcxMJY",
+      "title": "I Simulated a New Ice Age",
+      "url": "https://www.youtube.com/watch?v=nzBsfTcxMJY",
+      "view_count": 68000,
+      "duration_sec": 2531,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LqvlFsTaZgE",
+      "title": "I Simulated Yellowstone Erupting, Day by Day",
+      "url": "https://www.youtube.com/watch?v=LqvlFsTaZgE",
+      "view_count": 533000,
+      "duration_sec": 2746,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sw-lAgx-jC0",
+      "title": "I Simulated a 3D Alien Invasion",
+      "url": "https://www.youtube.com/watch?v=sw-lAgx-jC0",
+      "view_count": 41000,
+      "duration_sec": 2401,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wr4G4YSq7ws",
+      "title": "I Simulated a War Between NATO and the USSR — Who Wins?",
+      "url": "https://www.youtube.com/watch?v=wr4G4YSq7ws",
+      "view_count": 396000,
+      "duration_sec": 2424,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ENRSioBoj5k",
+      "title": "What If Earth Was a Game Server — and It Was Crashing?",
+      "url": "https://www.youtube.com/watch?v=ENRSioBoj5k",
+      "view_count": 7100,
+      "duration_sec": 2444,
+      "tab": "videos"
+    },
+    {
+      "video_id": "W9KNMf_f48c",
+      "title": "What If a Microbe From Mars Threatened Humanity? I Simulated How We Beat It",
+      "url": "https://www.youtube.com/watch?v=W9KNMf_f48c",
+      "view_count": 24000,
+      "duration_sec": 2418,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Lq4Hxs_oifk",
+      "title": "What Happened to the People Who Moved to Mars? AI Simulated Their Fate",
+      "url": "https://www.youtube.com/watch?v=Lq4Hxs_oifk",
+      "view_count": 31000,
+      "duration_sec": 2745,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lbpKeefcRDc",
+      "title": "What Happens After an Asteroid Hits Earth? I Simulated 93 Years",
+      "url": "https://www.youtube.com/watch?v=lbpKeefcRDc",
+      "view_count": 54000,
+      "duration_sec": 2271,
+      "tab": "videos"
+    },
+    {
+      "video_id": "k4KBSW_WxFI",
+      "title": "An Asteroid Is Coming and Only 1 Million Can Leave for Mars. I Simulated It",
+      "url": "https://www.youtube.com/watch?v=k4KBSW_WxFI",
+      "view_count": 59000,
+      "duration_sec": 2471,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Gay1cCSPfwM",
+      "title": "What If the Carrington Event Happened Today? I Simulated It",
+      "url": "https://www.youtube.com/watch?v=Gay1cCSPfwM",
+      "view_count": 11000,
+      "duration_sec": 1625,
+      "tab": "videos"
+    },
+    {
+      "video_id": "kPRf95iubXA",
+      "title": "What If the Black Death Came Back by Sea? I Simulated It",
+      "url": "https://www.youtube.com/watch?v=kPRf95iubXA",
+      "view_count": 8200,
+      "duration_sec": 1690,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xKzio6wSMPw",
+      "title": "I Simulated a Zombie Apocalypse, Day by Day",
+      "url": "https://www.youtube.com/watch?v=xKzio6wSMPw",
+      "view_count": 78000,
+      "duration_sec": 1804,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rST7kQtForw",
+      "title": "I Simulated World War III Until It Went Nuclear",
+      "url": "https://www.youtube.com/watch?v=rST7kQtForw",
+      "view_count": 189000,
+      "duration_sec": 1836,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:58Z",
+  "data_source": "youtube_public_ytdlp"
+}

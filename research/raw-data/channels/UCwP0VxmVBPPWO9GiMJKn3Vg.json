@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCwP0VxmVBPPWO9GiMJKn3Vg",
+  "channel_name": "Techie Sapien",
+  "channel_url": "https://www.youtube.com/channel/UCwP0VxmVBPPWO9GiMJKn3Vg",
+  "channel_handle": "@TechieSapien",
+  "primary_niche": "cybersecurity-forensics",
+  "niches_seen": [
+    "cybersecurity-forensics"
+  ],
+  "subscriber_count": 184000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 25,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 20,
+  "median_views": 7150.0,
+  "mean_views": 23504.2,
+  "max_views": 144000,
+  "min_views": 1100,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 5,
+  "strong_hits_100k": 2,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 3105455,
+  "best_views_to_subs": 16.877,
+  "recent_videos": [
+    {
+      "video_id": "_4AJw2gRIOE",
+      "title": "AI Has a Heat Problem. This Is How Engineers Are Fixing It",
+      "url": "https://www.youtube.com/watch?v=_4AJw2gRIOE",
+      "view_count": 1100,
+      "duration_sec": 468,
+      "tab": "videos"
+    },
+    {
+      "video_id": "czwaszTTPyc",
+      "title": "How to Make Product Ads With a Free AI Video Editor (invideo editor)",
+      "url": "https://www.youtube.com/watch?v=czwaszTTPyc",
+      "view_count": 5200,
+      "duration_sec": 372,
+      "tab": "videos"
+    },
+    {
+      "video_id": "szmI6NuRwgA",
+      "title": "How I Made a Cinematic Channel Trailer With Free Invideo Timeline Editor",
+      "url": "https://www.youtube.com/watch?v=szmI6NuRwgA",
+      "view_count": 7400,
+      "duration_sec": 308,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Jgh6wOptoVA",
+      "title": "I Made My Channel Trailer With Claude Opus 5.5 (Single Prompt)",
+      "url": "https://www.youtube.com/watch?v=Jgh6wOptoVA",
+      "view_count": null,
+      "duration_sec": 45,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tHAAJTT2NxY",
+      "title": "Raw Phone Clips to First Cut With an AI Video Editor (invideo editor)",
+      "url": "https://www.youtube.com/watch?v=tHAAJTT2NxY",
+      "view_count": 5200,
+      "duration_sec": 347,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eudkk2zsILQ",
+      "title": "I Created an Entire Music Video With AI From One Prompt 🤯",
+      "url": "https://www.youtube.com/watch?v=eudkk2zsILQ",
+      "view_count": 6900,
+      "duration_sec": 621,
+      "tab": "videos"
+    },
+    {
+      "video_id": "92fRlsUO1Bg",
+      "title": "n8n Cloud vs Self Hosted n8n Full Bluehost VPS Setup Tutorial",
+      "url": "https://www.youtube.com/watch?v=92fRlsUO1Bg",
+      "view_count": 10000,
+      "duration_sec": 328,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yUQe09i1viQ",
+      "title": "How to Create AI Historical Documentaries Using One AI Video Agent | Flova AI Tutorial",
+      "url": "https://www.youtube.com/watch?v=yUQe09i1viQ",
+      "view_count": 10000,
+      "duration_sec": 548,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vZuYdz5Yabk",
+      "title": "AI Writes Your Code. Who Fixes the Tech Debt?🤯 | Repowise AI",
+      "url": "https://www.youtube.com/watch?v=vZuYdz5Yabk",
+      "view_count": 10000,
+      "duration_sec": 201,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XIzw5tZzgo4",
+      "title": "I Tested Pollo AI to Make Ads From Just a Photo… Insane Results",
+      "url": "https://www.youtube.com/watch?v=XIzw5tZzgo4",
+      "view_count": 13000,
+      "duration_sec": 489,
+      "tab": "videos"
+    },
+    {
+      "video_id": "be4Rn0R42E4",
+      "title": "This AI Instantly Creates Full Presentations From One Line | Oreate AI",
+      "url": "https://www.youtube.com/watch?v=be4Rn0R42E4",
+      "view_count": 10000,
+      "duration_sec": 241,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lKxlsr_soLc",
+      "title": "I Tried Making a Mini Movie with AI (Cinema Studio 2.0)",
+      "url": "https://www.youtube.com/watch?v=lKxlsr_soLc",
+      "view_count": 3100,
+      "duration_sec": 443,
+      "tab": "videos"
+    },
+    {
+      "video_id": "feaKTgMbnrI",
+      "title": "Seedance 2.0 EXPOSED The Future of Cinematic AI",
+      "url": "https://www.youtube.com/watch?v=feaKTgMbnrI",
+      "view_count": 3800,
+      "duration_sec": 397,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Sr5VWq07_uc",
+      "title": "I Created an AI Influencer That Makes Money🤑$$ (Here's How)",
+      "url": "https://www.youtube.com/watch?v=Sr5VWq07_uc",
+      "view_count": 12000,
+      "duration_sec": 470,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FLT3KpwiETU",
+      "title": "This AI Tool Feels Like a Real Film Studio🤯🔥 (Higgsfield Review)",
+      "url": "https://www.youtube.com/watch?v=FLT3KpwiETU",
+      "view_count": 3200,
+      "duration_sec": 517,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xgmCczl-yGw",
+      "title": "I Tried Higgsfield Cinema Studio🔥| Film Shots in Minutes",
+      "url": "https://www.youtube.com/watch?v=xgmCczl-yGw",
+      "view_count": 4300,
+      "duration_sec": 486,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BcISHaidIaA",
+      "title": "I Tested Kling O1 Inside Higgsfield & It Changed AI Video Editing 🤯",
+      "url": "https://www.youtube.com/watch?v=BcISHaidIaA",
+      "view_count": 2800,
+      "duration_sec": 454,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LCsHKp14Us8",
+      "title": "I Tried Google’s New Nano Banana Pro on Higgsfield AI & WOW!🤯",
+      "url": "https://www.youtube.com/watch?v=LCsHKp14Us8",
+      "view_count": 2800,
+      "duration_sec": 463,
+      "tab": "videos"
+    },
+    {
+      "video_id": "my7QL2i1MGU",
+      "title": "Higgsfield Teams Explained — The Ultimate AI Workspace for Creators (Win $100K!)",
+      "url": "https://www.youtube.com/watch?v=my7QL2i1MGU",
+      "view_count": 1200,
+      "duration_sec": 512,
+      "tab": "videos"
+    },
+    {
+      "video_id": "24FpVezcAKo",
+      "title": "Higgsfield Face Swap Complete Guide – Swap Any Face in One Click!",
+      "url": "https://www.youtube.com/watch?v=24FpVezcAKo",
+      "view_count": 3100,
+      "duration_sec": 486,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:40Z",
+  "data_source": "youtube_public_ytdlp"
+}

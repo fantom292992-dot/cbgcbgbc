@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCuuDxY7MzhRDCoZlDrfrCdg",
+  "channel_name": "technology",
+  "channel_url": "https://www.youtube.com/channel/UCuuDxY7MzhRDCoZlDrfrCdg",
+  "channel_handle": "@technology-j9h",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments"
+  ],
+  "subscriber_count": 59800,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 21,
+  "videos_tab_count": 1,
+  "shorts_tab_count": 20,
+  "median_views": 48000,
+  "mean_views": 1533026.5,
+  "max_views": 20000000,
+  "min_views": 356,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 15,
+  "strong_hits_100k": 5,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 9541507,
+  "best_views_to_subs": 159.557,
+  "recent_videos": [
+    {
+      "video_id": "YPR_caQlwNE",
+      "title": "Portable white Board and Table, Only ₹550!😮||WATCH THIS VIDEO🎥|| FULL EXPLANATION ",
+      "url": "https://www.youtube.com/watch?v=YPR_caQlwNE",
+      "view_count": 356,
+      "duration_sec": 214,
+      "tab": "videos"
+    },
+    {
+      "video_id": "T7pBDBdOiaU",
+      "title": "Blades Over Bullets☠️ A New Concept in Robotic Warfare #battlefield #battlefieldcommunity #war",
+      "url": "https://www.youtube.com/shorts/T7pBDBdOiaU",
+      "view_count": 3400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "rEwFKTyNfhU",
+      "title": "Chinese student builds real-life Iron Man- style mech suit #lybotics #robotswarm #feedingrobot",
+      "url": "https://www.youtube.com/shorts/rEwFKTyNfhU",
+      "view_count": 7200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "16CoY3JX5q8",
+      "title": "China built a trackless train guided by sensors instead of rails # #autonomoustrains #china #tech",
+      "url": "https://www.youtube.com/shorts/16CoY3JX5q8",
+      "view_count": 6400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "HQK7CLnqcJ4",
+      "title": "This Mushroom Is Playing A Keyboard#sentif #advancedtechnology # #techworld #music #mushroomscience",
+      "url": "https://www.youtube.com/shorts/HQK7CLnqcJ4",
+      "view_count": 1800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "PtuNd39uLho",
+      "title": "Chinese inventor develops flying sword drones controlled through simple hand gestures #technology",
+      "url": "https://www.youtube.com/shorts/PtuNd39uLho",
+      "view_count": 42000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "SQMaK-V-N4M",
+      "title": "Restoring Snakes' Legs With the power 💪 of Technology #innovation #technology",
+      "url": "https://www.youtube.com/shorts/SQMaK-V-N4M",
+      "view_count": 58000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "iiY_q7Xjs84",
+      "title": "water controlled by code 😮|| amazing👍 #watercontrol #codemasters #technews",
+      "url": "https://www.youtube.com/shorts/iiY_q7Xjs84",
+      "view_count": 8400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "iRE8Ao0xE-M",
+      "title": "Huawei built an external camera module with its own sensor and a 24-240mm equivalent zoom #huawei",
+      "url": "https://www.youtube.com/shorts/iRE8Ao0xE-M",
+      "view_count": 56000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "3fVKe4k-_YA",
+      "title": "Engineers Can Now Send Objects Into Space Without Lighting A Single Drop Of Fuel #engineerchange",
+      "url": "https://www.youtube.com/shorts/3fVKe4k-_YA",
+      "view_count": 41000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "WbmGV8zgOUw",
+      "title": "This flapping-wing robot moves through air and water without separate propulsion systems #aerobotics",
+      "url": "https://www.youtube.com/shorts/WbmGV8zgOUw",
+      "view_count": 33000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "xCEkA5BsTVw",
+      "title": "Linkerbot's robotic hand uses tendon-driven fingers for fast, precise movements #innovation",
+      "url": "https://www.youtube.com/shorts/xCEkA5BsTVw",
+      "view_count": 48000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "GuArGJZDYsE",
+      "title": "Chinese guy built an Al-powered Auto-Aiming Trash Can",
+      "url": "https://www.youtube.com/shorts/GuArGJZDYsE",
+      "view_count": 1400000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "cmXZK_gD0SU",
+      "title": "China's \"rooftop rain\" tech can drop building temperatures by 8°C #chinarooftoprain  #coolroofs",
+      "url": "https://www.youtube.com/shorts/cmXZK_gD0SU",
+      "view_count": 154000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "EkqJjQKPfes",
+      "title": "This flying car concept can detach from its wheels and take to the skies #flyingvehicle #flyingcar",
+      "url": "https://www.youtube.com/shorts/EkqJjQKPfes",
+      "view_count": 77000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "sGwTmCGcvqU",
+      "title": "China Controlling AI Cars with Gestures 🇨🇳 #chinaaicars #innovation #futuretech #technews",
+      "url": "https://www.youtube.com/shorts/sGwTmCGcvqU",
+      "view_count": 9500000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "JkYNRQTyYcE",
+      "title": "CHINA DEVELOPS ROBOTIC FISH FOR UNDERWATER SURVEILLANCE #fishrobot #ai",
+      "url": "https://www.youtube.com/shorts/JkYNRQTyYcE",
+      "view_count": 69000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "koMAJerKJ5Y",
+      "title": "China is using robots to park cars with incredible precision #parks #roboticsnews",
+      "url": "https://www.youtube.com/shorts/koMAJerKJ5Y",
+      "view_count": 20000000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "j8grsyasN94",
+      "title": "Engineers built a robot that can switch between walking and rolling#robot #robotics #robotassisted",
+      "url": "https://www.youtube.com/shorts/j8grsyasN94",
+      "view_count": 598000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "BfnJiRlhjws",
+      "title": "This bicycle turns part of its own frame into an anti-theft lock #bicyclesafety #bicyclists #cycling",
+      "url": "https://www.youtube.com/shorts/BfnJiRlhjws",
+      "view_count": 34000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:48Z",
+  "data_source": "youtube_public_ytdlp"
+}

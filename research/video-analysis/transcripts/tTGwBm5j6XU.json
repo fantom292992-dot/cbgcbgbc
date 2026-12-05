@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 2457,
+  "word_count": 17351,
+  "words_per_minute": 209.5,
+  "hook_0_3s": "",
+  "hook_3_5s": "Around 7:20 p.m. on the evening of December 11th, 2002, a police department",
+  "hook_5_10s": "December 11th, 2002, a police department in a rural English county called Surrey, started receiving all these frantic",
+  "hook_10_30s": "started receiving all these frantic emergency calls. Now, all of these calls were coming from drivers on a heavily trafficked highway called the A3, and they all were saying the same things. They had seen this totally reckless driver with super bright headlights that was weaving in and out of traffic and going at high speeds and nearly crashing into people. [music] And then a couple of the callers said they actually saw this car go down the embankment off the",
+  "hook_30_60s": "this car go down the embankment off the side of the highway, and so it looked like they might have crashed. And so of course, this police department after getting all these calls decided to send out a couple of officers to see what was going on. When the two officers got out to the A3 and [music] began patrolling the area on the A3 where all these calls were saying they had seen this reckless driver, they didn't see the driver. They didn't see a wreck on the side of the road. They didn't see any signs of an accident. I mean, there was nothing there. Now, had only one person called in about this wild reckless driver, at this point the",
+  "cues_sample": [
+    {
+      "start": 3.49,
+      "end": 3.5,
+      "text": "Around 7:20 p.m. on the evening of"
+    },
+    {
+      "start": 3.5,
+      "end": 6.59,
+      "text": "December 11th, 2002, a police department"
+    },
+    {
+      "start": 6.6,
+      "end": 8.99,
+      "text": "in a rural English county called Surrey,"
+    },
+    {
+      "start": 9.0,
+      "end": 10.69,
+      "text": "started receiving all these frantic"
+    },
+    {
+      "start": 10.7,
+      "end": 13.09,
+      "text": "emergency calls. Now, all of these calls"
+    },
+    {
+      "start": 13.1,
+      "end": 14.69,
+      "text": "were coming from drivers on a heavily"
+    },
+    {
+      "start": 14.7,
+      "end": 16.89,
+      "text": "trafficked highway called the A3, and"
+    },
+    {
+      "start": 16.9,
+      "end": 18.79,
+      "text": "they all were saying the same things."
+    },
+    {
+      "start": 18.8,
+      "end": 20.49,
+      "text": "They had seen this totally reckless"
+    },
+    {
+      "start": 20.5,
+      "end": 22.59,
+      "text": "driver with super bright headlights that"
+    },
+    {
+      "start": 22.6,
+      "end": 24.19,
+      "text": "was weaving in and out of traffic and"
+    },
+    {
+      "start": 24.2,
+      "end": 26.09,
+      "text": "going at high speeds and nearly crashing"
+    },
+    {
+      "start": 26.1,
+      "end": 27.59,
+      "text": "into people. [music] And then a couple"
+    },
+    {
+      "start": 27.6,
+      "end": 29.19,
+      "text": "of the callers said they actually saw"
+    },
+    {
+      "start": 29.2,
+      "end": 31.59,
+      "text": "this car go down the embankment off the"
+    },
+    {
+      "start": 31.6,
+      "end": 33.39,
+      "text": "side of the highway, and so it looked"
+    },
+    {
+      "start": 33.4,
+      "end": 34.99,
+      "text": "like they might have crashed. And so of"
+    },
+    {
+      "start": 35.0,
+      "end": 36.49,
+      "text": "course, this police department after"
+    },
+    {
+      "start": 36.5,
+      "end": 38.59,
+      "text": "getting all these calls decided to send"
+    },
+    {
+      "start": 38.6,
+      "end": 40.09,
+      "text": "out a couple of officers to see what was"
+    },
+    {
+      "start": 40.1,
+      "end": 41.29,
+      "text": "going on."
+    },
+    {
+      "start": 41.3,
+      "end": 43.69,
+      "text": "When the two officers got out to the A3"
+    },
+    {
+      "start": 43.7,
+      "end": 45.69,
+      "text": "and [music] began patrolling the area on"
+    },
+    {
+      "start": 45.7,
+      "end": 47.49,
+      "text": "the A3 where all these calls were saying"
+    },
+    {
+      "start": 47.5,
+      "end": 49.49,
+      "text": "they had seen this reckless driver, they"
+    },
+    {
+      "start": 49.5,
+      "end": 51.29,
+      "text": "didn't see the driver. They didn't see a"
+    },
+    {
+      "start": 51.3,
+      "end": 52.59,
+      "text": "wreck on the side of the road. They"
+    },
+    {
+      "start": 52.6,
+      "end": 54.79,
+      "text": "didn't see any signs of an accident. I"
+    },
+    {
+      "start": 54.8,
+      "end": 56.69,
+      "text": "mean, there was nothing there. Now, had"
+    },
+    {
+      "start": 56.7,
+      "end": 58.99,
+      "text": "only one person called in about this"
+    },
+    {
+      "start": 59.0,
+      "end": 61.49,
+      "text": "wild reckless driver, at this point the"
+    },
+    {
+      "start": 61.5,
+      "end": 63.19,
+      "text": "officers would have chalked this up to a"
+    },
+    {
+      "start": 63.2,
+      "end": 65.89,
+      "text": "mistake or even a prank. But so many"
+    },
+    {
+      "start": 65.9,
+      "end": 67.69,
+      "text": "people called in about this one"
+    },
+    {
+      "start": 67.7,
+      "end": 70.19,
+      "text": "particular reckless driver on the A3"
+    },
+    {
+      "start": 70.2,
+      "end": 71.89,
+      "text": "that these two officers decided to just"
+    },
+    {
+      "start": 71.9,
+      "end": 73.49,
+      "text": "keep on looking and really see if they"
+    },
+    {
+      "start": 73.5,
+      "end": 75.59,
+      "text": "can figure out where this driver went."
+    },
+    {
+      "start": 75.6,
+      "end": 77.19,
+      "text": "And so to this point, the two police"
+    },
+    {
+      "start": 77.2,
+      "end": 79.89,
+      "text": "officers had been just driving on the A3"
+    },
+    {
+      "start": 79.9,
+      "end": 81.79,
+      "text": "to try to find this driver, and so they"
+    },
+    {
+      "start": 81.8,
+      "end": 83.59,
+      "text": "decided they would park their vehicle,"
+    },
+    {
+      "start": 83.6,
+      "end": 85.79,
+      "text": "get out and walk on foot on the edge of"
+    },
+    {
+      "start": 85.8,
+      "end": 87.79,
+      "text": "the highway because there were these"
+    },
+    {
+      "start": 87.8,
+      "end": 90.29,
+      "text": "huge forests that lined either side of"
+    },
+    {
+      "start": 90.3,
+      "end": 92.39,
+      "text": "the A3. In fact, Surrey, the county in"
+    },
+    {
+      "start": 92.4,
+      "end": 94.29,
+      "text": "England where this was, was one of the"
+    },
+    {
+      "start": 94.3,
+      "end": 96.19,
+      "text": "most heavily forested areas in all of"
+    },
+    {
+      "start": 96.2,
+      "end": 98.19,
+      "text": "England. And so these forests on either"
+    },
+    {
+      "start": 98.2,
+      "end": 100.09,
+      "text": "side of the A3 were very dense. You"
+    },
+    {
+      "start": 100.1,
+      "end": 101.99,
+      "text": "could not see very far into them. And so"
+    },
+    {
+      "start": 102.0,
+      "end": 103.69,
+      "text": "these officers were thinking that it"
+    },
+    {
+      "start": 103.7,
+      "end": 105.69,
+      "text": "might be possible that this driver, if"
+    },
+    {
+      "start": 105.7,
+      "end": 107.19,
+      "text": "they were driving as recklessly as all"
+    },
+    {
+      "start": 107.2,
+      "end": 108.79,
+      "text": "the callers made it seem like, [music]"
+    },
+    {
+      "start": 108.8,
+      "end": 110.39,
+      "text": "they could have veered off the highway,"
+    },
+    {
+      "start": 110.4,
+      "end": 111.89,
+      "text": "gone down the embankment, and then"
+    },
+    {
+      "start": 111.9,
+      "end": 113.19,
+      "text": "because they were going at such a high"
+    },
+    {
+      "start": 113.2,
+      "end": 115.29,
+      "text": "speed, they could have crashed their way"
+    },
+    {
+      "start": 115.3,
+      "end": 117.29,
+      "text": "into one of these forests and basically"
+    }
+  ],
+  "full_text": "Around 7:20 p.m. on the evening of December 11th, 2002, a police department in a rural English county called Surrey, started receiving all these frantic emergency calls. Now, all of these calls were coming from drivers on a heavily trafficked highway called the A3, and they all were saying the same things. They had seen this totally reckless driver with super bright headlights that was weaving in and out of traffic and going at high speeds and nearly crashing into people. [music] And then a couple of the callers said they actually saw this car go down the embankment off the side of the highway, and so it looked like they might have crashed. And so of course, this police department after getting all these calls decided to send out a couple of officers to see what was going on. When the two officers got out to the A3 and [music] began patrolling the area on the A3 where all these calls were saying they had seen this reckless driver, they didn't see the driver. They didn't see a wreck on the side of the road. They didn't see any signs of an accident. I mean, there was nothing there. Now, had only one person called in about this wild reckless driver, at this point the officers would have chalked this up to a mistake or even a prank. But so many people called in about this one particular reckless driver on the A3 that these two officers decided to just keep on looking and really see if they can figure out where this driver went. And so to this point, the two police officers had been just driving on the A3 to try to find this driver, and so they decided they would park their vehicle, get out and walk on foot on the edge of the highway because there were these huge forests that lined either side of the A3. In fact, Surrey, the county in England where this was, was one of the most heavily forested areas in all of England. And so these forests on either side of the A3 were very dense. You could not see very far into them. And so these officers were thinking that it might be possible that this driver, if they were driving as recklessly as all the callers made it seem like, [music] they could have veered off the highway, gone down the embankment, and then because they were going at such a high speed, they could have crashed their way into one of these forests and basically disappeared from view from the road. That in order to this crash in the forest, you'd have to be basically in the forest. And so, these two officers, they pulled over, they got out, and they began walking along the edge of the highway, staring into the forest, looking for a sign of a car wreck. And sure enough, after walking for a while, one of the officers spotted something deep in the woods [music] that looked almost metallic or plastic. Whatever it was, it wasn't supposed to be in the forest. And so, the officers made their way into the tree line and began walking through all the trees. And as they got closer, they realized very clearly there was a car. There was a wreck in the forest. And so, the two officers, they began running towards the wreck. They're calling for backup on the radio. They get to this wreck in the middle of the forest, and they're on the driver's side, and they look inside the car, and there's no driver in the driver's seat. But they looked through the car to the passenger side, and they [music] saw the front passenger door was wide open, and on the ground on the other side of the car was very clearly a body. And so, the two police officers rushed around the car to get a better look at the body. And when they did, you know, they couldn't believe what they were seeing. It didn't make any sense. Like, what was this? Now, to understand why these police officers were so caught off guard by what they were seeing, [music] we need to go back 5 months to July 16th, 2002. On that night, a 21-year-old man named Christopher Brian Chandler finished up his beer at a pub in West London. And for reference, where this pub was located was about 1 hour north of that stretch of the A3 highway in Surrey where the car was found in the woods. This night, Christopher had gone to this pub with a close friend of his. This was meant [music] to be a fun night out. But, you know, as Chris is finishing up this beer, he began to feel really antsy because it turned out Christopher was actually wanted by police in London for robbery, and so he hated staying in one place for too long. And so, the only people who even knew where Christopher was was the friend he was with at the bar, and then also Christopher's brother. He knew he was at this particular pub. And so finally, Christopher got so anxious about being in this pub for too long that he told the friend he was with that he just wanted to leave. And so he said good night to his friend. The friend stayed at the pub, and Christopher left, got in his car, and began driving south. But Christopher never arrived at the place he was trying to go. He just [music] sort of disappeared and nobody heard from him again. Christopher's brother eventually would report Christopher missing, but remember, the brother knows Christopher is wanted for robbery, and so Christopher suddenly going on the lam and just disappearing for a while was kind of par for the course, and so the brother really didn't think this was a big deal. And also the police felt the same way because they know Christopher is trying to elude them, and so it makes sense he would be missing. And so as a result, nobody really followed up on Christopher's missing person report. Everybody just kind of moved on. That is until 5 months later when all those drivers began calling into the police in Surrey about seeing this totally reckless driver careening down the A3, who eventually crashed into a ditch. And then those two officers, they went out to that stretch of A3, and sure enough, it was Christopher's car and the body on the ground was Christopher. However, there was a problem. When the two police officers walked up on Christopher's car and saw it for the first time, they were struck by how old it looked, but it didn't really register with them why that would matter. It just stood out to them that this is a really, really old and rusted-up car. But when they went around to look at the body on the ground, Christopher's body, they saw that his body was actually mostly a skeleton, which meant Christopher did not crash and die on this night, December 11th, 2002. Very likely, he crashed and died 5 months earlier, right around the time he disappeared. Now the Surrey police, they say that this was all just one big coincidence, that the reckless driver that all these drivers were reporting that night on the A3 must have not crashed and actually just kind of got away. And then just by coincidence, when the police were searching that area of the A3 for the reckless driver, they happened upon Chris and his car. But remember, several of the drivers who called in that night about seeing this reckless driver on the A3, they specifically said they saw the car veer off the embankment and crash down below near the tree line. Like this is a serious crash. Someone needs to get out here with an ambulance because probably someone's hurt. And then when the police got out and searched the exact area where this crash supposedly happened, they find Chris's car that had all the hallmarks of a car that was driving recklessly on the A3 that veered off and crashed into the woods. I mean, they found Chris and his car because of these calls, but it could not have been Chris. But what other car could it have been? As of today, we do not have a good explanation for how this happened, and so it's been dubbed the A3 Ghost Crash. On June 1st, 1937, Amelia Earhart took off from Oakland, California on an eastbound flight around the world. It was her second attempt to become the first pilot ever to circumnavigate the globe. She, along with her flight navigator Fred Noonan, flew to Miami and then down to South America, across the Atlantic to Africa, and then east to India and Southeast Asia. The pair reached La, New Guinea on June 29th. [music] A couple days later on July 2nd, Earhart and Noonan would depart La and they would make their way to tiny Howland Island, which was their next refueling stop, but they would never arrive. What Earhart was trying to accomplish at the time was such a big deal. [music] And so when they disappeared, it was heartbreaking and it made international headlines and this huge search is launched for them, but they can't find them. And after two weeks, they officially declared they were lost at sea and most likely dead. Three years later and 350 miles away from Howland Island, which was the island Earhart and Noonan were trying to get to before they vanished, a British scientist was on this tiny little uninhabited island called Nikumaroro, and they made a startling discovery. [music] He found an incomplete skeleton next to what looked like the remains of a campfire, and their skeleton was kind of torn all over the place like they had been ripped limb from [music] limb. Because of Nikumaroro's proximity to Howland Island, everybody speculated that this has got to be the body of either Amelia Earhart or Noonan. The bones were sent to two doctors in Fiji and they unfortunately said, no, this isn't Earhart or Noonan, this is somebody else. So those bones were ultimately disposed of because no one could claim them or knew who they were and everybody just kind of forgot about it until 2017 when a forensic anthropologist decided to manually re-examine the measurements of the bones that were taken off of Nikumaroro Island and compare them to real measurements of Amelia Earhart and they discovered that clearly those doctors in Fiji had made a mistake because the measurements of these bones match Amelia Earhart almost exactly. So researchers go back to Nikumaroro Island and they go to the area where these bones were found near that campfire and they look around and they find a couple 1930s era bottles, [music] glass bottles and one of them is a freckle cream and Amelia Earhart had lots of freckles and she liked to use freckle cream to cover them up. She was kind of famous for doing that and so they found that freckle cream on this island near bones that look like they belong to Amelia Earhart. So while some scientists are putting their energy into confirming that yes, those bones were Amelia Earhart. We don't have the bones, but we can show you with the measurements and the freckle cream and there's another picture that apparently shows the landing gear of her plane off of Nikumaroro Island. So there's some people that are working on that angle and there's another group of scientists and researchers that are saying, okay, let's assume that that really was Amelia Earhart. Let's figure out what happened to her once she got to Nikumaroro Island and the leading theory is horrifying. Although Nikumaroro Island is uninhabited by people, it is inhabited by one of the scariest creatures on the planet, the coconut crab. They're 3 ft long, they can carry at least six times their body weight and they use their pincers that are as strong as a lion's jaw to rip open coconuts, which is their main source of food. But coconuts are not the only thing they eat. They'll also [music] eat pigs, they'll eat each other, they'll even eat themselves and they're prolific climbers because they need to get up to get to the coconuts, but in some parts of the world they use their climbing ability [music] to climb up and grab birds and break their wings with their pincers and then drag them into their underground burrows where they will eat them too. The few researchers and scientists that have gone out to Nikumaroro Island have said at night thousands of these crabs will emerge from their underground burrows and they'll go looking for food. And they have a really keen sense of smell and they can smell blood. [music] So when one of the crabs goes up and grabs a bird and s",
+  "video_id": "tTGwBm5j6XU",
+  "vtt_file": "tTGwBm5j6XU.en.vtt"
+}

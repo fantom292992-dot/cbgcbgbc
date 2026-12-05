@@ -1,0 +1,87 @@
+{
+  "channel_id": "UCTCLX3YuSKwRXE6bV5aST1A",
+  "channel_name": "Explodia",
+  "channel_url": "https://www.youtube.com/channel/UCTCLX3YuSKwRXE6bV5aST1A",
+  "channel_handle": "@Explodia-x2s",
+  "primary_niche": "3d-engineering-explainers",
+  "niches_seen": [
+    "3d-engineering-explainers"
+  ],
+  "subscriber_count": 1230,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 7,
+  "videos_tab_count": 7,
+  "shorts_tab_count": 0,
+  "median_views": 161,
+  "mean_views": 788.7,
+  "max_views": 4400,
+  "min_views": 54,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 4453,
+  "best_views_to_subs": 3.62,
+  "recent_videos": [
+    {
+      "video_id": "nLg_iZ37ZrI",
+      "title": "The Engine's Hidden Systems – Cooling, Oil, Fuel Injection and Turbo (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=nLg_iZ37ZrI",
+      "view_count": 214,
+      "duration_sec": 180,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aP8eYRlN03U",
+      "title": "The Whole Car Explained – Every System Working Together (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=aP8eYRlN03U",
+      "view_count": 54,
+      "duration_sec": 97,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Los_lKrdCNE",
+      "title": "How Car Suspension Works – Springs and Shock Absorbers (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=Los_lKrdCNE",
+      "view_count": 142,
+      "duration_sec": 114,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wLUDGxxaS5c",
+      "title": "How a Differential Works – Why Wheels Spin Differently in Turns (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=wLUDGxxaS5c",
+      "view_count": 161,
+      "duration_sec": 172,
+      "tab": "videos"
+    },
+    {
+      "video_id": "TNWzlLBbTR8",
+      "title": "How Car Brakes Work – Pedal, Hydraulics, Discs & ABS Explained (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=TNWzlLBbTR8",
+      "view_count": 79,
+      "duration_sec": 241,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rErMxOpI7wE",
+      "title": "How a Manual Gearbox Works – Clutch, Gears & Synchros Explained (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=rErMxOpI7wE",
+      "view_count": 4400,
+      "duration_sec": 315,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zJfAdR_BOvI",
+      "title": "How a Car Engine Works – 4,000 Explosions Every Minute (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=zJfAdR_BOvI",
+      "view_count": 471,
+      "duration_sec": 239,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:18Z",
+  "data_source": "youtube_public_ytdlp"
+}

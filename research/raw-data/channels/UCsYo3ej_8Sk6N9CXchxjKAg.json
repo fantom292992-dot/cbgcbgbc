@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCsYo3ej_8Sk6N9CXchxjKAg",
+  "channel_name": "AI Shenanigans",
+  "channel_url": "https://www.youtube.com/channel/UCsYo3ej_8Sk6N9CXchxjKAg",
+  "channel_handle": "@ArtificialShenanigans",
+  "primary_niche": "gaming-essays-challenges",
+  "niches_seen": [
+    "gaming-essays-challenges"
+  ],
+  "subscriber_count": 49500,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 22000.0,
+  "mean_views": 337030,
+  "max_views": 5600000,
+  "min_views": 6000,
+  "outlier_hits_2x_median": 7,
+  "outlier_hits_2x_subs": 3,
+  "strong_hits_20k": 11,
+  "strong_hits_100k": 3,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 5655362,
+  "best_views_to_subs": 114.25,
+  "recent_videos": [
+    {
+      "video_id": "fVYjNPo8vQU",
+      "title": "Jupiter 2011 Incident | Part 2",
+      "url": "https://www.youtube.com/watch?v=fVYjNPo8vQU",
+      "view_count": 610000,
+      "duration_sec": 125,
+      "tab": "videos"
+    },
+    {
+      "video_id": "opHe7ElRcI8",
+      "title": "The Jupiter 2011 Incident",
+      "url": "https://www.youtube.com/watch?v=opHe7ElRcI8",
+      "view_count": 5600000,
+      "duration_sec": 193,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rXJN6vyuxSA",
+      "title": "Creator Games Shenanigans | Part 1",
+      "url": "https://www.youtube.com/watch?v=rXJN6vyuxSA",
+      "view_count": 9100,
+      "duration_sec": 122,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ijhhOdbBt0g",
+      "title": "Moist Critical Shenanigans but he's lost his mind",
+      "url": "https://www.youtube.com/watch?v=ijhhOdbBt0g",
+      "view_count": 24000,
+      "duration_sec": 526,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vodgm_lZzkg",
+      "title": "MoistCr1TiKaL as a Discord Moderator",
+      "url": "https://www.youtube.com/watch?v=vodgm_lZzkg",
+      "view_count": 6000,
+      "duration_sec": 38,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SNqjZAA9nq8",
+      "title": "Moist Shenanigans Episode 22",
+      "url": "https://www.youtube.com/watch?v=SNqjZAA9nq8",
+      "view_count": 10000,
+      "duration_sec": 70,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Qe76ge1qPZY",
+      "title": "Moist Shenanigans Is BACK (ep-21)",
+      "url": "https://www.youtube.com/watch?v=Qe76ge1qPZY",
+      "view_count": 9500,
+      "duration_sec": 74,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZhDGgg4sAFY",
+      "title": "Moist Shenanigans MegaMix (Episodes 11-20)",
+      "url": "https://www.youtube.com/watch?v=ZhDGgg4sAFY",
+      "view_count": 20000,
+      "duration_sec": 529,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-n6xZm82dus",
+      "title": "Alternative Universe xQc",
+      "url": "https://www.youtube.com/watch?v=-n6xZm82dus",
+      "view_count": 16000,
+      "duration_sec": 492,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8WbJF49BoXo",
+      "title": "XQC but he is a regular working person",
+      "url": "https://www.youtube.com/watch?v=8WbJF49BoXo",
+      "view_count": 12000,
+      "duration_sec": 114,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9adUd1M2koo",
+      "title": "Moist Shenanigans - Episode 20",
+      "url": "https://www.youtube.com/watch?v=9adUd1M2koo",
+      "view_count": 17000,
+      "duration_sec": 65,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ehhXvo0XZ8g",
+      "title": "Five Night's at MoistCritical's 2",
+      "url": "https://www.youtube.com/watch?v=ehhXvo0XZ8g",
+      "view_count": 52000,
+      "duration_sec": 61,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8tk3VsqTPeY",
+      "title": "Moist Shenanigans - Episode 19",
+      "url": "https://www.youtube.com/watch?v=8tk3VsqTPeY",
+      "view_count": 48000,
+      "duration_sec": 54,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iuQXu50-ajA",
+      "title": "Five Night's at MoistCritical's",
+      "url": "https://www.youtube.com/watch?v=iuQXu50-ajA",
+      "view_count": 120000,
+      "duration_sec": 66,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uTKU9Pb71Xs",
+      "title": "Moist Shenanigans - Episode 18",
+      "url": "https://www.youtube.com/watch?v=uTKU9Pb71Xs",
+      "view_count": 53000,
+      "duration_sec": 78,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EcA55jcxPJg",
+      "title": "Is taking the last slice of pizza unethical? | Gloist Analytical",
+      "url": "https://www.youtube.com/watch?v=EcA55jcxPJg",
+      "view_count": 18000,
+      "duration_sec": 177,
+      "tab": "videos"
+    },
+    {
+      "video_id": "TSdTapLE5yA",
+      "title": "Moist Shenanigans - Episode 17",
+      "url": "https://www.youtube.com/watch?v=TSdTapLE5yA",
+      "view_count": 34000,
+      "duration_sec": 76,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AWy-Bn9sHFY",
+      "title": "GREATEST Shenanigans of 2024 | Compilation",
+      "url": "https://www.youtube.com/watch?v=AWy-Bn9sHFY",
+      "view_count": 11000,
+      "duration_sec": 481,
+      "tab": "videos"
+    },
+    {
+      "video_id": "7Y71xG6d0kE",
+      "title": "Moist Shenanigans - Episode 16",
+      "url": "https://www.youtube.com/watch?v=7Y71xG6d0kE",
+      "view_count": 47000,
+      "duration_sec": 61,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qHt-qQ3TcXQ",
+      "title": "Steak Shenanigans - Episode 1",
+      "url": "https://www.youtube.com/watch?v=qHt-qQ3TcXQ",
+      "view_count": 24000,
+      "duration_sec": 66,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:10Z",
+  "data_source": "youtube_public_ytdlp"
+}

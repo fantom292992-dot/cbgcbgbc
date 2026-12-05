@@ -1,0 +1,79 @@
+{
+  "channel_id": "UCfM0RwKxj7egEj3_vV1e7ng",
+  "channel_name": "OutwardAnimates",
+  "channel_url": "https://www.youtube.com/channel/UCfM0RwKxj7egEj3_vV1e7ng",
+  "channel_handle": "@OutwardAnimates",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 78400,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 6,
+  "videos_tab_count": 6,
+  "shorts_tab_count": 0,
+  "median_views": 21500.0,
+  "mean_views": 134250,
+  "max_views": 714000,
+  "min_views": 4500,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 3,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 714780,
+  "best_views_to_subs": 9.117,
+  "recent_videos": [
+    {
+      "video_id": "PvV14RGEax4",
+      "title": "What if Earth had two moons?",
+      "url": "https://www.youtube.com/watch?v=PvV14RGEax4",
+      "view_count": 4500,
+      "duration_sec": 481,
+      "tab": "videos"
+    },
+    {
+      "video_id": "i031XXUCaCQ",
+      "title": "What if Project Sundial was detonated?",
+      "url": "https://www.youtube.com/watch?v=i031XXUCaCQ",
+      "view_count": 714000,
+      "duration_sec": 506,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rm73wG6E6_c",
+      "title": "What if Natural Disasters had no Limit?",
+      "url": "https://www.youtube.com/watch?v=rm73wG6E6_c",
+      "view_count": 32000,
+      "duration_sec": 481,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FYbmChsooVY",
+      "title": "Realistic Aftermath of WW3",
+      "url": "https://www.youtube.com/watch?v=FYbmChsooVY",
+      "view_count": 34000,
+      "duration_sec": 784,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GAMxqNHj9Fw",
+      "title": "What if you visited every end of the Universe",
+      "url": "https://www.youtube.com/watch?v=GAMxqNHj9Fw",
+      "view_count": 10000,
+      "duration_sec": 481,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JVUkCZEZsyo",
+      "title": "What if you could teleport anywhere in the Universe?",
+      "url": "https://www.youtube.com/watch?v=JVUkCZEZsyo",
+      "view_count": 11000,
+      "duration_sec": 481,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:03Z",
+  "data_source": "youtube_public_ytdlp"
+}

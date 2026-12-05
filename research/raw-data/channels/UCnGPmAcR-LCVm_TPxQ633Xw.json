@@ -1,0 +1,192 @@
+{
+  "channel_id": "UCnGPmAcR-LCVm_TPxQ633Xw",
+  "channel_name": "Grow With Kaz",
+  "channel_url": "https://www.youtube.com/channel/UCnGPmAcR-LCVm_TPxQ633Xw",
+  "channel_handle": "@GrowWithKaz",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling",
+    "geography-geopolitics-maps"
+  ],
+  "subscriber_count": 125000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 33000,
+  "mean_views": 104294.7,
+  "max_views": 640000,
+  "min_views": 4600,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 2,
+  "strong_hits_20k": 12,
+  "strong_hits_100k": 6,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 160860,
+  "best_views_to_subs": 1286.88,
+  "recent_videos": [
+    {
+      "video_id": "_A89siSfFXY",
+      "title": "I Just Unlocked Next-Level 3D Animation With Claude AI",
+      "url": "https://www.youtube.com/watch?v=_A89siSfFXY",
+      "view_count": 14000,
+      "duration_sec": 762,
+      "tab": "videos"
+    },
+    {
+      "video_id": "A1AP5LdU2uI",
+      "title": "Don't Copy Ricks Clips! Try These 25 Untapped 3D Animation Niches",
+      "url": "https://www.youtube.com/watch?v=A1AP5LdU2uI",
+      "view_count": 4600,
+      "duration_sec": 570,
+      "tab": "videos"
+    },
+    {
+      "video_id": "E7ctVq6wKcI",
+      "title": "The Most Advanced Claude AI Documentary Animation Skill Yet",
+      "url": "https://www.youtube.com/watch?v=E7ctVq6wKcI",
+      "view_count": 56000,
+      "duration_sec": 582,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3yYuku8yQtg",
+      "title": "I Found 3 Hidden YouTube Niches You Can Start Today",
+      "url": "https://www.youtube.com/watch?v=3yYuku8yQtg",
+      "view_count": 11000,
+      "duration_sec": 734,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JXnYs2H5B9E",
+      "title": "I Found a VIRAL YouTube Niche With 4.8M Views in 8 Days (Claude AI)",
+      "url": "https://www.youtube.com/watch?v=JXnYs2H5B9E",
+      "view_count": 18000,
+      "duration_sec": 609,
+      "tab": "videos"
+    },
+    {
+      "video_id": "80A7nWA3LJY",
+      "title": "I Created a NEW 4K Pixel Animation Style With Claude AI (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=80A7nWA3LJY",
+      "view_count": 21000,
+      "duration_sec": 637,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iMYNtiS2Gqw",
+      "title": "I Made Professional Documentary Videos Using ONLY Claude AI (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=iMYNtiS2Gqw",
+      "view_count": 39000,
+      "duration_sec": 552,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wfqumw9Xeq0",
+      "title": "I Recreated The Infographics Show Animation Style Using ONLY Claude AI (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=wfqumw9Xeq0",
+      "view_count": 33000,
+      "duration_sec": 729,
+      "tab": "videos"
+    },
+    {
+      "video_id": "t637HIssZis",
+      "title": "This Viral YouTube Niche Is INSANE! Create Videos With Claude AI",
+      "url": "https://www.youtube.com/watch?v=t637HIssZis",
+      "view_count": 43000,
+      "duration_sec": 738,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bxfmJLSHLCg",
+      "title": "I Created a NEW 2D Animation Style Using Claude AI (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=bxfmJLSHLCg",
+      "view_count": 159000,
+      "duration_sec": 686,
+      "tab": "videos"
+    },
+    {
+      "video_id": "l2_pKB1EbMQ",
+      "title": "I Made a Full Documentary Using ONLY Claude AI (No Editing!)",
+      "url": "https://www.youtube.com/watch?v=l2_pKB1EbMQ",
+      "view_count": 435000,
+      "duration_sec": 639,
+      "tab": "videos"
+    },
+    {
+      "video_id": "46C6qLvTjnU",
+      "title": "I Made VIRAL 3D Animation Videos Using ONLY Claude AI (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=46C6qLvTjnU",
+      "view_count": 109000,
+      "duration_sec": 621,
+      "tab": "videos"
+    },
+    {
+      "video_id": "WM2uzG2juvk",
+      "title": "I Tested Claude Opus 5.5 vs Fable 5.2 for AI Animation (INSANE Results!)",
+      "url": "https://www.youtube.com/watch?v=WM2uzG2juvk",
+      "view_count": 20000,
+      "duration_sec": 553,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Ock60o-Glh4",
+      "title": "This AI YouTube Niche Is EXPLODING! (Make Videos With Claude Code/Free Plugin)",
+      "url": "https://www.youtube.com/watch?v=Ock60o-Glh4",
+      "view_count": 108000,
+      "duration_sec": 595,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2BKNWLTcXMc",
+      "title": "How to Make Viral Stickman Animations with Claude + Clippie AI",
+      "url": "https://www.youtube.com/watch?v=2BKNWLTcXMc",
+      "view_count": 17000,
+      "duration_sec": 622,
+      "tab": "videos"
+    },
+    {
+      "video_id": "e8kGhcshtqw",
+      "title": "I Made VIRAL Map Animation Videos Using Claude Code (FREE Skill)",
+      "url": "https://www.youtube.com/watch?v=e8kGhcshtqw",
+      "view_count": null,
+      "duration_sec": 563,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wKbd7u6G1O8",
+      "title": "5 \"What IF\" Sub -Niches That are getting Millions of Views!",
+      "url": "https://www.youtube.com/watch?v=wKbd7u6G1O8",
+      "view_count": 16000,
+      "duration_sec": 741,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Yj5LpSq_7xI",
+      "title": "I Made Viral NEW AI Animation Videos Using ONLY Claude (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=Yj5LpSq_7xI",
+      "view_count": 222000,
+      "duration_sec": 626,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3tpaWHaiLQ8",
+      "title": "I Made VIRAL  Animation Videos Using Claude Code (FREE Plugin)",
+      "url": "https://www.youtube.com/watch?v=3tpaWHaiLQ8",
+      "view_count": 640000,
+      "duration_sec": 601,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eehbP68aaD0",
+      "title": "44 Million Views a Day: The Secret AI Niche You Can Copy(Facebook Automation)",
+      "url": "https://www.youtube.com/watch?v=eehbP68aaD0",
+      "view_count": 16000,
+      "duration_sec": 599,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:35Z",
+  "data_source": "youtube_public_ytdlp"
+}

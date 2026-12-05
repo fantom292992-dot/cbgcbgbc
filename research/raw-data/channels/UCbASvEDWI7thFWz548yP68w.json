@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCbASvEDWI7thFWz548yP68w",
+  "channel_name": "Darzii",
+  "channel_url": "https://www.youtube.com/channel/UCbASvEDWI7thFWz548yP68w",
+  "channel_handle": "@TheRealDarzii",
+  "primary_niche": "pop-culture-media-essays",
+  "niches_seen": [
+    "pop-culture-media-essays"
+  ],
+  "subscriber_count": 165000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 131000.0,
+  "mean_views": 191105,
+  "max_views": 593000,
+  "min_views": 5100,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 4,
+  "strong_hits_20k": 19,
+  "strong_hits_100k": 12,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 500569,
+  "best_views_to_subs": 3.034,
+  "recent_videos": [
+    {
+      "video_id": "f_GI1GAMrao",
+      "title": "Bee Movie is Actually Insane…",
+      "url": "https://www.youtube.com/watch?v=f_GI1GAMrao",
+      "view_count": 5100,
+      "duration_sec": 1270,
+      "tab": "videos"
+    },
+    {
+      "video_id": "B5tA1rMJ0HM",
+      "title": "DreamWorks Already Forgot about Forgotten Island",
+      "url": "https://www.youtube.com/watch?v=B5tA1rMJ0HM",
+      "view_count": 500000,
+      "duration_sec": 1362,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nGIJxLah7og",
+      "title": "Overanalyzing Every Toy Story Movie",
+      "url": "https://www.youtube.com/watch?v=nGIJxLah7og",
+      "view_count": 83000,
+      "duration_sec": 5537,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zGfwicJ7ZkQ",
+      "title": "Is DreamWorks Home Really THAT Bad?",
+      "url": "https://www.youtube.com/watch?v=zGfwicJ7ZkQ",
+      "view_count": 188000,
+      "duration_sec": 1289,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0TXVeV7Kzjg",
+      "title": "Monster House is Actually Insane...",
+      "url": "https://www.youtube.com/watch?v=0TXVeV7Kzjg",
+      "view_count": 212000,
+      "duration_sec": 1200,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Cbc_KqYJWbY",
+      "title": "Pixar's Coco is Absolutely Insane...",
+      "url": "https://www.youtube.com/watch?v=Cbc_KqYJWbY",
+      "view_count": 103000,
+      "duration_sec": 1298,
+      "tab": "videos"
+    },
+    {
+      "video_id": "h2NUXte1tTk",
+      "title": "Is Toy Story 5 Really THAT Bad?",
+      "url": "https://www.youtube.com/watch?v=h2NUXte1tTk",
+      "view_count": 166000,
+      "duration_sec": 1267,
+      "tab": "videos"
+    },
+    {
+      "video_id": "M7gsNtxv6fA",
+      "title": "Minions & Monsters is Absolutely Insane...",
+      "url": "https://www.youtube.com/watch?v=M7gsNtxv6fA",
+      "view_count": 234000,
+      "duration_sec": 1194,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Jusft2CKSH4",
+      "title": "Was Toy Story 4 Really THAT Bad?",
+      "url": "https://www.youtube.com/watch?v=Jusft2CKSH4",
+      "view_count": 74000,
+      "duration_sec": 1260,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZecF5SPD99A",
+      "title": "The Mario Galaxy Movie is Actually Insane...",
+      "url": "https://www.youtube.com/watch?v=ZecF5SPD99A",
+      "view_count": 122000,
+      "duration_sec": 1230,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QGQhcIrMr3E",
+      "title": "Toy Story 3 is Peak Cinema",
+      "url": "https://www.youtube.com/watch?v=QGQhcIrMr3E",
+      "view_count": 87000,
+      "duration_sec": 1346,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AizOZz3kFBI",
+      "title": "Toy Story 2 is Actually Insane...",
+      "url": "https://www.youtube.com/watch?v=AizOZz3kFBI",
+      "view_count": 91000,
+      "duration_sec": 1195,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YwNQKdLJrcI",
+      "title": "Was The Boss Baby 2 Really THAT Bad?",
+      "url": "https://www.youtube.com/watch?v=YwNQKdLJrcI",
+      "view_count": 331000,
+      "duration_sec": 1306,
+      "tab": "videos"
+    },
+    {
+      "video_id": "UOaCxxI45CA",
+      "title": "How Toy Story Tricked an Entire Generation",
+      "url": "https://www.youtube.com/watch?v=UOaCxxI45CA",
+      "view_count": 65000,
+      "duration_sec": 1188,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NT8LUhGDttU",
+      "title": "Was The Boss Baby Really THAT Bad?",
+      "url": "https://www.youtube.com/watch?v=NT8LUhGDttU",
+      "view_count": 175000,
+      "duration_sec": 1325,
+      "tab": "videos"
+    },
+    {
+      "video_id": "g3Aonryd23Q",
+      "title": "Overanalyzing Every Main SpongeBob Movie",
+      "url": "https://www.youtube.com/watch?v=g3Aonryd23Q",
+      "view_count": 82000,
+      "duration_sec": 4842,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0KnK2fwQppQ",
+      "title": "Is Ralph Breaks the Internet Really THAT Bad?",
+      "url": "https://www.youtube.com/watch?v=0KnK2fwQppQ",
+      "view_count": 593000,
+      "duration_sec": 1412,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rZ_Xq_dOQ1Y",
+      "title": "How Wreck-It Ralph Tricked an Entire Generation",
+      "url": "https://www.youtube.com/watch?v=rZ_Xq_dOQ1Y",
+      "view_count": 140000,
+      "duration_sec": 1387,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KL8-eul8Btg",
+      "title": "Surf's Up 2 Exists and it's Horrible",
+      "url": "https://www.youtube.com/watch?v=KL8-eul8Btg",
+      "view_count": 51000,
+      "duration_sec": 1359,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3SytFMXmW4U",
+      "title": "How Surf's Up Tricked an Entire Generation",
+      "url": "https://www.youtube.com/watch?v=3SytFMXmW4U",
+      "view_count": 520000,
+      "duration_sec": 1286,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:16Z",
+  "data_source": "youtube_public_ytdlp"
+}

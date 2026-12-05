@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCfc746-l-3y9XJoJYwQgmRA",
+  "channel_name": "Sid",
+  "channel_url": "https://www.youtube.com/channel/UCfc746-l-3y9XJoJYwQgmRA",
+  "channel_handle": "@SidDayZ",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments"
+  ],
+  "subscriber_count": 52000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 74500.0,
+  "mean_views": 96000,
+  "max_views": 274000,
+  "min_views": 36000,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 20,
+  "strong_hits_100k": 6,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 274544,
+  "best_views_to_subs": 5.28,
+  "recent_videos": [
+    {
+      "video_id": "mgU4CzgUxDY",
+      "title": "100 AI Simulate Civilization in DayZ!",
+      "url": "https://www.youtube.com/watch?v=mgU4CzgUxDY",
+      "view_count": 274000,
+      "duration_sec": 1980,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cbe3jIF8g0E",
+      "title": "How a 25,000 HOUR Trio Dominates DayZ..",
+      "url": "https://www.youtube.com/watch?v=cbe3jIF8g0E",
+      "view_count": 36000,
+      "duration_sec": 3331,
+      "tab": "videos"
+    },
+    {
+      "video_id": "UnSCeKdm4Hs",
+      "title": "Building our New Base in the Abandoned Library! - DayZ",
+      "url": "https://www.youtube.com/watch?v=UnSCeKdm4Hs",
+      "view_count": 63000,
+      "duration_sec": 3236,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZWs39sIKseQ",
+      "title": "How We Built A Hidden Base in the Arctic! - DayZ",
+      "url": "https://www.youtube.com/watch?v=ZWs39sIKseQ",
+      "view_count": 84000,
+      "duration_sec": 2669,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JAps7O8vrGk",
+      "title": "How I Lived INSIDE the Walls of Another Clan! - DayZ",
+      "url": "https://www.youtube.com/watch?v=JAps7O8vrGk",
+      "view_count": 57000,
+      "duration_sec": 3070,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PadPhF7ieVk",
+      "title": "Building our New Base in the Slums! - DayZ",
+      "url": "https://www.youtube.com/watch?v=PadPhF7ieVk",
+      "view_count": 81000,
+      "duration_sec": 3809,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wyWxl64jX_w",
+      "title": "We Built A Base with a Hidden Entrance in DayZ!",
+      "url": "https://www.youtube.com/watch?v=wyWxl64jX_w",
+      "view_count": 75000,
+      "duration_sec": 3051,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wvc1EAc_sQ4",
+      "title": "My LUCKIEST Start in 9063 hours of DayZ!",
+      "url": "https://www.youtube.com/watch?v=wvc1EAc_sQ4",
+      "view_count": 105000,
+      "duration_sec": 2667,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4C3cZd6P3hQ",
+      "title": "We built in The Abandoned Subway Tunnels! - DayZ",
+      "url": "https://www.youtube.com/watch?v=4C3cZd6P3hQ",
+      "view_count": 74000,
+      "duration_sec": 3599,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Zd1DG9Vp7O0",
+      "title": "I Climbed Into this Tree to Build my Base! - DayZ",
+      "url": "https://www.youtube.com/watch?v=Zd1DG9Vp7O0",
+      "view_count": 57000,
+      "duration_sec": 3420,
+      "tab": "videos"
+    },
+    {
+      "video_id": "X-Xz9hf7DLw",
+      "title": "We Built in an Abandoned Mansion! - DayZ",
+      "url": "https://www.youtube.com/watch?v=X-Xz9hf7DLw",
+      "view_count": 123000,
+      "duration_sec": 3750,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wOX7T-wikys",
+      "title": "I lived Under Water & No one found it! - DayZ",
+      "url": "https://www.youtube.com/watch?v=wOX7T-wikys",
+      "view_count": 184000,
+      "duration_sec": 3833,
+      "tab": "videos"
+    },
+    {
+      "video_id": "T3oBUJ7UgGQ",
+      "title": "We built a Secret Operation in this Attic! - DayZ",
+      "url": "https://www.youtube.com/watch?v=T3oBUJ7UgGQ",
+      "view_count": 68000,
+      "duration_sec": 4279,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jYan_EdEWVM",
+      "title": "Raiding The New OVERPOWERED Clans Fortress! - DayZ",
+      "url": "https://www.youtube.com/watch?v=jYan_EdEWVM",
+      "view_count": 73000,
+      "duration_sec": 4703,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ppDH8LfP3bo",
+      "title": "How I Built in a Flying Hot Air Balloon! - DayZ",
+      "url": "https://www.youtube.com/watch?v=ppDH8LfP3bo",
+      "view_count": 42000,
+      "duration_sec": 4546,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MO1HwneShwE",
+      "title": "We Dug our own Bunker & No One Found it! - DayZ",
+      "url": "https://www.youtube.com/watch?v=MO1HwneShwE",
+      "view_count": 224000,
+      "duration_sec": 4035,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cW5Uo2z1aUU",
+      "title": "Building our New Special Base Design! - DayZ",
+      "url": "https://www.youtube.com/watch?v=cW5Uo2z1aUU",
+      "view_count": 64000,
+      "duration_sec": 3166,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mLFpa20SdNQ",
+      "title": "We Built in a Crashed Bus Site & Dominated! - DayZ",
+      "url": "https://www.youtube.com/watch?v=mLFpa20SdNQ",
+      "view_count": 52000,
+      "duration_sec": 3710,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VeWLCqA006k",
+      "title": "I Lived in a Mine BELOW another clan! - DayZ Movie",
+      "url": "https://www.youtube.com/watch?v=VeWLCqA006k",
+      "view_count": 108000,
+      "duration_sec": 4373,
+      "tab": "videos"
+    },
+    {
+      "video_id": "w9zG6UxnKzw",
+      "title": "We Turned Abandoned Bridge Into our New Base! - DayZ",
+      "url": "https://www.youtube.com/watch?v=w9zG6UxnKzw",
+      "view_count": 76000,
+      "duration_sec": 3607,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:43Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCPTDdIFlaBrHdCEerIjdXKw",
+  "channel_name": "Khalan Studio",
+  "channel_url": "https://www.youtube.com/channel/UCPTDdIFlaBrHdCEerIjdXKw",
+  "channel_handle": "@KhalanStudio",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 26300,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 82000.0,
+  "mean_views": 249930,
+  "max_views": 1300000,
+  "min_views": 6600,
+  "outlier_hits_2x_median": 9,
+  "outlier_hits_2x_subs": 13,
+  "strong_hits_20k": 18,
+  "strong_hits_100k": 9,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 302376,
+  "best_views_to_subs": 11.497,
+  "recent_videos": [
+    {
+      "video_id": "1Qf0HX1vz3Y",
+      "title": "Humanity Builds Its First Interstellar Spaceship | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=1Qf0HX1vz3Y",
+      "view_count": 42000,
+      "duration_sec": 853,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5-gMPZ0554Y",
+      "title": "The Last Dragon — The Secret That Changed Europe Forever | Full Fantasy Movie",
+      "url": "https://www.youtube.com/watch?v=5-gMPZ0554Y",
+      "view_count": 24000,
+      "duration_sec": 2587,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-Uiu82JUuXo",
+      "title": "AION: The Planet That Shouldn't Exist | Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=-Uiu82JUuXo",
+      "view_count": 302000,
+      "duration_sec": 1229,
+      "tab": "videos"
+    },
+    {
+      "video_id": "M1i17DW37UY",
+      "title": "After 127 Years in Space, Something Was Wrong FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=M1i17DW37UY",
+      "view_count": 388000,
+      "duration_sec": 1297,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vWnxQdyYroc",
+      "title": "The Alien Signal Was a Lie | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=vWnxQdyYroc",
+      "view_count": 45000,
+      "duration_sec": 757,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Wnmv1RDXv_s",
+      "title": "TOI-700 d: The Living Planet FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=Wnmv1RDXv_s",
+      "view_count": 83000,
+      "duration_sec": 1368,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VaT47tJiEqQ",
+      "title": "The Alien Artifact Finally Wakes Up | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=VaT47tJiEqQ",
+      "view_count": 13000,
+      "duration_sec": 835,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cEcQsTfbPkU",
+      "title": "The World in 2060: What Life Will Be Like 34 Years From Now",
+      "url": "https://www.youtube.com/watch?v=cEcQsTfbPkU",
+      "view_count": 306000,
+      "duration_sec": 826,
+      "tab": "videos"
+    },
+    {
+      "video_id": "h8jjJI1jewg",
+      "title": "NOMAD-9: Stranded on an Unknown Planet FULL EPISODE | Sci-Fi Documentary",
+      "url": "https://www.youtube.com/watch?v=h8jjJI1jewg",
+      "view_count": 56000,
+      "duration_sec": 768,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xBXUxYQjfTg",
+      "title": "Humanity Begins Colonizing the Solar System | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=xBXUxYQjfTg",
+      "view_count": 80000,
+      "duration_sec": 880,
+      "tab": "videos"
+    },
+    {
+      "video_id": "7OQqKJl4GCk",
+      "title": "Proxima Centauri b: Humanity's First Colony FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=7OQqKJl4GCk",
+      "view_count": 462000,
+      "duration_sec": 1059,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1v50eRBxn1c",
+      "title": "Humanity Finally Meets an Alien Probe | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=1v50eRBxn1c",
+      "view_count": 425000,
+      "duration_sec": 820,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LfjnZVG2m-s",
+      "title": "The Day Privacy Disappeared FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=LfjnZVG2m-s",
+      "view_count": 25000,
+      "duration_sec": 878,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yEhLbDpEE6c",
+      "title": "Humanity Decodes the First Alien Message | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=yEhLbDpEE6c",
+      "view_count": 81000,
+      "duration_sec": 824,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pAouFljMuLg",
+      "title": "Kepler-442b: The Perfect World FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=pAouFljMuLg",
+      "view_count": 1300000,
+      "duration_sec": 1077,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uilZFX_hwtc",
+      "title": "The Day Humanity Received an Alien Signal | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=uilZFX_hwtc",
+      "view_count": 202000,
+      "duration_sec": 1019,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yBJL3bpH6LI",
+      "title": "The World in 1000 Years FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=yBJL3bpH6LI",
+      "view_count": 175000,
+      "duration_sec": 2083,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nKvs_6Vyrp0",
+      "title": "The Day We Cured Every Disease FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=nKvs_6Vyrp0",
+      "view_count": 6600,
+      "duration_sec": 1464,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-WpfAd70chA",
+      "title": "Daily Life on Mars  (2045) FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=-WpfAd70chA",
+      "view_count": 31000,
+      "duration_sec": 1812,
+      "tab": "videos"
+    },
+    {
+      "video_id": "fd6XUtJAWWw",
+      "title": "The Last Generation of Human Workers FULL EPISODE | Science Fiction Documentary",
+      "url": "https://www.youtube.com/watch?v=fd6XUtJAWWw",
+      "view_count": 952000,
+      "duration_sec": 869,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:29Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCmPZCL41uTY9EK5YV86kmsg",
+  "channel_name": "Shocking Costs TV",
+  "channel_url": "https://www.youtube.com/channel/UCmPZCL41uTY9EK5YV86kmsg",
+  "channel_handle": "@ShockingCostsTV",
+  "primary_niche": "gaming-essays-challenges",
+  "niches_seen": [
+    "gaming-essays-challenges"
+  ],
+  "subscriber_count": 8730,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 11000,
+  "mean_views": 101149.7,
+  "max_views": 786000,
+  "min_views": 446,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 5,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 87115,
+  "best_views_to_subs": 9.979,
+  "recent_videos": [
+    {
+      "video_id": "oR9N2bBqu48",
+      "title": "How Gaming Companies Made Piracy Unstoppable",
+      "url": "https://www.youtube.com/watch?v=oR9N2bBqu48",
+      "view_count": 87000,
+      "duration_sec": 4273,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NDPFglFQUjo",
+      "title": "Why Breaking a World Record by Too Much Can Cost You Money",
+      "url": "https://www.youtube.com/watch?v=NDPFglFQUjo",
+      "view_count": 446,
+      "duration_sec": 1294,
+      "tab": "videos"
+    },
+    {
+      "video_id": "k37vrEq9aGU",
+      "title": "Why Anime Titles Are Ridiculously Long Now (And Who's Actually to Blame)",
+      "url": "https://www.youtube.com/watch?v=k37vrEq9aGU",
+      "view_count": 4500,
+      "duration_sec": 1213,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LZ1SKHCrdSk",
+      "title": "Why Modern Anime Doesn't Have Filler Anymore",
+      "url": "https://www.youtube.com/watch?v=LZ1SKHCrdSk",
+      "view_count": 268000,
+      "duration_sec": 3305,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NBbNkzpvJo4",
+      "title": "The History of Anime Piracy (And Why It Won't Die)",
+      "url": "https://www.youtube.com/watch?v=NBbNkzpvJo4",
+      "view_count": 786000,
+      "duration_sec": 2732,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lUOX7qly8Mc",
+      "title": "Street Fighter 6 Was Finally Back... Capcom Made It WORSE",
+      "url": "https://www.youtube.com/watch?v=lUOX7qly8Mc",
+      "view_count": null,
+      "duration_sec": 1276,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3G-ygjcg4l8",
+      "title": "Why Tekken 8 Wasn’t Made for Tekken Players",
+      "url": "https://www.youtube.com/watch?v=3G-ygjcg4l8",
+      "view_count": 73000,
+      "duration_sec": 2416,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JcUwqrQKiWc",
+      "title": "Why Are Fighting Games Suddenly Everywhere?",
+      "url": "https://www.youtube.com/watch?v=JcUwqrQKiWc",
+      "view_count": 8900,
+      "duration_sec": 791,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DKgjEOwbHcE",
+      "title": "How Much Money Does EVO Actually Make?",
+      "url": "https://www.youtube.com/watch?v=DKgjEOwbHcE",
+      "view_count": null,
+      "duration_sec": 939,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Wy0V21KPTDY",
+      "title": "How One Manga Got Square Enix Raided by Police",
+      "url": "https://www.youtube.com/watch?v=Wy0V21KPTDY",
+      "view_count": 11000,
+      "duration_sec": 1464,
+      "tab": "videos"
+    },
+    {
+      "video_id": "B0YsBWxthYQ",
+      "title": "The Scandal That Forced EVO, the World’s Biggest Gaming Tournament to Sell",
+      "url": "https://www.youtube.com/watch?v=B0YsBWxthYQ",
+      "view_count": 19000,
+      "duration_sec": 2651,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bksGV_cqKsY",
+      "title": "How Saudi Money Bought EVO, the World Cup of Fighting Games",
+      "url": "https://www.youtube.com/watch?v=bksGV_cqKsY",
+      "view_count": null,
+      "duration_sec": 1478,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FHwUQxiRBfU",
+      "title": "I Predicted the Winner of a $1 Million Gaming Tournament",
+      "url": "https://www.youtube.com/watch?v=FHwUQxiRBfU",
+      "view_count": null,
+      "duration_sec": 1606,
+      "tab": "videos"
+    },
+    {
+      "video_id": "efRVNARZF4E",
+      "title": "How EA Destroyed the Best Fighting Game Franchise",
+      "url": "https://www.youtube.com/watch?v=efRVNARZF4E",
+      "view_count": 1400,
+      "duration_sec": 1219,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ks9UOapoyA0",
+      "title": "Why EVO Attendance Dropped While Prize Pools Exploded",
+      "url": "https://www.youtube.com/watch?v=ks9UOapoyA0",
+      "view_count": null,
+      "duration_sec": 1448,
+      "tab": "videos"
+    },
+    {
+      "video_id": "x2Kn7K66twE",
+      "title": "How Dead or Alive 5 Sold Its Soul for Costumes",
+      "url": "https://www.youtube.com/watch?v=x2Kn7K66twE",
+      "view_count": 3100,
+      "duration_sec": 794,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CDxShLpQ3C4",
+      "title": "The Lawsuit That Tried to Ban Competitive Gaming Controllers",
+      "url": "https://www.youtube.com/watch?v=CDxShLpQ3C4",
+      "view_count": 43000,
+      "duration_sec": 1308,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hRfYBkfIZHI",
+      "title": "How Xenoverse 2 Sold Its Soul for DLC",
+      "url": "https://www.youtube.com/watch?v=hRfYBkfIZHI",
+      "view_count": 9600,
+      "duration_sec": 724,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aAcvIxneWms",
+      "title": "I Investigated Why Street Fighter 6 Feels Abandoned",
+      "url": "https://www.youtube.com/watch?v=aAcvIxneWms",
+      "view_count": null,
+      "duration_sec": 673,
+      "tab": "videos"
+    },
+    {
+      "video_id": "A28KkNJJQrM",
+      "title": "Why “Honest” Fighting Games Can’t Survive Anymore (VIRTUA FIGHTER Proves It)",
+      "url": "https://www.youtube.com/watch?v=A28KkNJJQrM",
+      "view_count": null,
+      "duration_sec": 940,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:08Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 662,
+  "word_count": 5887,
+  "words_per_minute": 117.7,
+  "hook_0_3s": "Egypte's Great Pyramid,",
+  "hook_3_5s": "Egypte's Great Pyramid, the tallest structure on earth for thousands of years.",
+  "hook_5_10s": "the tallest structure on earth for thousands of years. It all started with the quest to make a gigantic pyramid that was perfect.",
+  "hook_10_30s": "It all started with the quest to make a gigantic pyramid that was perfect. Nothing on this scale had ever been attempted before. The Great Pyramid wasn't just a building, it is where the king would have lived eternally. For four and a half thousand years, how this supersized burial chamber was built... a été une énigme.",
+  "hook_30_60s": "a été une énigme. Mais peuvent-ils, les archéologues, enfin résoudre le mystère, grâce à de merveilleuses nouvelles découvertes d'un journal des travailleurs de la pyramide perdu depuis des milliers d'années ? C'est une nouvelle façon de voir la construction de cette pyramide. ...à un bateau mystérieusement entomé qui est maintenant excavé à la base de la pyramide. C'est le premier projet, non seulement en Égypte, mais dans tout le monde.",
+  "cues_sample": [
+    {
+      "start": 2.0,
+      "end": 3.72,
+      "text": "Egypte's Great Pyramid,"
+    },
+    {
+      "start": 4.47,
+      "end": 7.83,
+      "text": "the tallest structure on earth for thousands of years."
+    },
+    {
+      "start": 8.2,
+      "end": 13.9,
+      "text": "It all started with the quest to make a gigantic pyramid that was perfect."
+    },
+    {
+      "start": 14.98,
+      "end": 18.39,
+      "text": "Nothing on this scale had ever been attempted before."
+    },
+    {
+      "start": 18.57,
+      "end": 20.39,
+      "text": "The Great Pyramid wasn't just a building,"
+    },
+    {
+      "start": 20.69,
+      "end": 22.81,
+      "text": "it is where the king would have lived eternally."
+    },
+    {
+      "start": 24.63,
+      "end": 26.63,
+      "text": "For four and a half thousand years,"
+    },
+    {
+      "start": 27.14,
+      "end": 29.93,
+      "text": "how this supersized burial chamber was built..."
+    },
+    {
+      "start": 30.31,
+      "end": 31.23,
+      "text": "a été une énigme."
+    },
+    {
+      "start": 31.23,
+      "end": 33.6,
+      "text": "Mais peuvent-ils,"
+    },
+    {
+      "start": 33.61,
+      "end": 34.55,
+      "text": "les archéologues,"
+    },
+    {
+      "start": 34.66,
+      "end": 36.97,
+      "text": "enfin résoudre le mystère,"
+    },
+    {
+      "start": 37.73,
+      "end": 46.36,
+      "text": "grâce à de merveilleuses nouvelles découvertes d'un journal des travailleurs de la pyramide perdu depuis des milliers d'années ?"
+    },
+    {
+      "start": 46.36,
+      "end": 49.5,
+      "text": "C'est une nouvelle façon de voir la construction de cette pyramide."
+    },
+    {
+      "start": 49.5,
+      "end": 55.23,
+      "text": "...à un bateau mystérieusement entomé qui est maintenant excavé à la base de la pyramide."
+    },
+    {
+      "start": 55.26,
+      "end": 57.58,
+      "text": "C'est le premier projet,"
+    },
+    {
+      "start": 57.73,
+      "end": 58.54,
+      "text": "non seulement en Égypte,"
+    },
+    {
+      "start": 58.54,
+      "end": 59.4,
+      "text": "mais dans tout le monde."
+    },
+    {
+      "start": 60.56,
+      "end": 72.86,
+      "text": "Est-ce que ces clous anciens et un nouveau expérimentation de pionnière helpent à ramener les secrets incroyables des Égyptiens à la vie ?"
+    },
+    {
+      "start": 73.05,
+      "end": 83.31,
+      "text": "Et révèlent ce qu'il était vraiment comme pour les gens qui vivaient et mouraient en créant le plus grand monument que le monde ait jamais vu ?"
+    },
+    {
+      "start": 93.96,
+      "end": 95.32,
+      "text": "Les pyramides de Giza,"
+    },
+    {
+      "start": 96.93,
+      "end": 100.85,
+      "text": "une série de tomes gigantesques construites par les anciens égyptiens."
+    },
+    {
+      "start": 100.89,
+      "end": 107.7,
+      "text": "L'ancienne et la plus grande est la Grande Pyramide."
+    },
+    {
+      "start": 107.74,
+      "end": 111.3,
+      "text": "C'est le seul survivant des 7 merveilles de l'histoire ancienne."
+    },
+    {
+      "start": 111.36,
+      "end": 115.11,
+      "text": "C'était le rêve du pharaon Khufu,"
+    },
+    {
+      "start": 115.11,
+      "end": 118.52,
+      "text": "qui voulait la tombe la plus grande de toute l'histoire."
+    },
+    {
+      "start": 119.52,
+      "end": 122.44,
+      "text": "Mais exactement comment une civilisation ancienne..."
+    },
+    {
+      "start": 122.67,
+      "end": 126.01,
+      "text": "could build this colossus has been a mystery for millennia."
+    },
+    {
+      "start": 129.49,
+      "end": 133.21,
+      "text": "And archaeologist Mark Lehner is still looking for answers."
+    },
+    {
+      "start": 135.29,
+      "end": 139.41,
+      "text": "There are 2,300,000 stones in this pyramid."
+    },
+    {
+      "start": 140.42,
+      "end": 141.62,
+      "text": "And when you look closely,"
+    },
+    {
+      "start": 141.64,
+      "end": 143.34,
+      "text": "you can see the marks of the human hand."
+    },
+    {
+      "start": 143.86,
+      "end": 144.54,
+      "text": "Chisel marks."
+    },
+    {
+      "start": 146.02,
+      "end": 149.84,
+      "text": "Nothing like this had been seen before in the history of Egypt."
+    },
+    {
+      "start": 153.16,
+      "end": 156.51,
+      "text": "Ce qui rend la pyramide encore plus mystérieuse,"
+    },
+    {
+      "start": 156.63,
+      "end": 164.17,
+      "text": "c'est comment ils ont réussi à la construire dans ce désert inouï."
+    },
+    {
+      "start": 164.31,
+      "end": 166.72,
+      "text": "4 500 ans auparavant,"
+    },
+    {
+      "start": 166.72,
+      "end": 177.06,
+      "text": "les Égyptiens ont complètement transformé ce plateau sain qui dépassait le rivage Nile en construisant le plus grand monument connu pour l'homme."
+    },
+    {
+      "start": 177.06,
+      "end": 180.52,
+      "text": "La base couvre un endroit de 10 pieds de football."
+    },
+    {
+      "start": 181.61,
+      "end": 185.51,
+      "text": "Les créateurs ont trouvé et transporté tellement de pierres ici."
+    },
+    {
+      "start": 185.51,
+      "end": 189.43,
+      "text": "Ils pourraient avoir construit une wall half a meter tall around the entire planet."
+    },
+    {
+      "start": 190.95,
+      "end": 198.97,
+      "text": "But their mission was a monument over 140 meters high that would become the tallest building in the world for millennia."
+    },
+    {
+      "start": 202.41,
+      "end": 203.57,
+      "text": "Building the Great Pyramid,"
+    },
+    {
+      "start": 203.93,
+      "end": 206.88,
+      "text": "achieving this seems impossible."
+    },
+    {
+      "start": 207.22,
+      "end": 211.3,
+      "text": "This is not something that was done by a primitive society."
+    },
+    {
+      "start": 213.09,
+      "end": 216.93,
+      "text": "Donc comment les anciens Égyptiens ont-ils géré cette incroyable fête ?"
+    },
+    {
+      "start": 216.95,
+      "end": 222.61,
+      "text": "Est-ce que une nouvelle découverte phénoménale,"
+    },
+    {
+      "start": 222.61,
+      "end": 224.11,
+      "text": "250 kilomètres de distance,"
+    },
+    {
+      "start": 224.11,
+      "end": 225.53,
+      "text": "peut révéler l'antwort ?"
+    },
+    {
+      "start": 227.84,
+      "end": 237.96,
+      "text": "Wadi al-Jaf est un settlement de désert remote que les hommes qui ont travaillé sur les pyramides ont utilisé comme un hub de consommation."
+    },
+    {
+      "start": 237.96,
+      "end": 239.26,
+      "text": "Durant les excavations,"
+    },
+    {
+      "start": 239.61,
+      "end": 244.39,
+      "text": "Les archéologues ont détruit le plus ancien manuscrit de papyrus jamais trouvé."
+    },
+    {
+      "start": 245.37,
+      "end": 254.35,
+      "text": "Pierre Talay décode le texte et cherche des réponses qui peuvent finalement montrer comment les Égyptiens ont construit la Grande Pyramide."
+    },
+    {
+      "start": 254.35,
+      "end": 256.85,
+      "text": "Depuis le jour de la découverte,"
+    },
+    {
+      "start": 256.85,
+      "end": 261.65,
+      "text": "il était assez évident que nous avions le papyrus le plus vieux jamais trouvé dans le monde."
+    },
+    {
+      "start": 263.03,
+      "end": 267.33,
+      "text": "Pierre veut voir si ce document est vraiment sur la Grande Pyramide."
+    },
+    {
+      "start": 268.48,
+      "end": 270.04,
+      "text": "Est-ce que ça raconte le pharaon Khufu ?"
+    },
+    {
+      "start": 271.35,
+      "end": 273.62,
+      "text": "Pierre pense qu'un symbole ancien,"
+    },
+    {
+      "start": 273.66,
+      "end": 274.5,
+      "text": "appelé cartouche,"
+    },
+    {
+      "start": 274.96,
+      "end": 277.88,
+      "text": "pourrait lui donner la réponse."
+    }
+  ],
+  "full_text": "Egypte's Great Pyramid, the tallest structure on earth for thousands of years. It all started with the quest to make a gigantic pyramid that was perfect. Nothing on this scale had ever been attempted before. The Great Pyramid wasn't just a building, it is where the king would have lived eternally. For four and a half thousand years, how this supersized burial chamber was built... a été une énigme. Mais peuvent-ils, les archéologues, enfin résoudre le mystère, grâce à de merveilleuses nouvelles découvertes d'un journal des travailleurs de la pyramide perdu depuis des milliers d'années ? C'est une nouvelle façon de voir la construction de cette pyramide. ...à un bateau mystérieusement entomé qui est maintenant excavé à la base de la pyramide. C'est le premier projet, non seulement en Égypte, mais dans tout le monde. Est-ce que ces clous anciens et un nouveau expérimentation de pionnière helpent à ramener les secrets incroyables des Égyptiens à la vie ? Et révèlent ce qu'il était vraiment comme pour les gens qui vivaient et mouraient en créant le plus grand monument que le monde ait jamais vu ? Les pyramides de Giza, une série de tomes gigantesques construites par les anciens égyptiens. L'ancienne et la plus grande est la Grande Pyramide. C'est le seul survivant des 7 merveilles de l'histoire ancienne. C'était le rêve du pharaon Khufu, qui voulait la tombe la plus grande de toute l'histoire. Mais exactement comment une civilisation ancienne... could build this colossus has been a mystery for millennia. And archaeologist Mark Lehner is still looking for answers. There are 2,300,000 stones in this pyramid. And when you look closely, you can see the marks of the human hand. Chisel marks. Nothing like this had been seen before in the history of Egypt. Ce qui rend la pyramide encore plus mystérieuse, c'est comment ils ont réussi à la construire dans ce désert inouï. 4 500 ans auparavant, les Égyptiens ont complètement transformé ce plateau sain qui dépassait le rivage Nile en construisant le plus grand monument connu pour l'homme. La base couvre un endroit de 10 pieds de football. Les créateurs ont trouvé et transporté tellement de pierres ici. Ils pourraient avoir construit une wall half a meter tall around the entire planet. But their mission was a monument over 140 meters high that would become the tallest building in the world for millennia. Building the Great Pyramid, achieving this seems impossible. This is not something that was done by a primitive society. Donc comment les anciens Égyptiens ont-ils géré cette incroyable fête ? Est-ce que une nouvelle découverte phénoménale, 250 kilomètres de distance, peut révéler l'antwort ? Wadi al-Jaf est un settlement de désert remote que les hommes qui ont travaillé sur les pyramides ont utilisé comme un hub de consommation. Durant les excavations, Les archéologues ont détruit le plus ancien manuscrit de papyrus jamais trouvé. Pierre Talay décode le texte et cherche des réponses qui peuvent finalement montrer comment les Égyptiens ont construit la Grande Pyramide. Depuis le jour de la découverte, il était assez évident que nous avions le papyrus le plus vieux jamais trouvé dans le monde. Pierre veut voir si ce document est vraiment sur la Grande Pyramide. Est-ce que ça raconte le pharaon Khufu ? Pierre pense qu'un symbole ancien, appelé cartouche, pourrait lui donner la réponse. La cartouche est un cercle dans lequel les gens égyptiens ont utilisé le nom du règne. Il y a le script phonétique de Kh, Khou, Hef, Khou, qui est le nom de Khufu. C'est un breakthrough incroyable. Car c'est le seul papyrus du temps de Khufu qui mentionne le pharaon. Mais Pierre a aussi besoin d'évidence que cela se déroule directement à la Grande Pyramide. Ce petit triangle est la forme de la pyramide. Le nom de la pyramide est Arrête Rufu, l'horizon de Rufu. Et nous avons été touchés, je pense, au moins 20 fois par ces papyrus. Pierre n'est pas en doute que ce document a été écrit par quelqu'un qui travaillait sur la bâtimentation incroyable de Kufu. Mais la grande question... Pierre décode le nom de l'auteur. C'est un homme appelé Mera. Le papyrus révèle que Mera était un inspecteur en charge d'un bateau de cargos et 40 travailleurs élites. Il décrive comment son travail démentant de sa équipe transportait des milliers de tonnes de pierres. au-delà de la rivière Nile. Et Pierre sait maintenant que la destination de Meraz était la construction de la grande pyramide. Pierre révèle que la rivière Nile et les bateaux de cargo comme Meraz ont joué un rôle plus important dans la construction de la pyramide que beaucoup d'experts ont imaginé. C'est une nouvelle façon de voir la construction de cette pyramide, car on ne sait pas si bien comment elle a été construite. Et ces documents donnent de très précieuses informations sur la façon dont les travailleurs ont pu construire cette grande construction. Pierre veut analyser le journal d'Incredible de Mera, en détails forensiques, pour voir si ça peut déclencher encore plus de secrets sur comment les Égyptiens ont construit le tombeau géant de Khufu. Mais à Cairo, un archéologue veut aller encore plus loin. Mohamed Abdel Maguid et son équipe pensent que la meilleure façon de apprendre plus sur comment Merah a transporté de la pierre à la pyramide... est de recréer chaque étape de sa voyage. Mohamed's plan est de construire un bateau de cargo de bois en utilisant les techniques de Mera et de couper une pierre de la même qu'il a utilisée. Il va alors essayer de sailler le bloc de pierre au Nile avant de le draguer au pied de la pyramide. Mera a mis de très bonnes informations pour nous. Et peut-être... Experimenter cela va aider beaucoup à prendre un pas en avant dans le domaine. Mohamed's first challenge is to rebuild Mera's boat. The papyrus reveals the vessel was strong enough to carry giant rocks. But Mohamed needs more clues about how it was made and what it looked like. He thinks the answers may lie 20 kilometers from the Giza pyramids, in Saqqara. C'est un tombeau d'arrière-planin ancien construit juste après la Grande Pyramide pour un homme appelé T. C'est le plus grand et le plus décoré de toute la région, pour n'importe quel non-royal. Il a montré que le T a été très important. C'est le stade de T. T était un des officiels. Nous avons beaucoup de descriptions de ses emplois. L'un d'entre eux est le maître de la tête royale. Mais ce n'est pas le maître de la tête royale que Mohammed est intéressé. Il espère que certaines étranges carvées de mur révèlent les secrets du vaisseau de mer. Cette tombe est très célèbre pour ses scènes de construction de bateaux. Sur une seule bateau, on peut en compter 13 personnes. Tout le monde est occupé de quelque chose. Il n'y a pas d'écriture de l'époque de Merah sur comment ils ont construit leurs bateaux de cargos. Donc décipherer ces scènes est la meilleure chance de Mohamed de faire bien son bateau. D'abord, il voit quelles outils ils avaient. Ici, vous pouvez les voir. Ils ont utilisé la soupe. Ici, ils l'ont ajustée avec la petite blague de l'aigle. Mohamed peut le voir. que les Égyptiens ont fait de leur bateau fort pour porter de grandes roches, grâce à la précision et la force de leur joint. Tout avait à se mettre exactement. Ils ont mis la planque et ils ont commencé à la pousser dans la hale pour faire une unité. Vous pouvez voir qu'entre les deux planques, nous avons un tenon. Ils doivent les armes pour les forcer à l'intérieur. Il y a beaucoup de choses à apprendre selon ce que nous savons des temps. Mais le plus important, Mohamed peut enfin voir ce que ces bateaux ressemblaient et la forme exacte qu'ils ont pris. à la chambre de bateau, le team commence à construire comme les dessins ont montré dans des endroits, le team utilise des plinques longues et très épaises qui gèrent toute la longueur de la bateau pour donner de la force et de la stabilité le tombeau a beaucoup aidé dans la construction de la bateau la forme des plinques les méthodes de l'assemblage l'importance des plinques C'est intéressant pour nous pour comprendre comment l'homme égyptien a tout ce qu'il a en soi. Mohamed's boat will carry an average size pyramid block. To cope with this two and a half ton stone, Mohamed's vessel will have to be incredibly strong. Transporting rocks by boat... C'était beaucoup plus facile pour les anciens Égyptiens de les dépasser à large distance sur la terre. Mais il y a un mystère. Aujourd'hui, la pyramide est à plus de 8 km du rivage. Donc comment a-t-il réussi à mettre son bateau et son cargo plus proche du site de construction ? Dans le désert de Wadi al-Jaf. Pierre pense avoir trouvé l'antwort dans la journalière de Mera. Il a découvert que Mera n'a pas seulement conduit des roches. Son équipe a aussi été employée pour défendre ce problème de l'accès. Ce que nous pouvons voir des roches, c'est que Mera ne travaille pas tout le temps pour apporter des blocs à la pyramide. C'est seulement une des différentes missions qu'il a pendant l'année. La saison que l'équipe de Mera a travaillée était importante. Parce que le Nile a agi très différemment au cours du temps. Les experts ont découvert que le cours du Nile a changé. Dans le temps de Khufu, il a volé environ 2 km de la place de la pyramide. C'était encore trop loin pour la bateau de Mera. Mais chaque année, en hiver, les pluies s'éloignent du Nile. Et une forte plage pourrait signifier que l'eau est arrivée à moins de 50 km de la pyramide. Mais cette eau de plage n'était pas assez profonde pour des bateaux de cargo. Donc comment peut-on exploiter la plage pour aller plus près ? Le papyrus montre que Mera a ferryé des hommes à la pyramide pour ce défi. Dans la première partie du document, nous avons juste deux voyages qui vont très rapidement pour transporter des gens qui font quelque chose dans l'endroit de Giza. Et le date indiquerait que nous sommes probablement en juillet ou en avril, au début de la flotte du Nile. Merah était en train de se mettre en place pour la début de la saison de la flotte. Son objectif était une mission d'ingénieur qui était importante pour le succès de la pyramide. Le papyrus révèle que Merah et son équipe de 40 hommes Ils travaillent sur un dike, une vaste banque de terre qui rejoint l'eau. Ils ont enregistré l'escalier. Merer dit que l'équipe a appuyé des pièges de bois. Ce qu'il décrivait, c'est l'ouverture du dike. Et la suddene sortie de l'eau. Merah avait délibéré de channeler de l'eau pour faire de son vaisseau plus proche de la pyramide. Si Pierre a décodé le papyrus correctement, il y a dû y avoir un channel manqué pour contenir de vastes quantités de eau de plume. Mais si c'est vrai, où est l'évidence ? À la plateau de Giza, Marc Lehner et son équipe... sont en train de trouver la route que pourrait avoir pris Mera's mysterious waterway. Ce que nous essayons de faire, c'est de trouver le plan de la plage de son temps. Pour locater le canal caché, Marc doit voir quelle terre a été floodée de temps en temps et quelle terre a été sous l'eau le plus de l'année dans le canal de Merah. La clé est le silt. Vous ne pouvez pas demander une différence claire. Vous avez de la mer, d'un moment donné, peut-être de la mer, de la mer, et puis le Nile revient et dépose ce silt. C'est le profil normal, de la mer de la désert. C'est un silt de la Nile. Ce silt montre à Marc que cette zone était juste une plaine de plage et pas un chemin d'eau. Mais il ne s'est pas encore donné la chance de chercher des canaux, car ce silt a été déposé longtemps après la construction de la pyramide. Ces couches de silt sont des périodes grecques et romaines. Nous le savons de l'analysé, mais aussi de... Les poteries, vous voyez encore des poteries greco-romaines imbibées dans ces coulisses. Marc doit trouver la coulisse qui a été déposée pendant le règne de Khufu. Il a traqué des samples de plus en plus profond sur Terre. Pour de nombreuses mètres, les corps de drill ont trouvé rien mais du sable sec. Et ",
+  "video_id": "f7t13W1jOMU",
+  "vtt_file": "f7t13W1jOMU.en.vtt"
+}

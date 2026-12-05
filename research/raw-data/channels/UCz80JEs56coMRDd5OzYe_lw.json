@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCz80JEs56coMRDd5OzYe_lw",
+  "channel_name": "AI with Surya",
+  "channel_url": "https://www.youtube.com/channel/UCz80JEs56coMRDd5OzYe_lw",
+  "channel_handle": "@suryakunju",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments"
+  ],
+  "subscriber_count": 32200,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 9250.0,
+  "mean_views": 15436.1,
+  "max_views": 63000,
+  "min_views": 722,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 5,
+  "strong_hits_100k": 0,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 63143,
+  "best_views_to_subs": 1.961,
+  "recent_videos": [
+    {
+      "video_id": "ayANKJ-75L0",
+      "title": "I Built an App That Takes Payments, No Code Needed (Atoms.dev)",
+      "url": "https://www.youtube.com/watch?v=ayANKJ-75L0",
+      "view_count": 722,
+      "duration_sec": 348,
+      "tab": "videos"
+    },
+    {
+      "video_id": "J9ATZajHujo",
+      "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
+      "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
+      "view_count": 13000,
+      "duration_sec": 871,
+      "tab": "videos"
+    },
+    {
+      "video_id": "z0PfYBZ5z-o",
+      "title": "How to Use Antigravity CLI Better Than 99% of People",
+      "url": "https://www.youtube.com/watch?v=z0PfYBZ5z-o",
+      "view_count": 7800,
+      "duration_sec": 532,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IFHOF2MHm-E",
+      "title": "Google Gemini's FREE Personal Agent is HERE!",
+      "url": "https://www.youtube.com/watch?v=IFHOF2MHm-E",
+      "view_count": 14000,
+      "duration_sec": 672,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Ypgy7hqucQ0",
+      "title": "10 Google Antigravity Features Most People Never Turn On",
+      "url": "https://www.youtube.com/watch?v=Ypgy7hqucQ0",
+      "view_count": 28000,
+      "duration_sec": 707,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sc1otPWFw8s",
+      "title": "Google Stitch Loop: Real-Time App Optimization Is Finally Here",
+      "url": "https://www.youtube.com/watch?v=sc1otPWFw8s",
+      "view_count": 5500,
+      "duration_sec": 436,
+      "tab": "videos"
+    },
+    {
+      "video_id": "F4LsQiDBF_8",
+      "title": "Gemini Can Edit Your Videos Now: I Tested It on My Own 16-Minute Video",
+      "url": "https://www.youtube.com/watch?v=F4LsQiDBF_8",
+      "view_count": 8700,
+      "duration_sec": 341,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ER9PnsVuUwg",
+      "title": "Antigravity + Gemini 4 Neon Built My Entire Product Launch (6 Levels)",
+      "url": "https://www.youtube.com/watch?v=ER9PnsVuUwg",
+      "view_count": 25000,
+      "duration_sec": 770,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IuLx65nSyB4",
+      "title": "Why Google Tabletop is different from every other AI tool",
+      "url": "https://www.youtube.com/watch?v=IuLx65nSyB4",
+      "view_count": 9500,
+      "duration_sec": 422,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GbxFKE1ECWY",
+      "title": "I Tested Google's New Decision Model: 3,000 Tasks, 10 Cents",
+      "url": "https://www.youtube.com/watch?v=GbxFKE1ECWY",
+      "view_count": 9000,
+      "duration_sec": 968,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zduchgrDTmY",
+      "title": "Google AI Studio for Normal People (2026 Deep Dive)",
+      "url": "https://www.youtube.com/watch?v=zduchgrDTmY",
+      "view_count": 41000,
+      "duration_sec": 1076,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HANILv4mTzk",
+      "title": "Google Antigravity: 7 Ways to Run AI Agents (and When NOT to)",
+      "url": "https://www.youtube.com/watch?v=HANILv4mTzk",
+      "view_count": 63000,
+      "duration_sec": 947,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_nZmgZ_O2oY",
+      "title": "Gemini 4 Neon: I Tested It on 4 Real Demos",
+      "url": "https://www.youtube.com/watch?v=_nZmgZ_O2oY",
+      "view_count": 8000,
+      "duration_sec": 533,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LmQWEDTHQZI",
+      "title": "Meta Just Released E-Means and It Breaks Everything about Segmentation & Clustering in Machine Learn",
+      "url": "https://www.youtube.com/watch?v=LmQWEDTHQZI",
+      "view_count": 5200,
+      "duration_sec": 502,
+      "tab": "videos"
+    },
+    {
+      "video_id": "op2Sb_TIjUo",
+      "title": "DeepSeek Harness has a new CREATOR Mode!",
+      "url": "https://www.youtube.com/watch?v=op2Sb_TIjUo",
+      "view_count": 4300,
+      "duration_sec": 383,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eeKwSC6lHDs",
+      "title": "Meta Muse Spaces: Build Apps Inside a Chat!",
+      "url": "https://www.youtube.com/watch?v=eeKwSC6lHDs",
+      "view_count": 1300,
+      "duration_sec": 491,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sYzLNQNk3Ec",
+      "title": "Google AI Studio Just Got BIG Updates (Maps, Plan Mode, New Models & More)",
+      "url": "https://www.youtube.com/watch?v=sYzLNQNk3Ec",
+      "view_count": 17000,
+      "duration_sec": 612,
+      "tab": "videos"
+    },
+    {
+      "video_id": "yvq3lEyWdE8",
+      "title": "Gemini 4 Hydrogen Is Here: 2.5x Faster, Tested",
+      "url": "https://www.youtube.com/watch?v=yvq3lEyWdE8",
+      "view_count": 18000,
+      "duration_sec": 612,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zekuRWMAlBA",
+      "title": "DeepSeek Superagent + Gemini: An AI Team That Works On Its Own",
+      "url": "https://www.youtube.com/watch?v=zekuRWMAlBA",
+      "view_count": 3700,
+      "duration_sec": 410,
+      "tab": "videos"
+    },
+    {
+      "video_id": "N0v0sY43o7I",
+      "title": "Gemini Decision 1 Is Google’s NEW Decision Model, and It’s DIFFERENT",
+      "url": "https://www.youtube.com/watch?v=N0v0sY43o7I",
+      "view_count": 26000,
+      "duration_sec": 593,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:44Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCzjx31SDNrEKA1UZt1A76eg",
+  "channel_name": "CompareZone",
+  "channel_url": "https://www.youtube.com/channel/UCzjx31SDNrEKA1UZt1A76eg",
+  "channel_handle": "@CompareZone-l7g",
+  "primary_niche": "military-aerospace-3d",
+  "niches_seen": [
+    "military-aerospace-3d"
+  ],
+  "subscriber_count": 241000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 24,
+  "videos_tab_count": 4,
+  "shorts_tab_count": 20,
+  "median_views": 28500.0,
+  "mean_views": 32269.3,
+  "max_views": 115000,
+  "min_views": 463,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 15,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 72945728,
+  "best_views_to_subs": 302.679,
+  "recent_videos": [
+    {
+      "video_id": "-Z7LSbnCyVg",
+      "title": "MiG-29 IRIAF Takeoff on a Snowy Runway | War Thunder Showcase",
+      "url": "https://www.youtube.com/watch?v=-Z7LSbnCyVg",
+      "view_count": 463,
+      "duration_sec": 59,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ipzAyi_aYBQ",
+      "title": "Multiple Attack Helicopter Strikes | Live Combat Action",
+      "url": "https://www.youtube.com/watch?v=ipzAyi_aYBQ",
+      "view_count": 4500,
+      "duration_sec": 137,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cXxy5tZ8BoM",
+      "title": "Multiple Fighter Jets Fly Over City at Night – Realistic Simulation",
+      "url": "https://www.youtube.com/watch?v=cXxy5tZ8BoM",
+      "view_count": 4400,
+      "duration_sec": 130,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bd8HLmZ5MEY",
+      "title": "Su-34 Attacks Enemy Warships with Precision Missiles!",
+      "url": "https://www.youtube.com/watch?v=bd8HLmZ5MEY",
+      "view_count": 4100,
+      "duration_sec": 14,
+      "tab": "videos"
+    },
+    {
+      "video_id": "kmA6q4CARDA",
+      "title": "F-15 Pilot Activates Ejection Seat at the Last Second",
+      "url": "https://www.youtube.com/shorts/kmA6q4CARDA",
+      "view_count": 8200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "DfeW54YM7TU",
+      "title": "Su-33 Shot Down by Pantsir Air Defense Autocannon!",
+      "url": "https://www.youtube.com/shorts/DfeW54YM7TU",
+      "view_count": 21000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Qx59VysGs3E",
+      "title": "Attack Helicopter Missile Hits the F-15 Fighter Jet",
+      "url": "https://www.youtube.com/shorts/Qx59VysGs3E",
+      "view_count": 67000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "zI2JAym4Fks",
+      "title": "F-15 Eagle Heavy Payload Release in Action",
+      "url": "https://www.youtube.com/shorts/zI2JAym4Fks",
+      "view_count": 18000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "nqwkJY-yPDM",
+      "title": "MiG-29 Pilot Makes a Last Second Ejection",
+      "url": "https://www.youtube.com/shorts/nqwkJY-yPDM",
+      "view_count": 25000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "NAuNN4zOFEA",
+      "title": "JF-17 Thunder Naval Carrier Landing At Sea 2",
+      "url": "https://www.youtube.com/shorts/NAuNN4zOFEA",
+      "view_count": 3800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "pJF3n5oV5gw",
+      "title": "PGZ-09 Air Defense System Tracks Yak-130 Jet",
+      "url": "https://www.youtube.com/shorts/pJF3n5oV5gw",
+      "view_count": 91000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "2oj8LsSBCLs",
+      "title": "USS Navy Warship Auto Air Defense System on Action",
+      "url": "https://www.youtube.com/shorts/2oj8LsSBCLs",
+      "view_count": 56000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "_T7dACQEeWQ",
+      "title": "Su-35 Makes an Extreme Nose Up Move on a Naval Carrier",
+      "url": "https://www.youtube.com/shorts/_T7dACQEeWQ",
+      "view_count": 42000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "TjYX-fXp2kI",
+      "title": "MiG-29 Landing Ends With a Heavy Runway Impact",
+      "url": "https://www.youtube.com/shorts/TjYX-fXp2kI",
+      "view_count": 41000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "8x2YheZagRw",
+      "title": "Tank Cannon Scores a Direct Hit on an Attack Helicopter",
+      "url": "https://www.youtube.com/shorts/8x2YheZagRw",
+      "view_count": 45000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "7Bq7iEB4XY4",
+      "title": "B-52H Bomber Crew Makes a Split Second Ejection",
+      "url": "https://www.youtube.com/shorts/7Bq7iEB4XY4",
+      "view_count": 19000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "iRAqKP4Z52E",
+      "title": "Ka-50 Attack Helicopter Pilot Ejection System on Action",
+      "url": "https://www.youtube.com/shorts/iRAqKP4Z52E",
+      "view_count": 30000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "boNyujEZmy8",
+      "title": "Russian Pilot Makes an Incredible Landing in a Rice Field",
+      "url": "https://www.youtube.com/shorts/boNyujEZmy8",
+      "view_count": 27000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "lMQOdWUw9Ys",
+      "title": "Sukhoi Jet Pilot Ejection on Action",
+      "url": "https://www.youtube.com/shorts/lMQOdWUw9Ys",
+      "view_count": 36000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "nsrYXTKt8CA",
+      "title": "Russian Air Defense Sa-8 Gekho Osa Akm on Action",
+      "url": "https://www.youtube.com/shorts/nsrYXTKt8CA",
+      "view_count": 35000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:24Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,275 @@
+[
+  {
+    "index": 1,
+    "niche_slug": "extreme-survival-scenarios",
+    "query": "what if 3d simulation",
+    "url": "https://www.youtube.com/results?search_query=what+if+3d+simulation",
+    "collected_utc": "2026-12-04T23:31:13.492Z",
+    "overall_score": 70,
+    "overall_rating": "HIGH",
+    "volume": "High",
+    "competition": "Low",
+    "highest_views": "21.7M",
+    "avg_views": "4.0M",
+    "avg_subs": "3.9M",
+    "avg_age": "2 years",
+    "last_7_days": "1/16",
+    "top_videos": [
+      {"title": "Is Reality Real? The Simulation Argument", "channel": "Kurzgesagt – In a Nutshell", "video_url": "https://www.youtube.com/watch?v=tlTKTTt47WE", "vph": "31", "outlier_score": null},
+      {"title": "We Live in a Simulation. The evidence is everywhere. All you have to do is look.", "channel": "The Why Files", "video_url": "https://www.youtube.com/watch?v=4wMhXxZ1zNM", "vph": "280", "outlier_score": null},
+      {"title": "What If Every Asteroid Hit Earth at Once? (SIMULATION)", "channel": "What If", "video_url": "https://www.youtube.com/watch?v=Q9F0z4CR0gM", "vph": "1.5K", "outlier_score": "5.5x"}
+    ]
+  },
+  {
+    "index": 2,
+    "niche_slug": "visual-facts-scale-shorts",
+    "query": "3d animation facts",
+    "url": "https://www.youtube.com/results?search_query=3d+animation+facts",
+    "collected_utc": "2026-12-04T23:31:39.860Z",
+    "overall_score": 69,
+    "overall_rating": "HIGH",
+    "volume": "High",
+    "competition": "Low",
+    "highest_views": "3.6M",
+    "avg_views": "1.1M",
+    "avg_subs": "1.5M",
+    "avg_age": "3 years",
+    "last_7_days": "1/7",
+    "top_videos": [
+      {"title": "The making of history's first 3D animation", "channel": "camwing", "video_url": "https://www.youtube.com/watch?v=-ebllmoLIf4", "vph": "13", "outlier_score": "1x"},
+      {"title": "Slicing A Bullet In Half? #3danimationfact #facts #science", "channel": "Master Mind", "video_url": "https://www.youtube.com/shorts/SByVG9mlGvE", "vph": "100", "outlier_score": ">100x"},
+      {"title": "How Pixar Changed 3D Animation With Every Movie (Part 1, 'Toy Story' to 'Cars 2') | Movies Insider", "channel": "Insider", "video_url": "https://www.youtube.com/watch?v=n1xAYik1g-w", "vph": "7", "outlier_score": null}
+    ]
+  },
+  {
+    "index": 3,
+    "niche_slug": "3d-engineering-explainers",
+    "query": "how it works 3d animation",
+    "url": "https://www.youtube.com/results?search_query=how+it+works+3d+animation",
+    "collected_utc": "2026-12-04T23:32:02.081Z",
+    "overall_score": 72,
+    "overall_rating": "HIGH",
+    "volume": "Very high",
+    "competition": "Medium",
+    "highest_views": "20.0M",
+    "avg_views": "2.2M",
+    "avg_subs": "1.1M",
+    "avg_age": "2 years",
+    "last_7_days": "2/19",
+    "top_videos": [
+      {"title": "Every 3D Animation Concept Explained, in 3D", "channel": "Digitalist", "video_url": "https://www.youtube.com/watch?v=keKNzdYiaBc", "vph": "2", "outlier_score": null},
+      {"title": "The Easiest 3D Animation Exercise for Beginners", "channel": "Doodley", "video_url": "https://www.youtube.com/watch?v=dwdlISy9940", "vph": "18", "outlier_score": "1x"},
+      {"title": "How WiFi Actually Works (3D Animation)", "channel": "Exploded Works", "video_url": "https://www.youtube.com/watch?v=Lv8aTcYV_MI", "vph": "8.1K", "outlier_score": "18.1x"}
+    ]
+  },
+  {
+    "index": 4,
+    "niche_slug": "medical-3d-anatomy",
+    "query": "3d medical animation explained",
+    "url": "https://www.youtube.com/results?search_query=3d+medical+animation+explained",
+    "collected_utc": "2026-12-04T23:32:32.028Z",
+    "overall_score": 22,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Medium",
+    "highest_views": "35.2M",
+    "avg_views": "6.6M",
+    "avg_subs": "1.2M",
+    "avg_age": "7 years",
+    "last_7_days": "0/18",
+    "top_videos": [
+      {"title": "Educational Content ,From Fertilization To Childbirth | 3d medical animation | by Dandelion Team", "channel": "Dandelion Medical Animation", "video_url": "https://www.youtube.com/watch?v=s-Xpa5UZAZs", "vph": "373", "outlier_score": null},
+      {"title": "3D Medical Animation - What is Cancer?", "channel": "BioDigital, Inc.", "video_url": "https://www.youtube.com/watch?v=LEpTTolebqo", "vph": "20", "outlier_score": null},
+      {"title": "Alveoli 3D Medical Animation", "channel": "Nanobot Group", "video_url": "https://www.youtube.com/watch?v=rDQbYyZOR4o", "vph": "10", "outlier_score": null}
+    ]
+  },
+  {
+    "index": 5,
+    "niche_slug": "monte-carlo-simulations",
+    "query": "we simulated 1000 times",
+    "url": "https://www.youtube.com/results?search_query=we+simulated+1000+times",
+    "collected_utc": "2026-12-04T23:32:55.471Z",
+    "overall_score": 31,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Low",
+    "highest_views": "105.8M",
+    "avg_views": "7.6M",
+    "avg_subs": "482.0K",
+    "avg_age": "a year",
+    "last_7_days": "3/14",
+    "top_videos": [
+      {"title": "We Simulated The Bundesliga 1,000 Times. Dortmund Are In Trouble", "channel": "ThePurpleBoard", "video_url": "https://www.youtube.com/watch?v=KTnhF28X_t4", "vph": "4", "outlier_score": null},
+      {"title": "Simulating an Ant Colony for 1000 Days", "channel": "Dr. Plants", "video_url": "https://www.youtube.com/watch?v=PyiCHWfBQPY", "vph": "8.8K", "outlier_score": "1.3x"},
+      {"title": "I Simulated Yellowstone Erupting 1,000 Times", "channel": "Pawn Goes First", "video_url": "https://www.youtube.com/watch?v=yy-kA449q2Y", "vph": "5", "outlier_score": "34.1x"}
+    ]
+  },
+  {
+    "index": 6,
+    "niche_slug": "ai-agent-experiments",
+    "query": "ai agent simulation experiment",
+    "url": "https://www.youtube.com/results?search_query=ai+agent+simulation+experiment",
+    "collected_utc": "2026-12-04T23:33:14.589Z",
+    "overall_score": 20,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Medium",
+    "highest_views": "24.7M",
+    "avg_views": "3.1M",
+    "avg_subs": "2.6M",
+    "avg_age": "a year",
+    "last_7_days": "0/15",
+    "top_videos": [
+      {"title": "This Al Minecraft Simulation Is Terrifying Scientists", "channel": "Pursuit of Wonder", "video_url": "https://www.youtube.com/watch?v=u7U6nIsJrHM", "vph": "156", "outlier_score": "2.6x"},
+      {"title": "Stanford Global Alumni Webinar | August 2025 | AI Agent Simulation of Human Behavior", "channel": "Stanford Online", "video_url": "https://www.youtube.com/watch?v=sMB4YYJDeIg", "vph": null, "outlier_score": "1.2x"},
+      {"title": "Multi-Agent Hide and Seek", "channel": "OpenAI", "video_url": "https://www.youtube.com/watch?v=kopoLzvh5jY", "vph": "26", "outlier_score": null}
+    ]
+  },
+  {
+    "index": 7,
+    "niche_slug": "prehistoric-paleo-3d",
+    "query": "prehistoric ocean 3d documentary",
+    "url": "https://www.youtube.com/results?search_query=prehistoric+ocean+3d+documentary",
+    "collected_utc": "2026-12-04T23:33:37.660Z",
+    "overall_score": 28,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Low",
+    "highest_views": "11.2M",
+    "avg_views": "804.8K",
+    "avg_subs": "189.4K",
+    "avg_age": "2 years",
+    "last_7_days": "1/19",
+    "top_videos": [
+      {"title": "This Prehistoric Ocean Was Thalassophobia On Steroids", "channel": "ExtinctZoo", "video_url": "https://www.youtube.com/watch?v=SpoqgjauXSg", "vph": "532", "outlier_score": "4.5x"},
+      {"title": "The Secrets of the Ancient Sea - 360 degree animation", "channel": "Eesti Loodusmuuseum", "video_url": "https://www.youtube.com/watch?v=cGQd_qNGYgA", "vph": "2", "outlier_score": ">100x"},
+      {"title": "Подорож морського короля до доісторичного світу IMAX 2010 1080p x264 DTS KiNGDOM", "channel": "thecostyro74", "video_url": "https://www.youtube.com/watch?v=QgugvTUjP4k", "vph": null, "outlier_score": ">100x"}
+    ]
+  },
+  {
+    "index": 8,
+    "niche_slug": "internet-culture-docs",
+    "query": "internet documentary rise and fall",
+    "url": "https://www.youtube.com/results?search_query=internet+documentary+rise+and+fall",
+    "collected_utc": "2026-12-04T23:34:00.791Z",
+    "overall_score": 22,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Medium",
+    "highest_views": "5.3M",
+    "avg_views": "1.2M",
+    "avg_subs": "1.4M",
+    "avg_age": "3 years",
+    "last_7_days": "2/20",
+    "top_videos": [
+      {"title": "The Strangest Place on the Internet", "channel": "fern", "video_url": "https://www.youtube.com/watch?v=dU7gCt-7kKk", "vph": "1.1K", "outlier_score": "0.8x"},
+      {"title": "The Rise and Fall of Terrorgram (full documentary) | FRONTLINE", "channel": "FRONTLINE PBS | Official", "video_url": "https://www.youtube.com/watch?v=l8nsgzwuc_o", "vph": "22", "outlier_score": "6.5x"},
+      {"title": "The Rise and Fall of MySpace, the Social Network That Ruled the Internet Before Facebook", "channel": "Tech District", "video_url": "https://www.youtube.com/watch?v=swp0RTieiGk", "vph": null, "outlier_score": "1.6x"}
+    ]
+  },
+  {
+    "index": 9,
+    "niche_slug": "geography-geopolitics-maps",
+    "query": "geography explained animated map",
+    "url": "https://www.youtube.com/results?search_query=geography+explained+animated+map",
+    "collected_utc": "2026-12-04T23:34:25.232Z",
+    "overall_score": 29,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Low",
+    "highest_views": "18.2M",
+    "avg_views": "1.8M",
+    "avg_subs": "2.0M",
+    "avg_age": "2 years",
+    "last_7_days": "0/15",
+    "top_videos": [
+      {"title": "The WORLD Explained in 30 Maps!", "channel": "Globe Addict David", "video_url": "https://www.youtube.com/watch?v=yy-tDSvoczk", "vph": "61", "outlier_score": ">100x"},
+      {"title": "HOW I MADE GEOGRAPHY MAP ANIMATION VIDEOS USING 100% FREE FULL TUTORIALS", "channel": "TechMora AI", "video_url": "https://www.youtube.com/watch?v=d2BiQxouw9Y", "vph": "6", "outlier_score": "11.2x"},
+      {"title": "Як я створюю ДИВОВИЖНІ відео з географії лише за допомогою БЕЗКОШТОВНИХ інструментів штучного інт...", "channel": "BigStepsMedia", "video_url": "https://www.youtube.com/watch?v=xzMT773fAtA", "vph": "13", "outlier_score": "6.1x"}
+    ]
+  },
+  {
+    "index": 10,
+    "niche_slug": "history-visual-docs",
+    "query": "untold history documentary animated",
+    "url": "https://www.youtube.com/results?search_query=untold+history+documentary+animated",
+    "collected_utc": "2026-12-04T23:34:47.200Z",
+    "overall_score": 28,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Low",
+    "highest_views": "5.2M",
+    "avg_views": "1.5M",
+    "avg_subs": "2.1M",
+    "avg_age": "a year",
+    "last_7_days": "0/13",
+    "top_videos": [
+      {"title": "1500 Years of Russian History in 27 Minutes [NO AI]", "channel": "Animated History", "video_url": "https://www.youtube.com/watch?v=pBJpDpMqigw", "vph": "72", "outlier_score": "1.7x"},
+      {"title": "Your American History Class Skipped the Worst Parts", "channel": "Animated History", "video_url": "https://www.youtube.com/watch?v=iV6KAmHb04o", "vph": "853", "outlier_score": "2x"},
+      {"title": "The Untold Story of Mansa Musa | Africa’s Greatest King | Animated History Story", "channel": "Before & After America", "video_url": "https://www.youtube.com/watch?v=GIF4WGtzPFk", "vph": "2", "outlier_score": null}
+    ]
+  },
+  {
+    "index": 11,
+    "niche_slug": "architecture-megaprojects",
+    "query": "megaproject engineering 3d",
+    "url": "https://www.youtube.com/results?search_query=megaproject+engineering+3d",
+    "collected_utc": "2026-12-04T23:35:11.450Z",
+    "overall_score": 21,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Medium",
+    "highest_views": "55.3M",
+    "avg_views": "4.7M",
+    "avg_subs": "1.3M",
+    "avg_age": "2 years",
+    "last_7_days": "1/20",
+    "top_videos": [
+      {"title": "The Most Incredible Megaprojects on Earth", "channel": "Lifeder", "video_url": "https://www.youtube.com/watch?v=xLJ7y25qE9A", "vph": "355", "outlier_score": "0.6x"},
+      {"title": "3D-Printed Houses Are Already Failing", "channel": "Megaprojects", "video_url": "https://www.youtube.com/watch?v=nRLqld_jD_g", "vph": "276", "outlier_score": "7.9x"},
+      {"title": "10 Biggest Megaprojects in The World", "channel": "Underworld", "video_url": "https://www.youtube.com/watch?v=_qEG9X3G7q0", "vph": "95", "outlier_score": "57.7x"}
+    ]
+  },
+  {
+    "index": 12,
+    "niche_slug": "gaming-essays-challenges",
+    "query": "gaming documentary video essay",
+    "url": "https://www.youtube.com/results?search_query=gaming+documentary+video+essay",
+    "collected_utc": "2026-12-04T23:35:34.620Z",
+    "overall_score": 29,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Low",
+    "highest_views": "4.9M",
+    "avg_views": "1.2M",
+    "avg_subs": "407.0K",
+    "avg_age": "3 years",
+    "last_7_days": "0/19",
+    "top_videos": [
+      {"title": "every game analysis video essay", "channel": "Tom O'Regan", "video_url": "https://www.youtube.com/watch?v=mukhzo9OIL8", "vph": "17", "outlier_score": ">100x"},
+      {"title": "You're Wrong About Cyberpunk 2077 | Video Essay and Analysis", "channel": "ROGUE 1O3", "video_url": "https://www.youtube.com/watch?v=rLRaQ9JUmkk", "vph": "2", "outlier_score": "4.1x"},
+      {"title": "The Absurd History of Bad Video Games", "channel": "I Finished A Video Game", "video_url": "https://www.youtube.com/watch?v=wyRcxdw3gYY", "vph": "98", "outlier_score": "2x"}
+    ]
+  },
+  {
+    "index": 13,
+    "niche_slug": "pop-culture-media-essays",
+    "query": "animation film video essay",
+    "url": "https://www.youtube.com/results?search_query=animation+film+video+essay",
+    "collected_utc": "2026-12-04T23:35:57.543Z",
+    "overall_score": 24,
+    "overall_rating": "LOW",
+    "volume": "Very low",
+    "competition": "Medium",
+    "highest_views": "11.3M",
+    "avg_views": "1.5M",
+    "avg_subs": "363.4K",
+    "avg_age": "2 years",
+    "last_7_days": "0/20",
+    "top_videos": [
+      {"title": "Why Hollywood is Terrified of Dark Animation", "channel": "Miguel Munuera", "video_url": "https://www.youtube.com/watch?v=oCf3i4wQoTs", "vph": "10", "outlier_score": "2.5x"},
+      {"title": "Why The Iron Giant is More Than Just a Cartoon | Video Essay", "channel": "It’s Just Cinema", "video_url": "https://www.youtube.com/watch?v=WfMOjjX-daE", "vph": "4", "outlier_score": null},
+      {"title": "a measured and appropriately serious video essay about zootopia.", "channel": "Skip Intro", "video_url": "https://www.youtube.com/watch?v=_XpZNenKLB4", "vph": "15", "outlier_score": "1.1x"}
+    ]
+  }
+]

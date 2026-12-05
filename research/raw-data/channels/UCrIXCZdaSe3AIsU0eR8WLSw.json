@@ -1,0 +1,119 @@
+{
+  "channel_id": "UCrIXCZdaSe3AIsU0eR8WLSw",
+  "channel_name": "Proof Bloom",
+  "channel_url": "https://www.youtube.com/channel/UCrIXCZdaSe3AIsU0eR8WLSw",
+  "channel_handle": "@ProofBloom",
+  "primary_niche": "monte-carlo-simulations",
+  "niches_seen": [
+    "monte-carlo-simulations"
+  ],
+  "subscriber_count": 3660,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 11,
+  "videos_tab_count": 11,
+  "shorts_tab_count": 0,
+  "median_views": 518,
+  "mean_views": 1504.5,
+  "max_views": 9100,
+  "min_views": 68,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 9086,
+  "best_views_to_subs": 2.483,
+  "recent_videos": [
+    {
+      "video_id": "Xt-w8qPHEW0",
+      "title": "1 Hour of Satisfying Physics Simulations",
+      "url": "https://www.youtube.com/watch?v=Xt-w8qPHEW0",
+      "view_count": 68,
+      "duration_sec": 3611,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hLHK9o9130Y",
+      "title": "Physics Quiz: A, B or C? Watch the Simulation Decide",
+      "url": "https://www.youtube.com/watch?v=hLHK9o9130Y",
+      "view_count": 518,
+      "duration_sec": 651,
+      "tab": "videos"
+    },
+    {
+      "video_id": "O9D1GCdhLLU",
+      "title": "Calm Simulations to Watch Before Sleep",
+      "url": "https://www.youtube.com/watch?v=O9D1GCdhLLU",
+      "view_count": 88,
+      "duration_sec": 687,
+      "tab": "videos"
+    },
+    {
+      "video_id": "s0TW3MQ6VXE",
+      "title": "100 Numbered Balls, 18 Physics Games. Which Number Wins?",
+      "url": "https://www.youtube.com/watch?v=s0TW3MQ6VXE",
+      "view_count": 188,
+      "duration_sec": 655,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iSrviJTzJzg",
+      "title": "One Ball Multiplies Until It Passes Every Atom in the Sun",
+      "url": "https://www.youtube.com/watch?v=iSrviJTzJzg",
+      "view_count": 2400,
+      "duration_sec": 655,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Y2VXOhf-Fd0",
+      "title": "16 Satisfying Physics Escapes in One Unbroken Shot",
+      "url": "https://www.youtube.com/watch?v=Y2VXOhf-Fd0",
+      "view_count": 2000,
+      "duration_sec": 553,
+      "tab": "videos"
+    },
+    {
+      "video_id": "K0GP5TOjYqQ",
+      "title": "Guess the Song: Every Bounce Is a Note | 16 Satisfying Physics Simulations",
+      "url": "https://www.youtube.com/watch?v=K0GP5TOjYqQ",
+      "view_count": 187,
+      "duration_sec": 547,
+      "tab": "videos"
+    },
+    {
+      "video_id": "G7zPyicP6Rk",
+      "title": "4 Colours, 16 Races, Only One Champion | Satisfying Physics Simulations",
+      "url": "https://www.youtube.com/watch?v=G7zPyicP6Rk",
+      "view_count": 955,
+      "duration_sec": 549,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4Hw22Zgnd6I",
+      "title": "One Ball Becomes 8,192 | 16 Satisfying Physics Simulations (4K)",
+      "url": "https://www.youtube.com/watch?v=4Hw22Zgnd6I",
+      "view_count": 9100,
+      "duration_sec": 543,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gNsrEOw4zlk",
+      "title": "This Gear Will Never Turn (And 11 More That Shouldn’t Work)",
+      "url": "https://www.youtube.com/watch?v=gNsrEOw4zlk",
+      "view_count": 140,
+      "duration_sec": 352,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mE6K7P4Y978",
+      "title": "This Machine Computes π… Until Digit 10 Breaks Physics",
+      "url": "https://www.youtube.com/watch?v=mE6K7P4Y978",
+      "view_count": 905,
+      "duration_sec": 346,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:52Z",
+  "data_source": "youtube_public_ytdlp"
+}

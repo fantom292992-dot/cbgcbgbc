@@ -1,0 +1,192 @@
+{
+  "channel_id": "UCnxPs0UiuyGH65MF8H6c_1Q",
+  "channel_name": "DemNikoArt",
+  "channel_url": "https://www.youtube.com/channel/UCnxPs0UiuyGH65MF8H6c_1Q",
+  "channel_handle": "@DemNikoArt",
+  "primary_niche": "3d-engineering-explainers",
+  "niches_seen": [
+    "3d-engineering-explainers",
+    "military-aerospace-3d"
+  ],
+  "subscriber_count": 40600,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 6900,
+  "mean_views": 19276.5,
+  "max_views": 109000,
+  "min_views": 1000,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 1,
+  "strong_hits_20k": 4,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 2,
+  "best_discovered_views": 109428,
+  "best_views_to_subs": 2.695,
+  "recent_videos": [
+    {
+      "video_id": "0CKL83vYMk4",
+      "title": "Rigging a REAL Jet Engine Nozzle in Blender - Step by Step Tutorial",
+      "url": "https://www.youtube.com/watch?v=0CKL83vYMk4",
+      "view_count": 18000,
+      "duration_sec": 2362,
+      "tab": "videos"
+    },
+    {
+      "video_id": "oytvZhtAosE",
+      "title": "Jet Engine Test - made in Blender",
+      "url": "https://www.youtube.com/watch?v=oytvZhtAosE",
+      "view_count": 109000,
+      "duration_sec": 23,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EFH4wZeXu3w",
+      "title": "Rig a Real Joystick in Blender Using Rigid Body Constraints",
+      "url": "https://www.youtube.com/watch?v=EFH4wZeXu3w",
+      "view_count": 5000,
+      "duration_sec": 1533,
+      "tab": "videos"
+    },
+    {
+      "video_id": "fQY12vlWWP4",
+      "title": "Control your ENTIRE Rig with ONE Bone (Blender) - Step by Step",
+      "url": "https://www.youtube.com/watch?v=fQY12vlWWP4",
+      "view_count": 5000,
+      "duration_sec": 959,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KNhBr-ODIjk",
+      "title": "The \"Simple\" Rig That's Actually Complicated - Blender Tutorial",
+      "url": "https://www.youtube.com/watch?v=KNhBr-ODIjk",
+      "view_count": 18000,
+      "duration_sec": 868,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xLbKFbKJqeA",
+      "title": "I Rigged a Pro Bike. It Was... complicated",
+      "url": "https://www.youtube.com/watch?v=xLbKFbKJqeA",
+      "view_count": 6600,
+      "duration_sec": 1741,
+      "tab": "videos"
+    },
+    {
+      "video_id": "fezdFzApz5Q",
+      "title": "BIG Robot Breakdown - A blender showcase - Mega Man fanart - X Flame Mammoth",
+      "url": "https://www.youtube.com/watch?v=fezdFzApz5Q",
+      "view_count": 6900,
+      "duration_sec": 240,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SCz1tmOVmFw",
+      "title": "Your Guide to Mechanical Rigging in Blender (Robot Arm Tutorial)",
+      "url": "https://www.youtube.com/watch?v=SCz1tmOVmFw",
+      "view_count": 63000,
+      "duration_sec": 2083,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rNQE63eDI2I",
+      "title": "The ULTIMATE Blender Scene for Your 3D Models!",
+      "url": "https://www.youtube.com/watch?v=rNQE63eDI2I",
+      "view_count": 2100,
+      "duration_sec": 72,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3WMYCNo6jCI",
+      "title": "Armored Armadillo Animation - Mega Man X - made in Blender",
+      "url": "https://www.youtube.com/watch?v=3WMYCNo6jCI",
+      "view_count": 3200,
+      "duration_sec": 60,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HFENSf0Xk2s",
+      "title": "I Re-worked My Most Successful Short Film! (Blender Cinematic Storytelling)",
+      "url": "https://www.youtube.com/watch?v=HFENSf0Xk2s",
+      "view_count": 3800,
+      "duration_sec": 1052,
+      "tab": "videos"
+    },
+    {
+      "video_id": "7dKxq7KWQAs",
+      "title": "How I animated a Monster - A Blender Breakdown",
+      "url": "https://www.youtube.com/watch?v=7dKxq7KWQAs",
+      "view_count": null,
+      "duration_sec": 394,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SgY4cerSufE",
+      "title": "THREE artists created ONE Monster... in 3D",
+      "url": "https://www.youtube.com/watch?v=SgY4cerSufE",
+      "view_count": null,
+      "duration_sec": 160,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tqG2jrXAiCU",
+      "title": "SCARY Alien Creature animation - Made in ZBrush, Blender, Eevee",
+      "url": "https://www.youtube.com/watch?v=tqG2jrXAiCU",
+      "view_count": null,
+      "duration_sec": 56,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hPMFQ3jA0PQ",
+      "title": "Master Mechanical Rigging in Blender (Pistons, Gears & More!)",
+      "url": "https://www.youtube.com/watch?v=hPMFQ3jA0PQ",
+      "view_count": 8400,
+      "duration_sec": 60,
+      "tab": "videos"
+    },
+    {
+      "video_id": "V07KQeqbZsw",
+      "title": "INSANE 3D tracking with just one video - QuickMagic Review - AI video motion capture in Blender",
+      "url": "https://www.youtube.com/watch?v=V07KQeqbZsw",
+      "view_count": 38000,
+      "duration_sec": 543,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Z0vEhSLxZ1w",
+      "title": "COMPLEX Rig Made EASY - Rigging a Strandbeest - A Blender tutorial",
+      "url": "https://www.youtube.com/watch?v=Z0vEhSLxZ1w",
+      "view_count": 5700,
+      "duration_sec": 1729,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AJmtljO4iXM",
+      "title": "Rigging an Aircraft Landing Gear - A Blender tutorial - Beginner Guide",
+      "url": "https://www.youtube.com/watch?v=AJmtljO4iXM",
+      "view_count": 13000,
+      "duration_sec": 1712,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AM6iturdmhQ",
+      "title": "Making MONEY with Blender? – 3D artist Q&A – Tips, Workflow & Career Advice – Part 4",
+      "url": "https://www.youtube.com/watch?v=AM6iturdmhQ",
+      "view_count": 1000,
+      "duration_sec": 1723,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EslRXqdmLX0",
+      "title": "Make your Wheels a bit more DYNAMIC - Car Suspension - A Blender rigging tutorial",
+      "url": "https://www.youtube.com/watch?v=EslRXqdmLX0",
+      "view_count": 21000,
+      "duration_sec": 2062,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:18Z",
+  "data_source": "youtube_public_ytdlp"
+}

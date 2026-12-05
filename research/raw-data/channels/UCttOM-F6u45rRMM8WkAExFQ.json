@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCttOM-F6u45rRMM8WkAExFQ",
+  "channel_name": "Blue Saturn ",
+  "channel_url": "https://www.youtube.com/channel/UCttOM-F6u45rRMM8WkAExFQ",
+  "channel_handle": "@The-Blue-Saturn",
+  "primary_niche": "visual-math-cs-education",
+  "niches_seen": [
+    "visual-math-cs-education"
+  ],
+  "subscriber_count": 52200,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 21,
+  "videos_tab_count": 1,
+  "shorts_tab_count": 20,
+  "median_views": 15000,
+  "mean_views": 15494.9,
+  "max_views": 49000,
+  "min_views": 893,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 0,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 1258632,
+  "best_views_to_subs": 24.112,
+  "recent_videos": [
+    {
+      "video_id": "zTkMZ0MGri8",
+      "title": "Inside the universe's brightest object: where reality seems to break",
+      "url": "https://www.youtube.com/watch?v=zTkMZ0MGri8",
+      "view_count": 893,
+      "duration_sec": 184,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SYlEwb5jERE",
+      "title": "NASA's orbiting laboratory accidentally became an ASMR studio.",
+      "url": "https://www.youtube.com/shorts/SYlEwb5jERE",
+      "view_count": 1500,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "RWd1S46a4QQ",
+      "title": "Forget hiking in Colorado. This Martian volcano would humble your entire hiking group.",
+      "url": "https://www.youtube.com/shorts/RWd1S46a4QQ",
+      "view_count": 3500,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qdT5QWc1ECA",
+      "title": "Flat Earthers watching this footage suddenly become professional CGI experts.",
+      "url": "https://www.youtube.com/shorts/qdT5QWc1ECA",
+      "view_count": 27000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "L_jgk1SOpQk",
+      "title": "The Sun doesn't need a yellow filter. Earth's atmosphere adds one.",
+      "url": "https://www.youtube.com/shorts/L_jgk1SOpQk",
+      "view_count": 49000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Nsbf4jVGrsc",
+      "title": "If Venus had a voicemail, this is probably what it would sound like.",
+      "url": "https://www.youtube.com/shorts/Nsbf4jVGrsc",
+      "view_count": 3700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "-cnfuGYTgKU",
+      "title": "NASA astronauts spend hours working outside without a single bathroom break.",
+      "url": "https://www.youtube.com/shorts/-cnfuGYTgKU",
+      "view_count": 15000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "B9p_l22vsLw",
+      "title": "Your delivery driver uses GPS. These astronauts use a giant robotic arm.",
+      "url": "https://www.youtube.com/shorts/B9p_l22vsLw",
+      "view_count": 15000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "AKvlCAa08a0",
+      "title": "NASA built a $100 billion space station, and astronauts invented human ping-pong.",
+      "url": "https://www.youtube.com/shorts/AKvlCAa08a0",
+      "view_count": 18000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "nD1UJ3ocTGA",
+      "title": "This is what a regular day at work looks like for NASA astronauts.",
+      "url": "https://www.youtube.com/shorts/nD1UJ3ocTGA",
+      "view_count": 25000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "hUwQ77dYnYY",
+      "title": "A boomerang doesn't need gravity to return, and this astronaut proved it.",
+      "url": "https://www.youtube.com/shorts/hUwQ77dYnYY",
+      "view_count": 22000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "cOeSogfilKU",
+      "title": "Imagine your compass switching north and south every 11 years. That's the Sun.",
+      "url": "https://www.youtube.com/shorts/cOeSogfilKU",
+      "view_count": 3100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "tdY1HzJGzlQ",
+      "title": "NASA astronauts have the world's best window seat and the weirdest kitchen.",
+      "url": "https://www.youtube.com/shorts/tdY1HzJGzlQ",
+      "view_count": 15000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Uruw4EEtE40",
+      "title": "NASA literally turned part of the International Space Station into a vegetable garden.",
+      "url": "https://www.youtube.com/shorts/Uruw4EEtE40",
+      "view_count": 29000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "x8SMZT3vp_E",
+      "title": "Astronauts have officially taken playing with your food to another level.",
+      "url": "https://www.youtube.com/shorts/x8SMZT3vp_E",
+      "view_count": 13000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "36Zwe6CLpzA",
+      "title": "Pluto has mountains comparable to the Rockies, and we still demoted it.",
+      "url": "https://www.youtube.com/shorts/36Zwe6CLpzA",
+      "view_count": 25000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qMt2j3FrezQ",
+      "title": "NASA discovered a strange formation on Mars that raises new geological questions.",
+      "url": "https://www.youtube.com/shorts/qMt2j3FrezQ",
+      "view_count": 3200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "I__tZpXwBLc",
+      "title": "Humanity buried over a million seed samples in the Arctic as insurance against catastrophe.",
+      "url": "https://www.youtube.com/shorts/I__tZpXwBLc",
+      "view_count": 7300,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Gxbq1ghhoa4",
+      "title": "She just returned from space, and her legs haven't received the update.",
+      "url": "https://www.youtube.com/shorts/Gxbq1ghhoa4",
+      "view_count": 36000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "4puZ8qCBPvg",
+      "title": "Astronomers escaped city lights, only for Elon’s satellites to follow them everywhere.",
+      "url": "https://www.youtube.com/shorts/4puZ8qCBPvg",
+      "view_count": 3200,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:41Z",
+  "data_source": "youtube_public_ytdlp"
+}

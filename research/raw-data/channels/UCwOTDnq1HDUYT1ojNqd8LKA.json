@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCwOTDnq1HDUYT1ojNqd8LKA",
+  "channel_name": "Engineering Gadgets",
+  "channel_url": "https://www.youtube.com/channel/UCwOTDnq1HDUYT1ojNqd8LKA",
+  "channel_handle": "@engineeringadgets",
+  "primary_niche": "architecture-megaprojects",
+  "niches_seen": [
+    "architecture-megaprojects"
+  ],
+  "subscriber_count": 12800,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 23,
+  "videos_tab_count": 3,
+  "shorts_tab_count": 20,
+  "median_views": 7000,
+  "mean_views": 63911.9,
+  "max_views": 1200000,
+  "min_views": 52,
+  "outlier_hits_2x_median": 9,
+  "outlier_hits_2x_subs": 7,
+  "strong_hits_20k": 8,
+  "strong_hits_100k": 1,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 1244362,
+  "best_views_to_subs": 97.216,
+  "recent_videos": [
+    {
+      "video_id": "LfniUP48stM",
+      "title": "Various interior designs aimed at enhancing comfort and optimizing space within the home",
+      "url": "https://www.youtube.com/watch?v=LfniUP48stM",
+      "view_count": 52,
+      "duration_sec": 61,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aFbXYufmjFQ",
+      "title": "Process Of Making Metal Chains",
+      "url": "https://www.youtube.com/watch?v=aFbXYufmjFQ",
+      "view_count": 80,
+      "duration_sec": 46,
+      "tab": "videos"
+    },
+    {
+      "video_id": "p2jM5mEM468",
+      "title": "Rotating the Indiana Bell building",
+      "url": "https://www.youtube.com/watch?v=p2jM5mEM468",
+      "view_count": 20000,
+      "duration_sec": 14,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sy85XZJwQis",
+      "title": "Soldering Iron Tip Cleaning: A Simple Technique for Better Performance #solder",
+      "url": "https://www.youtube.com/shorts/sy85XZJwQis",
+      "view_count": 105,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Voxh2mq5-SA",
+      "title": "Deep Well Construction: Connecting Metal Well Screen Pipes with Rubber Seals #wellbore #wellcontrol",
+      "url": "https://www.youtube.com/shorts/Voxh2mq5-SA",
+      "view_count": 1300,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "yxlQn7DHEKQ",
+      "title": "Engineering Tools That Make Construction Faster and More Efficient! #engineering",
+      "url": "https://www.youtube.com/shorts/yxlQn7DHEKQ",
+      "view_count": 728,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "nXbAQ3s7clo",
+      "title": "Hydraulic Pile Extraction: Precision Removal of Concrete Columns",
+      "url": "https://www.youtube.com/shorts/nXbAQ3s7clo",
+      "view_count": 4700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "SF3ByEBBwR4",
+      "title": "Seamless Elbow Manufacturing: Precision Pipe Forming #engineering",
+      "url": "https://www.youtube.com/shorts/SF3ByEBBwR4",
+      "view_count": 308,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "VSpHbAxjed8",
+      "title": "Steel Chain Manufacturing: From Raw Metal to Finished Links  #engineering",
+      "url": "https://www.youtube.com/shorts/VSpHbAxjed8",
+      "view_count": 1600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "6Cc6DT-kO5E",
+      "title": "Turning Force into Finesse: The Precision Machining of Train Wheels",
+      "url": "https://www.youtube.com/shorts/6Cc6DT-kO5E",
+      "view_count": 5900,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "OdsIQqCISbI",
+      "title": "CNC Pipe Bending: Precision Engineering in Motion",
+      "url": "https://www.youtube.com/shorts/OdsIQqCISbI",
+      "view_count": 4500,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "VxMgEWgNhVU",
+      "title": "Manual Nail Installation in Wooden Boards #engineering",
+      "url": "https://www.youtube.com/shorts/VxMgEWgNhVU",
+      "view_count": 17000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "BFanjcgZqGE",
+      "title": "Manual Metal Bending Using a Homemade Lever Jig",
+      "url": "https://www.youtube.com/shorts/BFanjcgZqGE",
+      "view_count": 28000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "4Y3Obr3y8NY",
+      "title": "TIG Welding Gap Bridging: Filling Wide Gaps Between Metal Components #frictionwelding",
+      "url": "https://www.youtube.com/shorts/4Y3Obr3y8NY",
+      "view_count": 12000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "EQYspwZhS3I",
+      "title": "Rotary Tube Piercing: The Mannesmann Process",
+      "url": "https://www.youtube.com/shorts/EQYspwZhS3I",
+      "view_count": 7000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "gJqGZJQbFjQ",
+      "title": "Structural Joist Hanger Installation in Wooden Frames",
+      "url": "https://www.youtube.com/shorts/gJqGZJQbFjQ",
+      "view_count": 29000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "90bamv2_nqg",
+      "title": "DIY Wooden Mechanical 7-Segment Display: A Creative Blend of Engineering and Automation",
+      "url": "https://www.youtube.com/shorts/90bamv2_nqg",
+      "view_count": 36000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "I-cBhDQc6xQ",
+      "title": "Wooden Fence Panel Installation: A Practical and Durable Boundary Solution #concretefence",
+      "url": "https://www.youtube.com/shorts/I-cBhDQc6xQ",
+      "view_count": 29000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "sewCnuxtIWY",
+      "title": "Automated Road Marking: Precision in Every Pass #engineering",
+      "url": "https://www.youtube.com/shorts/sewCnuxtIWY",
+      "view_count": 3700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "VmYCAehG57c",
+      "title": "Cold Straightening of a Deformed Truck Main Beam Using a Hydraulic Correction Rig",
+      "url": "https://www.youtube.com/shorts/VmYCAehG57c",
+      "view_count": 28000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:56Z",
+  "data_source": "youtube_public_ytdlp"
+}

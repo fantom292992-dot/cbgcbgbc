@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCZ8QhxC5d_19COrjyYBS9og",
+  "channel_name": "Ancient Treasures",
+  "channel_url": "https://www.youtube.com/channel/UCZ8QhxC5d_19COrjyYBS9og",
+  "channel_handle": "@ancient_treasures_0",
+  "primary_niche": "history-visual-docs",
+  "niches_seen": [
+    "history-visual-docs"
+  ],
+  "subscriber_count": 8600,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 22,
+  "videos_tab_count": 2,
+  "shorts_tab_count": 20,
+  "median_views": 18000.0,
+  "mean_views": 67129.2,
+  "max_views": 598000,
+  "min_views": 101,
+  "outlier_hits_2x_median": 7,
+  "outlier_hits_2x_subs": 11,
+  "strong_hits_20k": 10,
+  "strong_hits_100k": 4,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 3441945,
+  "best_views_to_subs": 400.226,
+  "recent_videos": [
+    {
+      "video_id": "rYheJ-ckDEw",
+      "title": "Anubis: How a Jackal Became the Guardian of the Dead | Ancient Egyptian History",
+      "url": "https://www.youtube.com/watch?v=rYheJ-ckDEw",
+      "view_count": 101,
+      "duration_sec": 266,
+      "tab": "videos"
+    },
+    {
+      "video_id": "k1k1TGH2mTc",
+      "title": "The Most Expensive Tomb in the World | Tutankhamun’s Hidden Treasure",
+      "url": "https://www.youtube.com/watch?v=k1k1TGH2mTc",
+      "view_count": 442,
+      "duration_sec": 209,
+      "tab": "videos"
+    },
+    {
+      "video_id": "o3ssciefYUM",
+      "title": "The Dying Gaul: A Masterpiece of Ancient Art",
+      "url": "https://www.youtube.com/shorts/o3ssciefYUM",
+      "view_count": 2000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "h6_Bj9FHgkQ",
+      "title": "The Most Hated Statues in Art History",
+      "url": "https://www.youtube.com/shorts/h6_Bj9FHgkQ",
+      "view_count": 598000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "JkAKFoLa-KI",
+      "title": "Not a poor man| Vatican Art History #history",
+      "url": "https://www.youtube.com/shorts/JkAKFoLa-KI",
+      "view_count": 20000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "jZyyI007K04",
+      "title": "People thought this statue was magic | History",
+      "url": "https://www.youtube.com/shorts/jZyyI007K04",
+      "view_count": 131000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "7naHJRk2Xds",
+      "title": "Is This a Real Mummified Crocodile? | Ancient Egypt History",
+      "url": "https://www.youtube.com/shorts/7naHJRk2Xds",
+      "view_count": 22000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "wvgQCwWh8GA",
+      "title": "The Human Side of Ancient Egypt | History",
+      "url": "https://www.youtube.com/shorts/wvgQCwWh8GA",
+      "view_count": 59000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "WAbkI5HfgBg",
+      "title": "A Lifetime in One Portrait | Queen Elizabeth II’s History",
+      "url": "https://www.youtube.com/shorts/WAbkI5HfgBg",
+      "view_count": 12000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "U7SxVq64bok",
+      "title": "The history behind this Roman art #history",
+      "url": "https://www.youtube.com/shorts/U7SxVq64bok",
+      "view_count": 1600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "NslTJBKntIs",
+      "title": "The Story Behind Perseus and Medusa | History",
+      "url": "https://www.youtube.com/shorts/NslTJBKntIs",
+      "view_count": 74000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "_qbsL8OhifQ",
+      "title": "The Tragic History Behind This Art",
+      "url": "https://www.youtube.com/shorts/_qbsL8OhifQ",
+      "view_count": 68000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "8fTZRdN2I04",
+      "title": "A Walking Fortress… or Royal Art? | History",
+      "url": "https://www.youtube.com/shorts/8fTZRdN2I04",
+      "view_count": 12000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "tHh3PU2K5PY",
+      "title": "The Forgotten Ballerina | Art History",
+      "url": "https://www.youtube.com/shorts/tHh3PU2K5PY",
+      "view_count": 275000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "VnvbmGqoiz8",
+      "title": "A Message Carved in Stone | Ancient Egyptian History",
+      "url": "https://www.youtube.com/shorts/VnvbmGqoiz8",
+      "view_count": 17000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "2XMQ6vM71R0",
+      "title": "Tutankhamun’s Golden Throne | Ancient Egyptian History",
+      "url": "https://www.youtube.com/shorts/2XMQ6vM71R0",
+      "view_count": 10000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "V9mmI0dZqzg",
+      "title": "The Story Hidden in an Ancient Statue",
+      "url": "https://www.youtube.com/shorts/V9mmI0dZqzg",
+      "view_count": 19000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "AN9g7fZCQJU",
+      "title": "What Is Going On at the Pyramids?! | ARGY in Giza",
+      "url": "https://www.youtube.com/shorts/AN9g7fZCQJU",
+      "view_count": 9200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "2qdJ7MXqkA4",
+      "title": "The Eternal Sun | Ancient History",
+      "url": "https://www.youtube.com/shorts/2qdJ7MXqkA4",
+      "view_count": 26000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "3tCkNSd4S7U",
+      "title": "Who Is She? | Ancient Egyptian History",
+      "url": "https://www.youtube.com/shorts/3tCkNSd4S7U",
+      "view_count": 10000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:51Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,95 @@
+{
+  "channel_id": "UC723mGYeZlsoUJqQxZaluXA",
+  "channel_name": "VMod",
+  "channel_url": "https://www.youtube.com/channel/UC723mGYeZlsoUJqQxZaluXA",
+  "channel_handle": "@VModsim",
+  "primary_niche": "monte-carlo-simulations",
+  "niches_seen": [
+    "monte-carlo-simulations"
+  ],
+  "subscriber_count": 409,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 8,
+  "videos_tab_count": 8,
+  "shorts_tab_count": 0,
+  "median_views": 4800.0,
+  "mean_views": 19200.9,
+  "max_views": 109000,
+  "min_views": 488,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 1,
+  "strong_hits_100k": 1,
+  "repeatability_status": "isolated_viral",
+  "discovered_video_count": 2,
+  "best_discovered_views": 7530,
+  "best_views_to_subs": 18.411,
+  "recent_videos": [
+    {
+      "video_id": "30BxzXqT2-8",
+      "title": "Your Street in the Most Extreme Places on Earth (Simulation)",
+      "url": "https://www.youtube.com/watch?v=30BxzXqT2-8",
+      "view_count": 998,
+      "duration_sec": 548,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FVGqEBBzr64",
+      "title": "What If You Flew Into a Supernova? (Simulation)",
+      "url": "https://www.youtube.com/watch?v=FVGqEBBzr64",
+      "view_count": 521,
+      "duration_sec": 581,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YsvsFG5B-yw",
+      "title": "Your Street on Alien Worlds (Simulation)",
+      "url": "https://www.youtube.com/watch?v=YsvsFG5B-yw",
+      "view_count": 7500,
+      "duration_sec": 1297,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ymwOi0WAOwE",
+      "title": "What Would Happen to Your Street in Every Era of Earth? (Simulation)",
+      "url": "https://www.youtube.com/watch?v=ymwOi0WAOwE",
+      "view_count": 14000,
+      "duration_sec": 1001,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aAzwuTJ-vks",
+      "title": "Your Street on Every Planet (Simulation)",
+      "url": "https://www.youtube.com/watch?v=aAzwuTJ-vks",
+      "view_count": 109000,
+      "duration_sec": 439,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qTHpzVrbzxU",
+      "title": "Learjet 60 Crash: What Really Happened in the Final 60 Seconds",
+      "url": "https://www.youtube.com/watch?v=qTHpzVrbzxU",
+      "view_count": 488,
+      "duration_sec": 502,
+      "tab": "videos"
+    },
+    {
+      "video_id": "R6hhavCf-DM",
+      "title": "What If the World Ended 5 Different Ways",
+      "url": "https://www.youtube.com/watch?v=R6hhavCf-DM",
+      "view_count": 2100,
+      "duration_sec": 342,
+      "tab": "videos"
+    },
+    {
+      "video_id": "naANbvAskek",
+      "title": "What If Earth Suddenly Had 2 Suns?",
+      "url": "https://www.youtube.com/watch?v=naANbvAskek",
+      "view_count": 19000,
+      "duration_sec": 509,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:55Z",
+  "data_source": "youtube_public_ytdlp"
+}

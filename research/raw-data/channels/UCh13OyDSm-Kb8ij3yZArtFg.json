@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCh13OyDSm-Kb8ij3yZArtFg",
+  "channel_name": "Higgsfield AI",
+  "channel_url": "https://www.youtube.com/channel/UCh13OyDSm-Kb8ij3yZArtFg",
+  "channel_handle": "@HiggsfieldAI",
+  "primary_niche": "ai-tech-workflows",
+  "niches_seen": [
+    "ai-tech-workflows"
+  ],
+  "subscriber_count": 565,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 222000,
+  "mean_views": 253317.6,
+  "max_views": 578000,
+  "min_views": 8400,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 17,
+  "strong_hits_20k": 16,
+  "strong_hits_100k": 16,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 126388,
+  "best_views_to_subs": 223.696,
+  "recent_videos": [
+    {
+      "video_id": "cU9O5QRBmxQ",
+      "title": "$1,000,000 Higgsfield Talent Contest Results Announcement (2026)",
+      "url": "https://www.youtube.com/watch?v=cU9O5QRBmxQ",
+      "view_count": 8400,
+      "duration_sec": 363,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aI3GJhX8rQs",
+      "title": "4 Insane Motion Graphics Workflows in Fable 5.2 (Free Prompts)",
+      "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+      "view_count": 164000,
+      "duration_sec": 736,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GrFez9F0TF4",
+      "title": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)",
+      "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+      "view_count": 247000,
+      "duration_sec": 650,
+      "tab": "videos"
+    },
+    {
+      "video_id": "S5fMIf3RQ2U",
+      "title": "Is This The Most Underrated, Cheapest AI Video Model of 2026? ($0.08/Second)",
+      "url": "https://www.youtube.com/watch?v=S5fMIf3RQ2U",
+      "view_count": 198000,
+      "duration_sec": 719,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mu_8D93Dkik",
+      "title": "How To Make AI Animation That Doesn't Look Generic (Full Breakdown)",
+      "url": "https://www.youtube.com/watch?v=mu_8D93Dkik",
+      "view_count": null,
+      "duration_sec": 2340,
+      "tab": "videos"
+    },
+    {
+      "video_id": "oqtXc0yI1S8",
+      "title": "72 Hours to Make a Luxury Ad: Claude + Higgsfield AI Workflow",
+      "url": "https://www.youtube.com/watch?v=oqtXc0yI1S8",
+      "view_count": 177000,
+      "duration_sec": 1634,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FRukXPBqlNo",
+      "title": "The Newest Workflow For Ultra Realistic AI Characters (Seedance 2.5 in 4K + Claude Fable 5.2)",
+      "url": "https://www.youtube.com/watch?v=FRukXPBqlNo",
+      "view_count": 247000,
+      "duration_sec": 889,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1BzzdY-nK9A",
+      "title": "How I Get Perfect AI Realism in Every Shot (3 Steps)",
+      "url": "https://www.youtube.com/watch?v=1BzzdY-nK9A",
+      "view_count": 265000,
+      "duration_sec": 1367,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YP8D2_j3_Hc",
+      "title": "The Secret YouTube Strategy Dominating in 2027",
+      "url": "https://www.youtube.com/watch?v=YP8D2_j3_Hc",
+      "view_count": 321000,
+      "duration_sec": 950,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sCukTWZEt7Q",
+      "title": "You Will Stop Burning Your AI Credits After Watching This (3 Tips)",
+      "url": "https://www.youtube.com/watch?v=sCukTWZEt7Q",
+      "view_count": 205000,
+      "duration_sec": 1034,
+      "tab": "videos"
+    },
+    {
+      "video_id": "X7Uw_cWBpzs",
+      "title": "I Mixed AI + Real Footage = Insane VFX!",
+      "url": "https://www.youtube.com/watch?v=X7Uw_cWBpzs",
+      "view_count": 123000,
+      "duration_sec": 926,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OAIZFE03A_k",
+      "title": "Pixar’s Co-Founder on AI: What Happens to Creativity?",
+      "url": "https://www.youtube.com/watch?v=OAIZFE03A_k",
+      "view_count": null,
+      "duration_sec": 5879,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VaNWoD7JORo",
+      "title": "Who Won $1,000,000? Higgsfield Global Film Festival Winners",
+      "url": "https://www.youtube.com/watch?v=VaNWoD7JORo",
+      "view_count": 218000,
+      "duration_sec": 1419,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ktGkJfxNN9M",
+      "title": "I Spent 72 Hours Making a Commercial with AI (Full Workflow)",
+      "url": "https://www.youtube.com/watch?v=ktGkJfxNN9M",
+      "view_count": 222000,
+      "duration_sec": 1675,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wFbgrPmVXb0",
+      "title": "How I Make Realistic AI Short Films Using Seedance 2.5 - Full Guide",
+      "url": "https://www.youtube.com/watch?v=wFbgrPmVXb0",
+      "view_count": 578000,
+      "duration_sec": 1286,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cBxKZcalwkM",
+      "title": "How We Made a 60M View AI Drama (Step-by-Step)",
+      "url": "https://www.youtube.com/watch?v=cBxKZcalwkM",
+      "view_count": 313000,
+      "duration_sec": 1200,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1dvM89NMK3s",
+      "title": "Give Us 20 Minutes, We’ll Teach You 5 AI Side Hustles for 2026",
+      "url": "https://www.youtube.com/watch?v=1dvM89NMK3s",
+      "view_count": null,
+      "duration_sec": 1365,
+      "tab": "videos"
+    },
+    {
+      "video_id": "5HYYXYYCrL4",
+      "title": "Claude Opus 5.5 + Higgsfield Make Insane Motion Graphics! (Claude Motion)",
+      "url": "https://www.youtube.com/watch?v=5HYYXYYCrL4",
+      "view_count": 462000,
+      "duration_sec": 646,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rZvF_EWZoHw",
+      "title": "Claude Opus 5.5 Made Clipping The Easiest Side Hustle of 2026!",
+      "url": "https://www.youtube.com/watch?v=rZvF_EWZoHw",
+      "view_count": 189000,
+      "duration_sec": 805,
+      "tab": "videos"
+    },
+    {
+      "video_id": "kFKpcCHkuPI",
+      "title": "The Cheapest Way To Make an AI Commercial (Full Tutorial)",
+      "url": "https://www.youtube.com/watch?v=kFKpcCHkuPI",
+      "view_count": 369000,
+      "duration_sec": 1023,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:21Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCTBXYgMUEN-EPl9f5TzOwVA",
+  "channel_name": "The AI Blueprint",
+  "channel_url": "https://www.youtube.com/channel/UCTBXYgMUEN-EPl9f5TzOwVA",
+  "channel_handle": "@promptblueprint",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 28700,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 13500.0,
+  "mean_views": 34725.1,
+  "max_views": 263000,
+  "min_views": 597,
+  "outlier_hits_2x_median": 5,
+  "outlier_hits_2x_subs": 2,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 2,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 57585,
+  "best_views_to_subs": 2.006,
+  "recent_videos": [
+    {
+      "video_id": "onpyDXUFFyU",
+      "title": "Antigravity + Google Vids = Stickman Animations on Autopilot (FREE)",
+      "url": "https://www.youtube.com/watch?v=onpyDXUFFyU",
+      "view_count": 32000,
+      "duration_sec": 487,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xM6zGvA8WBI",
+      "title": "Gemini 4 Neon Made This 3D Cartoon Short (Free Skill)",
+      "url": "https://www.youtube.com/watch?v=xM6zGvA8WBI",
+      "view_count": 16000,
+      "duration_sec": 299,
+      "tab": "videos"
+    },
+    {
+      "video_id": "R0sxeZ9f8q8",
+      "title": "One Skill Turns Gemini into a History Documentary Studio",
+      "url": "https://www.youtube.com/watch?v=R0sxeZ9f8q8",
+      "view_count": 15000,
+      "duration_sec": 322,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Sa-GRVmF7pU",
+      "title": "I Made VIRAL Stickman Explainer Animation Using Gemini 4 Neon",
+      "url": "https://www.youtube.com/watch?v=Sa-GRVmF7pU",
+      "view_count": 6000,
+      "duration_sec": 286,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qnLXw_CU8k0",
+      "title": "I Made VIRAL Stickman Animation Using Gemini 4 Hydrogen",
+      "url": "https://www.youtube.com/watch?v=qnLXw_CU8k0",
+      "view_count": 8500,
+      "duration_sec": 293,
+      "tab": "videos"
+    },
+    {
+      "video_id": "g10QvoaU9J4",
+      "title": "How to Let Claude Make Viral Stickman Animations in Google Vids",
+      "url": "https://www.youtube.com/watch?v=g10QvoaU9J4",
+      "view_count": 13000,
+      "duration_sec": 491,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VBT-SXX-9G8",
+      "title": "How to Make Viral 2D Stickman Animations Using Claude + Google Flow (No Code)",
+      "url": "https://www.youtube.com/watch?v=VBT-SXX-9G8",
+      "view_count": 57000,
+      "duration_sec": 344,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EJV0MLPrv-o",
+      "title": "Claude + Google Flow = Full Stickman Animations on Autopilot 2.0",
+      "url": "https://www.youtube.com/watch?v=EJV0MLPrv-o",
+      "view_count": 173000,
+      "duration_sec": 406,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OuqA_aV5GFo",
+      "title": "Claude Made This Animated Documentary in Google Vids (Hands-Off)",
+      "url": "https://www.youtube.com/watch?v=OuqA_aV5GFo",
+      "view_count": 17000,
+      "duration_sec": 412,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vx10qHNXRIo",
+      "title": "Claude + Google Vids = Full Stickman Animations on Autopilot",
+      "url": "https://www.youtube.com/watch?v=vx10qHNXRIo",
+      "view_count": 263000,
+      "duration_sec": 453,
+      "tab": "videos"
+    },
+    {
+      "video_id": "G_018ueZFX8",
+      "title": "Make Pixar-Style AI Cartoons for Free (Same Characters, Every Scene)",
+      "url": "https://www.youtube.com/watch?v=G_018ueZFX8",
+      "view_count": 5800,
+      "duration_sec": 841,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ifGRFbh-nwk",
+      "title": "Claude Code Made This Entire 2D Explainer. I Typed One Command.",
+      "url": "https://www.youtube.com/watch?v=ifGRFbh-nwk",
+      "view_count": 29000,
+      "duration_sec": 337,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-w0oeA51Swk",
+      "title": "Claude Made This Entire 3D AI Cartoon (I Never Touched Google Flow)",
+      "url": "https://www.youtube.com/watch?v=-w0oeA51Swk",
+      "view_count": 26000,
+      "duration_sec": 362,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vQvHauaboug",
+      "title": "I Made an AI Cartoon with 100% Free Tools (Same Character Every Scene)",
+      "url": "https://www.youtube.com/watch?v=vQvHauaboug",
+      "view_count": 4700,
+      "duration_sec": 912,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ejVLnrQIals",
+      "title": "How to Make a 3D AI Cartoon for Free in Google Vids",
+      "url": "https://www.youtube.com/watch?v=ejVLnrQIals",
+      "view_count": 1200,
+      "duration_sec": 349,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sUpfsvkDxjo",
+      "title": "How I Run a Faceless AI Cartoon Tutorial Channel (Full Workflow)",
+      "url": "https://www.youtube.com/watch?v=sUpfsvkDxjo",
+      "view_count": 597,
+      "duration_sec": 361,
+      "tab": "videos"
+    },
+    {
+      "video_id": "z7e6kvkSphg",
+      "title": "Make a Full 3D AI Cartoon From ONE Image + ONE Prompt",
+      "url": "https://www.youtube.com/watch?v=z7e6kvkSphg",
+      "view_count": 4500,
+      "duration_sec": 266,
+      "tab": "videos"
+    },
+    {
+      "video_id": "h0LJRt1HRBQ",
+      "title": "I Made a Full 3D AI Cartoon From ONE Image (Just 2 Copy-Pastes)",
+      "url": "https://www.youtube.com/watch?v=h0LJRt1HRBQ",
+      "view_count": 7400,
+      "duration_sec": 400,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ERWoiYKd9QQ",
+      "title": "Make a 3D AI Cartoon for FREE (Same Characters + Lip Sync)",
+      "url": "https://www.youtube.com/watch?v=ERWoiYKd9QQ",
+      "view_count": 14000,
+      "duration_sec": 400,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mTqTSniCpEA",
+      "title": "How to Turn One Image Into a Full 3D AI Animated Film in One Click",
+      "url": "https://www.youtube.com/watch?v=mTqTSniCpEA",
+      "view_count": 805,
+      "duration_sec": 188,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:32Z",
+  "data_source": "youtube_public_ytdlp"
+}

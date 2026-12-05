@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 505,
+  "word_count": 3516,
+  "words_per_minute": 168.8,
+  "hook_0_3s": "A night guard in Argentina hears footsteps outside his dinosaur museum.",
+  "hook_3_5s": "footsteps outside his dinosaur museum. Heavy ones. Inside, behind glass, stands",
+  "hook_5_10s": "Heavy ones. Inside, behind glass, stands the skeleton of Giganotosaurus. Outside, so does the rest of it. And it",
+  "hook_10_30s": "the skeleton of Giganotosaurus. Outside, so does the rest of it. And it isn't the only one. Eight more of the scariest dinosaurs ever dug up are back tonight, each standing on the rock that held its bones. [music] They brought their weapons, teeth like steak knives, a sail, a club, horns, spikes, and claws. Every one of them was made for fighting other dinosaurs. There aren't",
+  "hook_30_60s": "claws. Every one of them was made for fighting other dinosaurs. There aren't any left. Eight of the nine will lose to something ordinary. One won't. Try to guess which. [music] Run one is the one the guard heard. Run one, Giganotosaurus, about 12 m long, a little longer than T. Rex and as heavy as four big pickup trucks. Its teeth are thin and serrated like steak knives. It didn't crush bone the way T. Rex did. It sliced off big pieces and swallowed them whole. A car mechanic found it. He'd come to Patagonia to help build the dam",
+  "cues_sample": [
+    {
+      "start": 1.79,
+      "end": 1.8,
+      "text": "A night guard in Argentina hears"
+    },
+    {
+      "start": 1.8,
+      "end": 4.49,
+      "text": "footsteps outside his dinosaur museum."
+    },
+    {
+      "start": 4.5,
+      "end": 7.89,
+      "text": "Heavy ones. Inside, behind glass, stands"
+    },
+    {
+      "start": 7.9,
+      "end": 10.39,
+      "text": "the skeleton of Giganotosaurus."
+    },
+    {
+      "start": 10.4,
+      "end": 12.99,
+      "text": "Outside, so does the rest of it. And it"
+    },
+    {
+      "start": 13.0,
+      "end": 15.39,
+      "text": "isn't the only one. Eight more of the"
+    },
+    {
+      "start": 15.4,
+      "end": 17.99,
+      "text": "scariest dinosaurs ever dug up are back"
+    },
+    {
+      "start": 18.0,
+      "end": 20.19,
+      "text": "tonight, each standing on the rock that"
+    },
+    {
+      "start": 20.2,
+      "end": 21.89,
+      "text": "held its bones. [music] They brought"
+    },
+    {
+      "start": 21.9,
+      "end": 24.69,
+      "text": "their weapons, teeth like steak knives,"
+    },
+    {
+      "start": 24.7,
+      "end": 27.79,
+      "text": "a sail, a club, horns, spikes, and"
+    },
+    {
+      "start": 27.8,
+      "end": 30.29,
+      "text": "claws. Every one of them was made for"
+    },
+    {
+      "start": 30.3,
+      "end": 32.39,
+      "text": "fighting other dinosaurs. There aren't"
+    },
+    {
+      "start": 32.4,
+      "end": 34.79,
+      "text": "any left. Eight of the nine will lose to"
+    },
+    {
+      "start": 34.8,
+      "end": 37.89,
+      "text": "something ordinary. One won't. Try to"
+    },
+    {
+      "start": 37.9,
+      "end": 39.99,
+      "text": "guess which. [music] Run one is the one"
+    },
+    {
+      "start": 40.0,
+      "end": 41.79,
+      "text": "the guard heard. Run one,"
+    },
+    {
+      "start": 41.8,
+      "end": 44.69,
+      "text": "Giganotosaurus, about 12 m long, a"
+    },
+    {
+      "start": 44.7,
+      "end": 46.79,
+      "text": "little longer than T. Rex and as heavy"
+    },
+    {
+      "start": 46.8,
+      "end": 49.79,
+      "text": "as four big pickup trucks. Its teeth are"
+    },
+    {
+      "start": 49.8,
+      "end": 52.59,
+      "text": "thin and serrated like steak knives. It"
+    },
+    {
+      "start": 52.6,
+      "end": 55.09,
+      "text": "didn't crush bone the way T. Rex did. It"
+    },
+    {
+      "start": 55.1,
+      "end": 57.39,
+      "text": "sliced off big pieces and swallowed them"
+    },
+    {
+      "start": 57.4,
+      "end": 59.99,
+      "text": "whole. A car mechanic found it. He'd"
+    },
+    {
+      "start": 60.0,
+      "end": 61.89,
+      "text": "come to Patagonia to help build the dam"
+    },
+    {
+      "start": 61.9,
+      "end": 63.69,
+      "text": "here, and he spent his weekends hunting"
+    },
+    {
+      "start": 63.7,
+      "end": 66.09,
+      "text": "fossils in a dune buggy. One day, he"
+    },
+    {
+      "start": 66.1,
+      "end": 68.29,
+      "text": "drove past a leg bone longer than his"
+    },
+    {
+      "start": 68.3,
+      "end": 70.89,
+      "text": "arm. Today, the skeleton stands in the"
+    },
+    {
+      "start": 70.9,
+      "end": 72.69,
+      "text": "village museum, a short walk from the"
+    },
+    {
+      "start": 72.7,
+      "end": 75.89,
+      "text": "lake. 98 million years ago, this was a"
+    },
+    {
+      "start": 75.9,
+      "end": 77.89,
+      "text": "river plain full of the biggest plant"
+    },
+    {
+      "start": 77.9,
+      "end": 80.19,
+      "text": "eaters that ever lived. One of those"
+    },
+    {
+      "start": 80.2,
+      "end": 82.79,
+      "text": "could feed a Giganotosaurus for weeks."
+    },
+    {
+      "start": 82.8,
+      "end": 84.39,
+      "text": "Today, the biggest thing that moves out"
+    },
+    {
+      "start": 84.4,
+      "end": 85.99,
+      "text": "here is a goat."
+    },
+    {
+      "start": 86.0,
+      "end": 88.69,
+      "text": "And the goats are leaving. Every spring,"
+    },
+    {
+      "start": 88.7,
+      "end": 90.69,
+      "text": "herders in Neuquén walk nearly half a"
+    },
+    {
+      "start": 90.7,
+      "end": 92.59,
+      "text": "million of them up into the Andes for"
+    },
+    {
+      "start": 92.6,
+      "end": 94.59,
+      "text": "the summer. The menu walks off on"
+    },
+    {
+      "start": 94.6,
+      "end": 97.29,
+      "text": "schedule. But Giganotosaurus has a good"
+    },
+    {
+      "start": 97.3,
+      "end": 99.49,
+      "text": "nose. The part of its brain that handled"
+    },
+    {
+      "start": 99.5,
+      "end": 102.09,
+      "text": "smell was big. In outside town,"
+    },
+    {
+      "start": 102.1,
+      "end": 103.89,
+      "text": "something smells like dinner every"
+    },
+    {
+      "start": 103.9,
+      "end": 105.89,
+      "text": "night, the dump."
+    },
+    {
+      "start": 105.9,
+      "end": 108.39,
+      "text": "The gulls got there first. Kelp gulls in"
+    },
+    {
+      "start": 108.4,
+      "end": 111.09,
+      "text": "Patagonia have grown fat on rubbish. In"
+    },
+    {
+      "start": 111.1,
+      "end": 113.59,
+      "text": "one colony on a lake in Neuquén, nearly"
+    },
+    {
+      "start": 113.6,
+      "end": 115.89,
+      "text": "every nest had trash from the town dump"
+    },
+    {
+      "start": 115.9,
+      "end": 119.39,
+      "text": "in it. So, that's the plan, be a gull."
+    },
+    {
+      "start": 119.4,
+      "end": 121.68,
+      "text": "At dawn, the bulldozer driver finds the"
+    },
+    {
+      "start": 121.69,
+      "end": 123.68,
+      "text": "fence [music] flat. In the trash,"
+    },
+    {
+      "start": 123.69,
+      "end": 125.68,
+      "text": "there's a footprint he could sit in."
+    },
+    {
+      "start": 125.69,
+      "end": 128.08,
+      "text": "He calls his boss. His boss asks if he's"
+    },
+    {
+      "start": 128.09,
+      "end": 131.08,
+      "text": "been drinking. For a while, it works."
+    },
+    {
+      "start": 131.09,
+      "end": 133.08,
+      "text": "Butcher scraps come in black bags, and"
+    },
+    {
+      "start": 133.09,
+      "end": 134.98,
+      "text": "Gigantosaurus swallows them the way it"
+    },
+    {
+      "start": 134.99,
+      "end": 137.68,
+      "text": "swallowed everything, whole, bag and"
+    },
+    {
+      "start": 137.69,
+      "end": 140.18,
+      "text": "all. Here's the difference. A gull"
+    },
+    {
+      "start": 140.19,
+      "end": 142.38,
+      "text": "coughs up what it can't digest."
+    }
+  ],
+  "full_text": "A night guard in Argentina hears footsteps outside his dinosaur museum. Heavy ones. Inside, behind glass, stands the skeleton of Giganotosaurus. Outside, so does the rest of it. And it isn't the only one. Eight more of the scariest dinosaurs ever dug up are back tonight, each standing on the rock that held its bones. [music] They brought their weapons, teeth like steak knives, a sail, a club, horns, spikes, and claws. Every one of them was made for fighting other dinosaurs. There aren't any left. Eight of the nine will lose to something ordinary. One won't. Try to guess which. [music] Run one is the one the guard heard. Run one, Giganotosaurus, about 12 m long, a little longer than T. Rex and as heavy as four big pickup trucks. Its teeth are thin and serrated like steak knives. It didn't crush bone the way T. Rex did. It sliced off big pieces and swallowed them whole. A car mechanic found it. He'd come to Patagonia to help build the dam here, and he spent his weekends hunting fossils in a dune buggy. One day, he drove past a leg bone longer than his arm. Today, the skeleton stands in the village museum, a short walk from the lake. 98 million years ago, this was a river plain full of the biggest plant eaters that ever lived. One of those could feed a Giganotosaurus for weeks. Today, the biggest thing that moves out here is a goat. And the goats are leaving. Every spring, herders in Neuquén walk nearly half a million of them up into the Andes for the summer. The menu walks off on schedule. But Giganotosaurus has a good nose. The part of its brain that handled smell was big. In outside town, something smells like dinner every night, the dump. The gulls got there first. Kelp gulls in Patagonia have grown fat on rubbish. In one colony on a lake in Neuquén, nearly every nest had trash from the town dump in it. So, that's the plan, be a gull. At dawn, the bulldozer driver finds the fence [music] flat. In the trash, there's a footprint he could sit in. He calls his boss. His boss asks if he's been drinking. For a while, it works. Butcher scraps come in black bags, and Gigantosaurus swallows them the way it swallowed everything, whole, bag and all. Here's the difference. A gull coughs up what it can't digest. Gigantosaurus doesn't. Camels in the Emirates die this way. The plastic balls up inside them, they feel full, and they stop [music] eating. By day 10, Gigantosaurus walks past a fresh bag without looking. By day 14, it's lying by the lake, and the gulls are standing closer every hour. Jigantosaurus, two weeks, beaten by a shopping bag. Two weeks. Hold on to that number. Next, the dinosaur that makes the movie Raptors look small. Run two, Utah Raptor. Five or six meters long, as heavy as a grand piano [music] with a hooked claw on each foot longer than a pencil. It was named the year Jurassic Park came out. It's in the Red Rock country outside Moab, Utah. Near here, geologists cut a nine-ton block of sandstone out of a hill. Inside were dozens of Utah Raptors, from babies to adults, [music] and a couple of plant eaters. The best guess is quicksand. A plant eater got stuck, the Raptors went in after it, and they got stuck, too. A whole family frozen in the middle of dinner. It's old world had rivers and pine forests. Its new one has arches, canyons, mountain bikes, and Jeeps. Plenty of deer, though. Utah's cougars live on mule deer, ambushing them along the dry washes. Utah Raptor hunts the same way. At dusk, in Courthouse Wash, just outside Arches National Park, a young deer comes down to the water and sinks to its belly. It can't get out. It bleats. The sand in this wash has caught people, too. A few years ago, a 78-year-old local woman was stuck in it for about 14 hours. People only noticed she was missing when she didn't turn up at a library event. Utah Raptor hears the deer. It goes straight in. One step, two, [music] and its legs are gone to the knee. It pulls. The sand pulls harder. Same mistake as its family 130 million years later. A hiker on the rim sends an SOS. The county rescue team has pulled people out of this wash before. Never anything that hisses. A drone finds it. They lay ladders and boards across the sand so the rescuers don't [music] sink. A vet crawls out along a ladder with a dart gun and waits for a clean shot at something that keeps trying to bite the ladder. Then they dig faster than the sand can fill the hole. By midnight, Utah Raptor is asleep in a horse trailer. Utah Raptor, 7 hours, captured. Its family had nobody with a ladder. Gigantosaurus keeps the record, but not for long. The next one needs water, and it lives in the Sahara. Run 3 is the longest meat eater that ever walked on land, and nobody agrees on how it moved. Run 3, Spinosaurus, about 14 m long, as long as the trailer of a big truck. [music] On its back, a sail of skin on bony spines, as tall as a grown man. A long snout like a crocodile's, made for fish. Its first skeleton was lost in 1944 when a bombing raid hit a museum in Munich. For decades, all that was left were drawings and one photograph. Today, its bones come from the Kem Kem beds in Morocco. The great river that fed it is gone. The Sahara is what's left. So how did it fish? One team says it swam like a giant crocodile and died. Another built a 3D model and found it was too floaty to dive and wobbly in deep water. They say it waded like a heron. We're with the heron team. Look at that sail. Things with a sail on top tip over. There is water, though. The reservoir behind the Hassan Addakhil Dam, about 15 km from the city of Errachidia, has been stocked with black bass. Grey herons hunt lakes like this. Stand in the shallows perfectly still, then strike. Spinosaurus does exactly that. A man fishing from the shore at dawn sees it first. Out on the water, a sail is gliding along the bank slowly with no boat under it. He reels in and goes home. [music] For weeks, it's perfect. The shallows are full of bass. In week three, it passes Giganotosaurus's two [music] weeks. New record. But Morocco has had years of drought and summer is coming. The water warms up and the fish move out into deeper, cooler water. Spinosaurus follows them one step further, then another. This reservoir is a flooded valley. In places, the bottom doesn't slope, it drops. Spinosaurus's feet leave the mud. It floats just the way the model said it would. The sail leans to one side and it doesn't come back up. Spinosaurus, five weeks, beaten by the deep end. Five weeks to beat and the next dinosaur is built like a tank. Surely a tank can last five weeks. Run four is the one the meat eaters walked around. Run [music] four, Ankylosaurus, about 7 m long and as heavy as an elephant, bony plates set into its skin, a tail that ends in a club of solid bone. And big clubs like this could break bone. Its ribs were so wide that its belly may have been one huge fermenting tank, a bit like a cow's. It's back in Hell Creek, Montana. There's no complete skeleton anywhere. The first one was dug up by the same man who'd found the first T. rex four years [music] earlier. Last time we were here, a T. rex lost to a pigeon. Ankylosaurus lived right next door to that T. rex and T. rex probably left it alone. 66 million years ago, this was warm, wet forest. [music] These days, it's ranches with hay fields along the creeks. For something that eats low [music] green plants all day, that's an open invitation. Ranchers here already keep an animal that lives exactly like that. It eats all day and lets the bacteria in its gut do the rest. Ankylosaurus copies the cow. On the first morning, a rancher drives out to his hayfield and finds a gap in the fence as wide as a car. In the middle of his alfalfa, something low and gray is eating. He honks. It swings its tail. His bumper ends up in the alfalfa, too. That alfalfa is the problem. Fresh alfalfa and clover ferment fast. In the gut, they make a thick foam and the gas gets trapped in the bubbles. A cow can't burp it out. Its belly swells until it can't breathe and it can die within an hour. [music] Ranchers know the signs. They keep hungry cattle off wet fields and keep anti-foam medicine in the truck. Nobody has a dose that big. On day two, the rancher calls the state. The state promises to send someone on Monday. On day three, there's dew on the field. Ankylosaurus eats all morning. By noon, its belly is pushing out against the armor. The armor doesn't stretch. Ankylosaurus, three days beaten by bubbles. The tank that nothing could bite didn't see day four. Spinosaurus keeps the record. Up next, the fastest big predator we know of. Run Five is built for one thing, going straight fast. Run Five, Carnotaurus, the meat-eating bull. About 8 m long, about as heavy as a car with two short horns over its eyes. Its arms are even smaller than T Rexes and they barely move. There's only one skeleton from a ranch in Chubut, Argentina, and it came with patches of skin covered in small round scales. For its size, its tail muscles were bigger than any other meat-eaters we know. That means speed. But its tail bones locked tightly together, so it couldn't make a tight turn. One of the scientists who studied it had advice for anything it chased. Turn a lot. The warm coast it knew is dry step now with sheep and wind. Its plan is a greyhound. Spot a hare, sprint, grab, minus the turning. On open ground, that's enough. For two weeks, it runs down hairs and the odd sheep and drifts southeast toward the sea. A gaucho watches it pass his pickup on a dirt road and checks his speedometer twice. Then it reaches Punta Tombo. About 180,000 pairs of Magellanic penguins nest here in burrows dug under the bushes. A penguin on land is slow, loud, and knee-high. Easy food. But the ground under it is hollow like a sponge. A ranger on an early patrol stops her truck. Something with horns is running down a penguin. The penguin does the one thing Carnotaurus can't. It turns and drops into its burrow. Carnotaurus doesn't turn. At full speed, its foot goes through the roof of the next burrow. Something in its leg snaps. A sprinter that can't sprint can't eat. It limps along the beach for a week. The penguins walk past it, braying like donkeys. Carnotaurus, three weeks, beaten by a penguin. Spinosaurus still holds the record. Five runs in, here's the scoreboard. The knife teeth lost to a shopping bag. The biggest claw got dug out of the sand by volunteers. The sail tipped over. The club lost to bubbles and the horns to a penguin. Not one of them got to use its weapons. The record is five weeks. Four left, spikes on a tail, a movie star, three horns, and something the size of a turkey. One of these four is still out there at the end. Pick yours now, no switching later. Run six keeps its weapons on the wrong end. Run six, Stegosaurus, about 9 m long and heavier than two rhinos. Two rows of tall plates on its back. On its tail, four spikes, each longer than a man's arm. Scientists call them the Thagamizer after a cartoon where a caveman names them for the late Thag Simmons. They worked. There's an Allosaurus bone from Utah with a a that fits a Stegosaurus spike. Its front legs are much shorter than its back legs. Its head hangs low, and it walks about as fast as a person. That matters later. It's on Dinosaur Ridge, just outside Denver, where the very first Stegosaurus bones came out of the ground in 1877. It's also Colorado's state fossil because a class of fourth graders lobbied lawmakers for two years over lunch in their school cafeteria. So it's only fair who spots it first. [music] Fourth graders on a field trip to the ridge. They know exactly what it is. Their teacher takes a little longer. Its plain of ferns is Denver's suburbs now, and the suburbs already have a big plant eater that strolls around at walking speed. Mule deer eat people's gardens here, and hardly anyone minds. Stegosaurus joins them. For a week and a half, it's a celebrity. It eats rose bushes. It's on the news",
+  "video_id": "2xFb_42YZYI",
+  "vtt_file": "2xFb_42YZYI.en.vtt"
+}

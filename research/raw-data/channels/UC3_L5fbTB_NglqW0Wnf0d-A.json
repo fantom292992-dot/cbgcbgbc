@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC3_L5fbTB_NglqW0Wnf0d-A",
+  "channel_name": "Buildtech",
+  "channel_url": "https://www.youtube.com/channel/UC3_L5fbTB_NglqW0Wnf0d-A",
+  "channel_handle": "@Buildtech-z8r",
+  "primary_niche": "evergreen-news-explainers",
+  "niches_seen": [
+    "evergreen-news-explainers"
+  ],
+  "subscriber_count": 189000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 25,
+  "videos_tab_count": 8,
+  "shorts_tab_count": 20,
+  "median_views": 8800,
+  "mean_views": 13045,
+  "max_views": 61000,
+  "min_views": 197,
+  "outlier_hits_2x_median": 7,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 0,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 142631273,
+  "best_views_to_subs": 754.663,
+  "recent_videos": [
+    {
+      "video_id": "Y_en6oixEes",
+      "title": "The cement truck suddenly stopped in front of the house",
+      "url": "https://www.youtube.com/watch?v=Y_en6oixEes",
+      "view_count": 810,
+      "duration_sec": 12,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bGrHfwXNc_g",
+      "title": "The atmosphere in front of the house in the afternoon",
+      "url": "https://www.youtube.com/watch?v=bGrHfwXNc_g",
+      "view_count": 454,
+      "duration_sec": 2677,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hR6K2nfHd5A",
+      "title": "Beautiful aquarium ornamental fish",
+      "url": "https://www.youtube.com/watch?v=hR6K2nfHd5A",
+      "view_count": 348,
+      "duration_sec": 3459,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DtigeIdWQQs",
+      "title": "This white car is driving slowly",
+      "url": "https://www.youtube.com/watch?v=DtigeIdWQQs",
+      "view_count": 197,
+      "duration_sec": 3005,
+      "tab": "videos"
+    },
+    {
+      "video_id": "J3L2rheHJRs",
+      "title": "Road conditions at night in the Islamic boarding school environment",
+      "url": "https://www.youtube.com/watch?v=J3L2rheHJRs",
+      "view_count": 216,
+      "duration_sec": 4008,
+      "tab": "videos"
+    },
+    {
+      "video_id": "k3_ls5gTMhw",
+      "title": "Carnival footage in East Java",
+      "url": "https://www.youtube.com/watch?v=k3_ls5gTMhw",
+      "view_count": 1900,
+      "duration_sec": 3602,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2zWBWk1OdNo",
+      "title": "Mobile phone recording at egg roll outlet",
+      "url": "https://www.youtube.com/watch?v=2zWBWk1OdNo",
+      "view_count": 13000,
+      "duration_sec": 3099,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tm9Kj4VRzD8",
+      "title": "ROAD TRAFFIC CONDITIONS WHEN IT RAINS",
+      "url": "https://www.youtube.com/watch?v=tm9Kj4VRzD8",
+      "view_count": 1000,
+      "duration_sec": 2846,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pVPf88owq2g",
+      "title": "Brilliant DIY Circular Saw Bench Idea for Precise Wood Cutting!",
+      "url": "https://www.youtube.com/shorts/pVPf88owq2g",
+      "view_count": 2200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "MMdwSzQKZMQ",
+      "title": "Hidden Wood Joint Using a Double-Ended Screw and Wood Glue!",
+      "url": "https://www.youtube.com/shorts/MMdwSzQKZMQ",
+      "view_count": 8800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "b9qHK-KVONs",
+      "title": "Smart Bandsaw Cutting Guide for Precise and Straight Woodworking Cuts!",
+      "url": "https://www.youtube.com/shorts/b9qHK-KVONs",
+      "view_count": 14000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "oBjCXQNw5wE",
+      "title": "Ingenious Hand Saw Tooth Setting Tool for Perfect Blade Alignment!",
+      "url": "https://www.youtube.com/shorts/oBjCXQNw5wE",
+      "view_count": 7300,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "sX1XGKpL2FA",
+      "title": "DIY Workshop Hack: How to Join and Lock Threaded Rods Using Hex Nuts!",
+      "url": "https://www.youtube.com/shorts/sX1XGKpL2FA",
+      "view_count": 9000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "kBfmvXXrCks",
+      "title": "Hydraulic Timber Press Machine | Powerful Wood Beam Joining Technology",
+      "url": "https://www.youtube.com/shorts/kBfmvXXrCks",
+      "view_count": 12000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "FWTQGQ9I9Dk",
+      "title": "Precision Knife Sharpening Jig | How Professional Blade Sharpening Tools Work",
+      "url": "https://www.youtube.com/shorts/FWTQGQ9I9Dk",
+      "view_count": 6000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "adV01VFkqIQ",
+      "title": "Industrial Green Onion Processing Machine | Fast Vegetable Trimming and Preparation",
+      "url": "https://www.youtube.com/shorts/adV01VFkqIQ",
+      "view_count": 9600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "FEGVnPQ5_rU",
+      "title": "Manual Bamboo Stick Processing | Traditional Craftsmanship Using a Multi-Hole Sizing Tool",
+      "url": "https://www.youtube.com/shorts/FEGVnPQ5_rU",
+      "view_count": 35000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "JR4Ahy0CuT8",
+      "title": "Sausage Tying Machine in Action | Fast and Precise Food Manufacturing Process",
+      "url": "https://www.youtube.com/shorts/JR4Ahy0CuT8",
+      "view_count": 30000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "qU9CKzK6K4E",
+      "title": "Manual Rebar Bending Using a Heavy Hammer | Traditional Construction Technique",
+      "url": "https://www.youtube.com/shorts/qU9CKzK6K4E",
+      "view_count": 61000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "3zOcUbISD48",
+      "title": "Textured Plaster Wall Finishing Technique | Professional Decorative Wall Rendering",
+      "url": "https://www.youtube.com/shorts/3zOcUbISD48",
+      "view_count": 25000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:51Z",
+  "data_source": "youtube_public_ytdlp"
+}

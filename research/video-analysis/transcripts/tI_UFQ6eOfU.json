@@ -1,0 +1,91 @@
+{
+  "transcript_status": "available",
+  "cue_count": 15,
+  "word_count": 112,
+  "words_per_minute": 192.0,
+  "hook_0_3s": "A T-Rex steps out right in front of you. So, you do what the [music] movie taught",
+  "hook_3_5s": "So, you do what the [music] movie taught you. Freeze. It can't see you if you don't move, right? But, look at its",
+  "hook_5_10s": "you. Freeze. It can't see you if you don't move, right? But, look at its skull. Both eyes face forward like a hawk's. It sees you just fine. So, you",
+  "hook_10_30s": "hawk's. It sees you just fine. So, you run. In the movie, it kept up with a jeep, but one study found that if a T-Rex really ran, its own legs would snap. It's top speed, a power walk. But, it only lasts that long. That's about 20 [music] km an hour. You can sprint that fast for a while. It just keeps [music] walking. So, don't freeze. Don't run. Bring a bike.",
+  "hook_30_60s": "walking. So, don't freeze. Don't run. Bring a bike.",
+  "cues_sample": [
+    {
+      "start": 1.95,
+      "end": 1.96,
+      "text": "A T-Rex steps out right in front of you."
+    },
+    {
+      "start": 1.96,
+      "end": 3.19,
+      "text": "So, you do what the [music] movie taught"
+    },
+    {
+      "start": 3.2,
+      "end": 5.35,
+      "text": "you. Freeze. It can't see you if you"
+    },
+    {
+      "start": 5.36,
+      "end": 8.03,
+      "text": "don't move, right? But, look at its"
+    },
+    {
+      "start": 8.04,
+      "end": 9.83,
+      "text": "skull. Both eyes face forward like a"
+    },
+    {
+      "start": 9.84,
+      "end": 12.35,
+      "text": "hawk's. It sees you just fine. So, you"
+    },
+    {
+      "start": 12.36,
+      "end": 13.91,
+      "text": "run. In the movie, it kept up with a"
+    },
+    {
+      "start": 13.92,
+      "end": 15.79,
+      "text": "jeep, but one study found that if a"
+    },
+    {
+      "start": 15.8,
+      "end": 17.91,
+      "text": "T-Rex really ran, its own legs would"
+    },
+    {
+      "start": 17.92,
+      "end": 20.99,
+      "text": "snap. It's top speed, a power walk. But,"
+    },
+    {
+      "start": 21.0,
+      "end": 22.26,
+      "text": "it only lasts that long. That's about 20"
+    },
+    {
+      "start": 22.27,
+      "end": 24.31,
+      "text": "[music] km an hour. You can sprint that"
+    },
+    {
+      "start": 24.32,
+      "end": 27.11,
+      "text": "fast for a while. It just keeps [music]"
+    },
+    {
+      "start": 27.12,
+      "end": 30.31,
+      "text": "walking. So, don't freeze. Don't run."
+    },
+    {
+      "start": 30.32,
+      "end": 33.08,
+      "text": "Bring a bike."
+    }
+  ],
+  "full_text": "A T-Rex steps out right in front of you. So, you do what the [music] movie taught you. Freeze. It can't see you if you don't move, right? But, look at its skull. Both eyes face forward like a hawk's. It sees you just fine. So, you run. In the movie, it kept up with a jeep, but one study found that if a T-Rex really ran, its own legs would snap. It's top speed, a power walk. But, it only lasts that long. That's about 20 [music] km an hour. You can sprint that fast for a while. It just keeps [music] walking. So, don't freeze. Don't run. Bring a bike.",
+  "video_id": "tI_UFQ6eOfU",
+  "vtt_file": "tI_UFQ6eOfU.en.vtt"
+}

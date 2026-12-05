@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCVppnYxQtoO8YkJrJQJ1vPQ",
+  "channel_name": "Toggle Lab",
+  "channel_url": "https://www.youtube.com/channel/UCVppnYxQtoO8YkJrJQJ1vPQ",
+  "channel_handle": "@ToggleLab",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 335,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 420.5,
+  "mean_views": 18298.7,
+  "max_views": 267000,
+  "min_views": 74,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 2,
+  "strong_hits_100k": 1,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 84210,
+  "best_views_to_subs": 251.373,
+  "recent_videos": [
+    {
+      "video_id": "Fxhcf2mAxv4",
+      "title": "What Would Have Stopped Tenerife? We Replayed It 1,000 Times",
+      "url": "https://www.youtube.com/watch?v=Fxhcf2mAxv4",
+      "view_count": 577,
+      "duration_sec": 613,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DzhklR53SLI",
+      "title": "D-Day's Swimming Tanks Sank Off Omaha. We Launched 1,000 More",
+      "url": "https://www.youtube.com/watch?v=DzhklR53SLI",
+      "view_count": 89,
+      "duration_sec": 568,
+      "tab": "videos"
+    },
+    {
+      "video_id": "LFZewPrMQoA",
+      "title": "United 232 Lost Its Controls. We Sent 1,000 Crews to Land It",
+      "url": "https://www.youtube.com/watch?v=LFZewPrMQoA",
+      "view_count": 533,
+      "duration_sec": 606,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pXGzwOZgReE",
+      "title": "Apollo 13 Couldn't Just Turn Around. We Threw It Off 1,000 Times",
+      "url": "https://www.youtube.com/watch?v=pXGzwOZgReE",
+      "view_count": 1900,
+      "duration_sec": 712,
+      "tab": "videos"
+    },
+    {
+      "video_id": "SOdUHZb_P-Q",
+      "title": "The Boston Molasses Flood: How Did the Slowest Liquid Outrun People?",
+      "url": "https://www.youtube.com/watch?v=SOdUHZb_P-Q",
+      "view_count": 975,
+      "duration_sec": 621,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aoDxEfU-vd8",
+      "title": "Thai Cave Rescue: Why Sedate the Boys? We Ran It 1,000 Times",
+      "url": "https://www.youtube.com/watch?v=aoDxEfU-vd8",
+      "view_count": 3000,
+      "duration_sec": 573,
+      "tab": "videos"
+    },
+    {
+      "video_id": "P_GRmwuUu9U",
+      "title": "Air Transat 236: No Engines, 65 Miles From the Runway",
+      "url": "https://www.youtube.com/watch?v=P_GRmwuUu9U",
+      "view_count": 4800,
+      "duration_sec": 637,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1cMzsWjEMi8",
+      "title": "Could Rob Hall Have Survived Everest? We Climbed It 1,000 Times",
+      "url": "https://www.youtube.com/watch?v=1cMzsWjEMi8",
+      "view_count": 256,
+      "duration_sec": 611,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OaKgVOzJ1bY",
+      "title": "We Sailed Titanic 1,000 Times. Only 12 Sank.",
+      "url": "https://www.youtube.com/watch?v=OaKgVOzJ1bY",
+      "view_count": 84000,
+      "duration_sec": 712,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4pn7aIFWZo4",
+      "title": "Krakatoa Was Heard Nearly 3,000 Miles Away. It Didn't Stop There.",
+      "url": "https://www.youtube.com/watch?v=4pn7aIFWZo4",
+      "view_count": 470,
+      "duration_sec": 573,
+      "tab": "videos"
+    },
+    {
+      "video_id": "o48FeRxyzRs",
+      "title": "Could Sully Have Made It Back? We Flew It 1,000 Times",
+      "url": "https://www.youtube.com/watch?v=o48FeRxyzRs",
+      "view_count": 267000,
+      "duration_sec": 705,
+      "tab": "videos"
+    },
+    {
+      "video_id": "BSvpF7yruwM",
+      "title": "28800 Duck Fell Into the Pacific. We Tracked Every One.",
+      "url": "https://www.youtube.com/watch?v=BSvpF7yruwM",
+      "view_count": 348,
+      "duration_sec": 618,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Gm_ivCTKla4",
+      "title": "There's a Spot Where You Can't Stop or Go",
+      "url": "https://www.youtube.com/watch?v=Gm_ivCTKla4",
+      "view_count": 252,
+      "duration_sec": 622,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-cAXm9ctpXg",
+      "title": "We Stranded 1,000 People on a Deserted Island",
+      "url": "https://www.youtube.com/watch?v=-cAXm9ctpXg",
+      "view_count": 202,
+      "duration_sec": 583,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rddSByvpzlc",
+      "title": "The Internet Goes Dark Worldwide at 9 AM. Here's Your Next 72 Hours.",
+      "url": "https://www.youtube.com/watch?v=rddSByvpzlc",
+      "view_count": 74,
+      "duration_sec": 674,
+      "tab": "videos"
+    },
+    {
+      "video_id": "L8CECfPhtu4",
+      "title": "We Shrank Earth Until You Could Jump Off",
+      "url": "https://www.youtube.com/watch?v=L8CECfPhtu4",
+      "view_count": 122,
+      "duration_sec": 609,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Cqzph9_kW3Q",
+      "title": "We Froze Chicago Until the Air Started Raining",
+      "url": "https://www.youtube.com/watch?v=Cqzph9_kW3Q",
+      "view_count": 427,
+      "duration_sec": 447,
+      "tab": "videos"
+    },
+    {
+      "video_id": "c4g5uQQzP1Q",
+      "title": "We Turned the Wind Up to 300 mph",
+      "url": "https://www.youtube.com/watch?v=c4g5uQQzP1Q",
+      "view_count": 414,
+      "duration_sec": 489,
+      "tab": "videos"
+    },
+    {
+      "video_id": "naYzQuZQYbs",
+      "title": "11 Aircraft 60 Feet Above One Street",
+      "url": "https://www.youtube.com/watch?v=naYzQuZQYbs",
+      "view_count": 143,
+      "duration_sec": 738,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wCCX9BmJJpU",
+      "title": "We Switched Off Every Power Grid on Earth",
+      "url": "https://www.youtube.com/watch?v=wCCX9BmJJpU",
+      "view_count": 391,
+      "duration_sec": 587,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:03Z",
+  "data_source": "youtube_public_ytdlp"
+}

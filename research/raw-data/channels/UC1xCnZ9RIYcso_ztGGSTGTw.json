@@ -1,0 +1,55 @@
+{
+  "channel_id": "UC1xCnZ9RIYcso_ztGGSTGTw",
+  "channel_name": "winnie",
+  "channel_url": "https://www.youtube.com/channel/UC1xCnZ9RIYcso_ztGGSTGTw",
+  "channel_handle": "@winniesbook",
+  "primary_niche": "pop-culture-media-essays",
+  "niches_seen": [
+    "pop-culture-media-essays"
+  ],
+  "subscriber_count": 11600,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 3,
+  "videos_tab_count": 3,
+  "shorts_tab_count": 0,
+  "median_views": 47000,
+  "mean_views": 36333.3,
+  "max_views": 49000,
+  "min_views": 13000,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 2,
+  "strong_hits_20k": 2,
+  "strong_hits_100k": 0,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 47930,
+  "best_views_to_subs": 4.132,
+  "recent_videos": [
+    {
+      "video_id": "UNnb9h8oU-4",
+      "title": "Why Chloe Is Miraculous Ladybug's Real Victim | (rant, analysis, and speedpaint)",
+      "url": "https://www.youtube.com/watch?v=UNnb9h8oU-4",
+      "view_count": 13000,
+      "duration_sec": 992,
+      "tab": "videos"
+    },
+    {
+      "video_id": "T0zdDcrfr5w",
+      "title": "How Miraculous Ladybug Protected an Abuser | (rant, analysis, and speedpaint)",
+      "url": "https://www.youtube.com/watch?v=T0zdDcrfr5w",
+      "view_count": 47000,
+      "duration_sec": 1105,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nUdTZemL3YY",
+      "title": "Why Marinette Is Miraculous Ladybug's Real Problem | (rant, analysis, and speedpaint)",
+      "url": "https://www.youtube.com/watch?v=nUdTZemL3YY",
+      "view_count": 49000,
+      "duration_sec": 928,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:20Z",
+  "data_source": "youtube_public_ytdlp"
+}

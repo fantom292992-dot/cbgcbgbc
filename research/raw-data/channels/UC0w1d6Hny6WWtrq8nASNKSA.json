@@ -1,0 +1,87 @@
+{
+  "channel_id": "UC0w1d6Hny6WWtrq8nASNKSA",
+  "channel_name": "Causality",
+  "channel_url": "https://www.youtube.com/channel/UC0w1d6Hny6WWtrq8nASNKSA",
+  "channel_handle": "@causality_labs",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 96400,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 7,
+  "videos_tab_count": 7,
+  "shorts_tab_count": 0,
+  "median_views": 1200000,
+  "mean_views": 2318428.6,
+  "max_views": 11000000,
+  "min_views": 24000,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 5,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 11871485,
+  "best_views_to_subs": 123.148,
+  "recent_videos": [
+    {
+      "video_id": "BZkPquCm6v8",
+      "title": "The World After World War III | Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=BZkPquCm6v8",
+      "view_count": 11000000,
+      "duration_sec": 1547,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hD3yx5-27dg",
+      "title": "Forever Inside | Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=hD3yx5-27dg",
+      "view_count": 1300000,
+      "duration_sec": 2365,
+      "tab": "videos"
+    },
+    {
+      "video_id": "v6AByaZr2WA",
+      "title": "The Last Person on Earth | Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=v6AByaZr2WA",
+      "view_count": 2100000,
+      "duration_sec": 768,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mJpUoYRtKlg",
+      "title": "The Unbelievable Story of the Permian Extinction",
+      "url": "https://www.youtube.com/watch?v=mJpUoYRtKlg",
+      "view_count": 574000,
+      "duration_sec": 955,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ny6UA0WTWqo",
+      "title": "The Real Reason We Are Rushing Back to the Moon",
+      "url": "https://www.youtube.com/watch?v=ny6UA0WTWqo",
+      "view_count": 24000,
+      "duration_sec": 648,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nbO6IPqUVxE",
+      "title": "The Megatsunami That Struck the Entire Planet",
+      "url": "https://www.youtube.com/watch?v=nbO6IPqUVxE",
+      "view_count": 1200000,
+      "duration_sec": 274,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AhSEVbX0CXQ",
+      "title": "What a Real Human Base on Titan Would Actually Look Like",
+      "url": "https://www.youtube.com/watch?v=AhSEVbX0CXQ",
+      "view_count": 31000,
+      "duration_sec": 644,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:29Z",
+  "data_source": "youtube_public_ytdlp"
+}

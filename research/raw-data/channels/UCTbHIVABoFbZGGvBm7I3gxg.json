@@ -1,0 +1,168 @@
+{
+  "channel_id": "UCTbHIVABoFbZGGvBm7I3gxg",
+  "channel_name": "Elsewhere chronicles",
+  "channel_url": "https://www.youtube.com/channel/UCTbHIVABoFbZGGvBm7I3gxg",
+  "channel_handle": "@Elsewherechronicles-v3l",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments",
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 3300,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 17,
+  "videos_tab_count": 17,
+  "shorts_tab_count": 0,
+  "median_views": 2600,
+  "mean_views": 58792.1,
+  "max_views": 655000,
+  "min_views": 265,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 7,
+  "strong_hits_20k": 4,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 655128,
+  "best_views_to_subs": 198.524,
+  "recent_videos": [
+    {
+      "video_id": "l9KkxttJhjo",
+      "title": "Claude Found a Way to Break Encryption. It Needs a Galaxy.",
+      "url": "https://www.youtube.com/watch?v=l9KkxttJhjo",
+      "view_count": 265,
+      "duration_sec": 581,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zl4c3lPL7JE",
+      "title": "Claude & ChatGPT Made 5 Wild Claims. I Checked Every One.",
+      "url": "https://www.youtube.com/watch?v=zl4c3lPL7JE",
+      "view_count": 1200,
+      "duration_sec": 594,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3_v0xc-JvyY",
+      "title": "The Entire History of AI, From Punch Cards to ChatGPT and Claude",
+      "url": "https://www.youtube.com/watch?v=3_v0xc-JvyY",
+      "view_count": 1000,
+      "duration_sec": 573,
+      "tab": "videos"
+    },
+    {
+      "video_id": "68uymttkUaA",
+      "title": "It's Real: The AI Self-Improvement Loop Has Started",
+      "url": "https://www.youtube.com/watch?v=68uymttkUaA",
+      "view_count": 19000,
+      "duration_sec": 661,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Jql5lhC3Z1Q",
+      "title": "Scientists Left Claude Alone on a Simulated Island for 30 Hours",
+      "url": "https://www.youtube.com/watch?v=Jql5lhC3Z1Q",
+      "view_count": 655000,
+      "duration_sec": 615,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JG8T1xN1TTU",
+      "title": "OpenAI and Claude Just Took On a 50-Year-Old Physics Problem",
+      "url": "https://www.youtube.com/watch?v=JG8T1xN1TTU",
+      "view_count": 8200,
+      "duration_sec": 449,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lQ9yiJH0HG0",
+      "title": "Claude and OpenAI Just Did a Decade of Lab Work in Months",
+      "url": "https://www.youtube.com/watch?v=lQ9yiJH0HG0",
+      "view_count": 64000,
+      "duration_sec": 587,
+      "tab": "videos"
+    },
+    {
+      "video_id": "N0UgMNfs_sI",
+      "title": "AI Is Learning to Talk to 5 Animals. Only One Talked Back.",
+      "url": "https://www.youtube.com/watch?v=N0UgMNfs_sI",
+      "view_count": 95000,
+      "duration_sec": 541,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mJsFt7BZTJI",
+      "title": "OpenAI and Claude Found an 'Impossible' Math Shortcut",
+      "url": "https://www.youtube.com/watch?v=mJsFt7BZTJI",
+      "view_count": 128000,
+      "duration_sec": 522,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8EtRLVwz_Dc",
+      "title": "China Just Lost $480 Billion on AI. Is America Next?",
+      "url": "https://www.youtube.com/watch?v=8EtRLVwz_Dc",
+      "view_count": 2600,
+      "duration_sec": 502,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xh8gRvtVUyQ",
+      "title": "The Day the Internet Went Dark: How an AI Found the Master Key",
+      "url": "https://www.youtube.com/watch?v=xh8gRvtVUyQ",
+      "view_count": 1800,
+      "duration_sec": 561,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mqSwrBABlrU",
+      "title": "Samsung Hid Galaxy AI in One Line. An AI Found It in 45 Seconds!",
+      "url": "https://www.youtube.com/watch?v=mqSwrBABlrU",
+      "view_count": 1500,
+      "duration_sec": 533,
+      "tab": "videos"
+    },
+    {
+      "video_id": "fHuYFCr5YRU",
+      "title": "Did AI Solve Math's Biggest Mystery? The Riemann Twist",
+      "url": "https://www.youtube.com/watch?v=fHuYFCr5YRU",
+      "view_count": 15000,
+      "duration_sec": 438,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0DaTChwxAr0",
+      "title": "“Software Is Done.” I Tested That Claim on Games!",
+      "url": "https://www.youtube.com/watch?v=0DaTChwxAr0",
+      "view_count": 1300,
+      "duration_sec": 401,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uaGNbiy0siQ",
+      "title": "AI Cracked Napoleon’s Secret Code — He Didn’t Write It?",
+      "url": "https://www.youtube.com/watch?v=uaGNbiy0siQ",
+      "view_count": 1100,
+      "duration_sec": 625,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IhMnsTde-UI",
+      "title": "Did AI Really Solve a $1,000,000 (Millennium) Math Problem?",
+      "url": "https://www.youtube.com/watch?v=IhMnsTde-UI",
+      "view_count": 1100,
+      "duration_sec": 444,
+      "tab": "videos"
+    },
+    {
+      "video_id": "F41kK5e-Wkc",
+      "title": "What Your AI Can Do While You Sleep (And Shouldn’t)",
+      "url": "https://www.youtube.com/watch?v=F41kK5e-Wkc",
+      "view_count": 3400,
+      "duration_sec": 522,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:00Z",
+  "data_source": "youtube_public_ytdlp"
+}

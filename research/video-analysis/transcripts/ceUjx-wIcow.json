@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 825,
+  "word_count": 5337,
+  "words_per_minute": 203.8,
+  "hook_0_3s": "I've started to notice something, particularly in the indie animation space, that I think",
+  "hook_3_5s": "indie animation space, that I think needs attention. We all know that writing is",
+  "hook_5_10s": "needs attention. We all know that writing is not easy, especially when you don't have much experience. Narrative pacing and",
+  "hook_10_30s": "experience. Narrative pacing and character development are very important when creating a story with long storylines and character arcs. When used correctly, it elevates characters, reminds the audience of their strengths and weaknesses, and makes us appreciate their development. Emotional speeches are not necessarily character development. If they are not properly prescribed, why should I care about their emotional",
+  "hook_30_60s": "they are not properly prescribed, why should I care about their emotional problems? There are several TV series where I've seen similar problems. It may seem like I'm being too harsh here, but I'm not trying to be. Many of the series I'm talking about here have potential, but at the same time, they cause me a lot of irritation. Characterization is probably the most important thing after your main idea , because these are the elements of the show that make you want to keep watching. Let's talk about some series that introduce us to the characters and worlds well, shall we? \"Zatch Bell\" is an anime that I've been watching recently. We are introduced to a world where demon children come to Earth for a tournament that",
+  "cues_sample": [
+    {
+      "start": 2.64,
+      "end": 2.65,
+      "text": "I've started to notice something, particularly in the"
+    },
+    {
+      "start": 2.65,
+      "end": 4.72,
+      "text": "indie animation space, that I think"
+    },
+    {
+      "start": 4.73,
+      "end": 7.33,
+      "text": "needs attention. We all know that writing is"
+    },
+    {
+      "start": 7.34,
+      "end": 9.73,
+      "text": "not easy, especially when you don't have much"
+    },
+    {
+      "start": 9.74,
+      "end": 11.74,
+      "text": "experience. Narrative pacing and"
+    },
+    {
+      "start": 11.75,
+      "end": 13.92,
+      "text": "character development are very important when creating a"
+    },
+    {
+      "start": 13.93,
+      "end": 16.24,
+      "text": "story with long storylines and"
+    },
+    {
+      "start": 16.25,
+      "end": 18.27,
+      "text": "character arcs. When"
+    },
+    {
+      "start": 18.28,
+      "end": 20.12,
+      "text": "used correctly, it elevates characters,"
+    },
+    {
+      "start": 20.14,
+      "end": 22.07,
+      "text": "reminds the audience of their strengths and"
+    },
+    {
+      "start": 22.08,
+      "end": 24.11,
+      "text": "weaknesses, and makes us appreciate"
+    },
+    {
+      "start": 24.12,
+      "end": 26.36,
+      "text": "their development. Emotional speeches are not"
+    },
+    {
+      "start": 26.36,
+      "end": 28.48,
+      "text": "necessarily character development. If"
+    },
+    {
+      "start": 28.49,
+      "end": 30.23,
+      "text": "they are not properly prescribed, why"
+    },
+    {
+      "start": 30.24,
+      "end": 31.84,
+      "text": "should I care about their emotional"
+    },
+    {
+      "start": 31.84,
+      "end": 33.83,
+      "text": "problems? There are several TV series where I've seen"
+    },
+    {
+      "start": 33.84,
+      "end": 35.86,
+      "text": "similar problems. It may seem like I'm being"
+    },
+    {
+      "start": 35.87,
+      "end": 37.56,
+      "text": "too harsh here, but I'm not trying to"
+    },
+    {
+      "start": 37.57,
+      "end": 39.34,
+      "text": "be. Many of the series I'm"
+    },
+    {
+      "start": 39.34,
+      "end": 40.75,
+      "text": "talking about here have potential, but"
+    },
+    {
+      "start": 40.76,
+      "end": 42.47,
+      "text": "at the same time, they cause me a lot of"
+    },
+    {
+      "start": 42.48,
+      "end": 44.68,
+      "text": "irritation. Characterization is probably the"
+    },
+    {
+      "start": 44.69,
+      "end": 46.88,
+      "text": "most important thing after your main idea"
+    },
+    {
+      "start": 46.89,
+      "end": 48.6,
+      "text": ", because these are the elements of the show that"
+    },
+    {
+      "start": 48.61,
+      "end": 50.54,
+      "text": "make you want to keep watching. Let's"
+    },
+    {
+      "start": 50.55,
+      "end": 52.1,
+      "text": "talk about some series that"
+    },
+    {
+      "start": 52.11,
+      "end": 53.79,
+      "text": "introduce us to the characters and"
+    },
+    {
+      "start": 53.8,
+      "end": 55.71,
+      "text": "worlds well, shall we? \"Zatch Bell\" is an anime"
+    },
+    {
+      "start": 55.72,
+      "end": 57.66,
+      "text": "that I've been watching recently. We are"
+    },
+    {
+      "start": 57.67,
+      "end": 59.3,
+      "text": "introduced to a world where demon children"
+    },
+    {
+      "start": 59.31,
+      "end": 60.85,
+      "text": "come to Earth for a tournament that"
+    },
+    {
+      "start": 60.86,
+      "end": 62.81,
+      "text": "lasts a thousand years. They come with a"
+    },
+    {
+      "start": 62.82,
+      "end": 64.69,
+      "text": "book of powerful spells and become"
+    },
+    {
+      "start": 64.7,
+      "end": 66.36,
+      "text": "partners with the person who casts these"
+    },
+    {
+      "start": 66.37,
+      "end": 68.83,
+      "text": "spells. This is an interesting twist. The first"
+    },
+    {
+      "start": 68.84,
+      "end": 71.14,
+      "text": "episode tells us who these two main"
+    },
+    {
+      "start": 71.15,
+      "end": 73.34,
+      "text": "characters are. Kiyomaro, who is very intelligent but"
+    },
+    {
+      "start": 73.35,
+      "end": 75.44,
+      "text": "pessimistic and has given up on making"
+    },
+    {
+      "start": 75.45,
+      "end": 77.25,
+      "text": "friends, and Gash, an optimistic"
+    },
+    {
+      "start": 77.26,
+      "end": 78.95,
+      "text": "demon child who is indebted to"
+    },
+    {
+      "start": 78.96,
+      "end": 81.02,
+      "text": "Kiyomaro's father for saving him and is now"
+    },
+    {
+      "start": 81.03,
+      "end": 82.85,
+      "text": "determined to help his son."
+    },
+    {
+      "start": 82.86,
+      "end": 85.04,
+      "text": "The dynamic between them immediately becomes interesting"
+    },
+    {
+      "start": 85.05,
+      "end": 87.26,
+      "text": "because of how different they are. Over time,"
+    },
+    {
+      "start": 87.27,
+      "end": 89.4,
+      "text": "they develop a mutual respect for each"
+    },
+    {
+      "start": 89.41,
+      "end": 91.51,
+      "text": "other. We also learn new things at an"
+    },
+    {
+      "start": 91.52,
+      "end": 93.87,
+      "text": "acceptable pace. For example, if the"
+    },
+    {
+      "start": 93.88,
+      "end": 96.27,
+      "text": "spell book burns, the child disappears. Not everything"
+    },
+    {
+      "start": 96.28,
+      "end": 98.55,
+      "text": "is revealed in the first episode. By the end of the"
+    },
+    {
+      "start": 98.56,
+      "end": 100.63,
+      "text": "first episode, we have fully justified"
+    },
+    {
+      "start": 100.65,
+      "end": 102.7,
+      "text": "emotional stakes. We see how the show gives"
+    },
+    {
+      "start": 102.71,
+      "end": 104.58,
+      "text": "depth to both characters and shows us"
+    },
+    {
+      "start": 104.59,
+      "end": 106.32,
+      "text": "their insecurities, which seem"
+    },
+    {
+      "start": 106.33,
+      "end": 108.47,
+      "text": "justified. Visually, the show is also able to"
+    },
+    {
+      "start": 108.48,
+      "end": 110.33,
+      "text": "convey a lot through facial expressions,"
+    },
+    {
+      "start": 110.34,
+      "end": 111.95,
+      "text": "instead of explaining everything with"
+    },
+    {
+      "start": 111.96,
+      "end": 113.84,
+      "text": "dialogue. It creates a world that"
+    },
+    {
+      "start": 113.85,
+      "end": 115.89,
+      "text": "makes you care about the"
+    },
+    {
+      "start": 115.9,
+      "end": 117.99,
+      "text": "characters presented. Another series with a good"
+    },
+    {
+      "start": 118.0,
+      "end": 120.37,
+      "text": "pilot episode is \"Steven Universe,\" and it was"
+    }
+  ],
+  "full_text": "I've started to notice something, particularly in the indie animation space, that I think needs attention. We all know that writing is not easy, especially when you don't have much experience. Narrative pacing and character development are very important when creating a story with long storylines and character arcs. When used correctly, it elevates characters, reminds the audience of their strengths and weaknesses, and makes us appreciate their development. Emotional speeches are not necessarily character development. If they are not properly prescribed, why should I care about their emotional problems? There are several TV series where I've seen similar problems. It may seem like I'm being too harsh here, but I'm not trying to be. Many of the series I'm talking about here have potential, but at the same time, they cause me a lot of irritation. Characterization is probably the most important thing after your main idea , because these are the elements of the show that make you want to keep watching. Let's talk about some series that introduce us to the characters and worlds well, shall we? \"Zatch Bell\" is an anime that I've been watching recently. We are introduced to a world where demon children come to Earth for a tournament that lasts a thousand years. They come with a book of powerful spells and become partners with the person who casts these spells. This is an interesting twist. The first episode tells us who these two main characters are. Kiyomaro, who is very intelligent but pessimistic and has given up on making friends, and Gash, an optimistic demon child who is indebted to Kiyomaro's father for saving him and is now determined to help his son. The dynamic between them immediately becomes interesting because of how different they are. Over time, they develop a mutual respect for each other. We also learn new things at an acceptable pace. For example, if the spell book burns, the child disappears. Not everything is revealed in the first episode. By the end of the first episode, we have fully justified emotional stakes. We see how the show gives depth to both characters and shows us their insecurities, which seem justified. Visually, the show is also able to convey a lot through facial expressions, instead of explaining everything with dialogue. It creates a world that makes you care about the characters presented. Another series with a good pilot episode is \"Steven Universe,\" and it was 11 minutes long. The show, where Steven is half-human, half-gem— a being capable of taking on physical form with unique powers—lives with the crystal gems Pearl, Garnet, and Amethyst, who have sworn to protect Earth since Steven's mother gave up her physical form for him. They also help Steven understand his powers over time. The first episode focuses on just one aspect of his abilities. We are not bombarded with information. We learn the general idea of ​​what the crystal gems are and how Steven tries to master his powers. More importantly, we see what a typical day for Steven looks like. Nothing grand, just a happy guy who goes to the donut shop and chats with everyone in his town. We immediately see how friendly he is. He is funny, clumsy, but at the same time purposeful . For the first episode, you get enough information to understand the basic plot, but nothing too important is revealed too early. There are no loud emotional revelations yet. The series does what a pilot should do without overcomplicating anything . Avatar: The Last Guardian, another favorite series, has a great pilot that starts with an intro explaining the basic plot to us. People in this world have the power to control the natural elements : water, earth, fire, and air. Only the Avatar has the ability to control all four. The pilot introduces us to Aang, an airbender who disappeared 100 years ago , finding himself frozen in a block of ice. We only find out how it happened later, but we immediately see that he is a fun guy with a positive attitude who doesn't take anything too seriously. We also learn about Katara and Sokka, the two siblings who find Aang. Katara is the only waterbender in the entire Southern Water Tribe, and because of that, she feels quite lonely. She had to grow up much faster than other children and take care of her brother. We learn a lot in one episode about these characters; there are no scenes of major emotional breakdowns or revelations of a traumatic past, just an introduction to the characters and the world that makes us want to see more. It also doesn't overload with unnecessary information. First, let's look at dialogue, tone, and comedic timing, because it's very important to know how to properly dose humor. If you have a dramatic scene, you don't want to level it with jokes, especially if I have to take that moment and the characters' decisions seriously. A series that does this almost constantly is \"The Boss\". This company is simply horrible. The CEO doesn't even pay his employees a decent salary. An indie show that started on YouTube and is now on Amazon, just like \"Hazbin Hotel.\" Both series devalue serious tension with jokes, making it seem as if the emotional stakes in them are not taken seriously. The show, which initially seemed to focus on a group of bounty hunters in hell, has turned into some kind of \" shipping\" series with melodrama, inconsistent characters, plotlines that go nowhere, and just plain awful humor. This is the only show that comes to mind when I think about what ruins swearing on television. Every character swears almost constantly, and it's annoying. This foul language is so intrusive that it detracts from the entire show and only makes the characters seem childish and immature. Oh, so you're our pervert? Do you like it when I talk dirty to you ? Today you have a meeting with the distributor about a new batch of vibrators. [ __ ] me in my little red hole. Okay, my dick is good, but not that good, Moxie. Stronger. Oh, I feel like I have a rainbow in my vagina right now. You won't get [ __ ] in mine...Now , I've seen these two make love many times. They make the missionary position relatively interesting. Okay, is it bad that I'm getting up? Oh, you daddy-fucker. Am I going to [ __ ] your brains out tonight ? And how. But you'll be quiet, or I'll use those traps. Oh. Oh, mother of demons. Can I push you two out? I mean, buy you drinks. Will it ruin the moment if we start kissing right now? Bit treats me rougher in bed. I want you to...your...Calm down, Moxie. If you kiss my ass any harder, you'll crawl inside. I can't wait to feel your slime inside my... Okay. Um, does Millie ever pet you? Sometimes. You know, you really have beautiful eyes, Daddy . [ __ ], you won't call back in the morning. You're a parasite that sucks on your mother... Millie, my... Shut up. Why does it always come down to sex? There is a lack of proper emotional development here . Check out this moment from season three, after Blitz helps Stolas recover a family heirloom. Instead of acknowledging Blitz, Stolas decides to go with her ex-boyfriend, who just humiliated Blitz in front of everyone. Let's also remember that this happened right after Blitz and Stolas seemed to have reached some sort of agreement with each other. You see, even though Blitz is supposed to be angry that Stolas decided to go with someone else, the scene can't even focus on that. She has to break any tension by turning it into a joke. Are you [ __ ] serious? After everything I've been through for you today, you're just... I have a hard time taking this seriously at all . I've already talked about \"Hazbin Hotel,\" which, while slightly more competent than this show, still has the same problems with excessive degeneracy and confusing it with comedy. This is better than sex. I love to suck. I swear, if you say \"members\"... Fruit ice, you're a psychopath. But you know, members too. This body was created to be exploited. I have stamina. I have legs. I have lung capacity. Oh, I have legs. Gag reflex, holes, I've been a bad boy and I need a big strong daddy to put me in my place. You came. Oh, yes. In the right place. And now I'm going to [ __ ] you. Well, now it got interesting. Because I'm going to sleep with everyone here. You two just [ __ ]. Can I take this off? Both shows are inconsistent in how their worlds generally function. And when they try to research something, it looks pretty superficial. Maybe it's just me, but I can't laugh just because someone says something like that. We're fine with that stupid cock-fucker, aren't we? After a while, it just becomes annoying. Both shows struggle to balance emotional moments with everything else going on. So every scene ends with roughly the same type of humor. What makes a joke successful is its timing. You don't want to laugh at a joke when something serious is happening to the character . How am I supposed to know what to take seriously and what not to if every emotional revelation, every fight, is interrupted by jokes that add nothing to the scene. It means I was too stupid to notice that you wanted to spend time with me , talk or cuddle or anything other than sex. I tried to give you more. I...it's slow, but it makes some pretty valid points. Well, I'm saying, I'm saying... You weren't given a chance. They are both terribly prone to misunderstandings. To me, this just negates any development the show seemed to have. Let's take a look at the Game of Verse show from the Glitch channel. The show takes place in a large multiverse of various games. Again, an interesting premise in itself. If the game's hero completes the game and defeats the final boss, the entire world is destroyed. The character Kit, who seems to have arrived from her own catastrophic world, works for an organization called \"Farkade\", fighting alongside the heroes to prevent the world from being erased, which is actually an interesting concept. Another group called Syntax also stands in their way, trying to stop them. This character named Kaboodle is supposedly her partner. He scolds her, and it feels like it's from another episode, not the pilot . Listen, Keith. There's no one to save now that Dusk is punishing you with this boring reconnaissance mission. I'm just saying, maybe Dusk is right. It clouds your judgment. Sometimes, completing a mission the right way can save more lives in the long run. We start with too much information, even though we don't yet know anything about the world or how it works. We don't even know our main characters. My problem is with the way the information is presented and the rushed emotional development before the characters have had time to reveal themselves. Cat, everything is fine. Cat just got so fixated on Cat, listen. I know you're going through a lot, but I'm here for you. We are here together. We can still do so much . You're too hard on yourself, Kit . It's not your fault. Nothing you did is your fault. All you wanted was to save people. Well, there's still time . We can still do something. How did you become like this? Bold, inspiring ? You were so nervous before. I'm a training officer, Keith. This is what I do. It would be nice to take your time and develop the world before revealing the deeper sides of the characters. After she breaks up with Caboodle, she is determined to find him before Syntax. I'm not sure it was worth separating these characters in the first episode , especially since we didn't see them as a team. Also, perhaps it would have been worth delaying the introduction of the villains, since they've already shown so much in this episode alone. There is usually a hero and a villain. And if the hero defeats the villain in their game world, well, Boom! \" Syntax\" does not appear in these parts. We'll just check the game world, find out who's the hero and who's the villain, and report back to Farcade. Yes, hide behind your stupid game lock system. You are out of this world. I'll finish you off. He's helping too much. He has the vibe of a backgroun",
+  "video_id": "ceUjx-wIcow",
+  "vtt_file": "ceUjx-wIcow.en.vtt"
+}

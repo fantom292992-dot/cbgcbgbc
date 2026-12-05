@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 123,
+  "word_count": 716,
+  "words_per_minute": 136.8,
+  "hook_0_3s": "",
+  "hook_3_5s": "How a gearbox works. The clutch and the manual gearbox, inside and out. Let's",
+  "hook_5_10s": "manual gearbox, inside and out. Let's dive in. Your car's engine is happiest spinning",
+  "hook_10_30s": "Your car's engine is happiest spinning somewhere between about 800 [music] and 6,000 times a minute. Yet the very same engine can creep along at walking pace or cruise down the highway at 130 km an hour. How? The answer is hidden between the engine and the wheels. [music]",
+  "hook_30_60s": "and the wheels. [music] Last time we saw how the engine turns fire into a spinning crankshaft, but that spin still has to reach the wheels. On its way, it passes through two clever machines, the clutch [music] and the gearbox. Think of a bicycle. Climbing a hill, you pick a low gear. Your legs [music] spin quickly, the wheel turns slowly, but with lots of force.",
+  "cues_sample": [
+    {
+      "start": 3.39,
+      "end": 3.4,
+      "text": "How a gearbox works. The clutch and the"
+    },
+    {
+      "start": 3.4,
+      "end": 6.59,
+      "text": "manual gearbox, inside and out. Let's"
+    },
+    {
+      "start": 6.6,
+      "end": 9.19,
+      "text": "dive in."
+    },
+    {
+      "start": 9.2,
+      "end": 11.49,
+      "text": "Your car's engine is happiest spinning"
+    },
+    {
+      "start": 11.5,
+      "end": 13.49,
+      "text": "somewhere between about 800 [music] and"
+    },
+    {
+      "start": 13.5,
+      "end": 16.99,
+      "text": "6,000 times a minute. Yet the very same"
+    },
+    {
+      "start": 17.0,
+      "end": 19.39,
+      "text": "engine can creep along at walking pace"
+    },
+    {
+      "start": 19.4,
+      "end": 22.29,
+      "text": "or cruise down the highway at 130 km an"
+    },
+    {
+      "start": 22.3,
+      "end": 24.99,
+      "text": "hour. How?"
+    },
+    {
+      "start": 25.0,
+      "end": 27.19,
+      "text": "The answer is hidden between the engine"
+    },
+    {
+      "start": 27.2,
+      "end": 34.99,
+      "text": "and the wheels. [music]"
+    },
+    {
+      "start": 37.29,
+      "end": 37.3,
+      "text": "Last time we saw how the engine turns"
+    },
+    {
+      "start": 37.3,
+      "end": 39.99,
+      "text": "fire into a spinning crankshaft, but"
+    },
+    {
+      "start": 40.0,
+      "end": 42.69,
+      "text": "that spin still has to reach the wheels."
+    },
+    {
+      "start": 42.7,
+      "end": 45.09,
+      "text": "On its way, it passes through two clever"
+    },
+    {
+      "start": 45.1,
+      "end": 47.19,
+      "text": "machines, the clutch [music] and the"
+    },
+    {
+      "start": 47.2,
+      "end": 50.59,
+      "text": "gearbox."
+    },
+    {
+      "start": 53.19,
+      "end": 53.2,
+      "text": "Think of a bicycle. Climbing a hill, you"
+    },
+    {
+      "start": 53.2,
+      "end": 54.69,
+      "text": "pick a low gear."
+    },
+    {
+      "start": 54.7,
+      "end": 56.29,
+      "text": "Your legs [music] spin quickly, the"
+    },
+    {
+      "start": 56.3,
+      "end": 58.89,
+      "text": "wheel turns slowly, but with lots of"
+    },
+    {
+      "start": 58.9,
+      "end": 60.79,
+      "text": "force."
+    },
+    {
+      "start": 60.8,
+      "end": 63.39,
+      "text": "On a flat road, a high gear lets every"
+    },
+    {
+      "start": 63.4,
+      "end": 65.09,
+      "text": "push of the pedals carry you much"
+    },
+    {
+      "start": 65.1,
+      "end": 66.19,
+      "text": "further."
+    },
+    {
+      "start": 66.2,
+      "end": 68.59,
+      "text": "A car engine has the same problem. It"
+    },
+    {
+      "start": 68.6,
+      "end": 70.69,
+      "text": "only works well within a narrow range of"
+    },
+    {
+      "start": 70.7,
+      "end": 73.59,
+      "text": "speeds. The gearbox lets it stay there,"
+    },
+    {
+      "start": 73.6,
+      "end": 77.28,
+      "text": "whether the car is crawling or flying."
+    },
+    {
+      "start": 77.29,
+      "end": 79.09,
+      "text": "[music]"
+    },
+    {
+      "start": 79.1,
+      "end": 81.29,
+      "text": "When a small gear drives a big one, the"
+    },
+    {
+      "start": 81.3,
+      "end": 83.49,
+      "text": "big gear turns more slowly, but with"
+    },
+    {
+      "start": 83.5,
+      "end": 85.19,
+      "text": "more turning force."
+    },
+    {
+      "start": 85.2,
+      "end": 87.59,
+      "text": "This small gear has 15 teeth [music] and"
+    },
+    {
+      "start": 87.6,
+      "end": 90.49,
+      "text": "the big one has 37. So the big gear"
+    },
+    {
+      "start": 90.5,
+      "end": 92.79,
+      "text": "turns about two and a half times slower"
+    },
+    {
+      "start": 92.8,
+      "end": 94.59,
+      "text": "and pushes about two and a half times"
+    },
+    {
+      "start": 94.6,
+      "end": 95.62,
+      "text": "harder."
+    },
+    {
+      "start": 95.63,
+      "end": 99.59,
+      "text": "[music]"
+    },
+    {
+      "start": 101.69,
+      "end": 101.7,
+      "text": "But before we change gears, there's a"
+    },
+    {
+      "start": 101.7,
+      "end": 103.39,
+      "text": "problem to solve."
+    },
+    {
+      "start": 103.4,
+      "end": 105.59,
+      "text": "While the engine runs, it never stops"
+    },
+    {
+      "start": 105.6,
+      "end": 108.19,
+      "text": "spinning. Yet the wheels must be able to"
+    },
+    {
+      "start": 108.2,
+      "end": 113.29,
+      "text": "stop. That's the job of the clutch."
+    },
+    {
+      "start": 115.79,
+      "end": 115.8,
+      "text": "The clutch sits right behind the engine."
+    },
+    {
+      "start": 115.8,
+      "end": 117.79,
+      "text": "A friction disk is squeezed between the"
+    },
+    {
+      "start": 117.8,
+      "end": 120.18,
+      "text": "engine's flywheel and a pressure which"
+    },
+    {
+      "start": 120.19,
+      "end": 122.88,
+      "text": "is pushed by a powerful spring. Squeezed"
+    },
+    {
+      "start": 122.89,
+      "end": 125.28,
+      "text": "together, they spin as one, and the"
+    },
+    {
+      "start": 125.29,
+      "end": 127.72,
+      "text": "engine's power flows through."
+    },
+    {
+      "start": 127.73,
+      "end": 129.18,
+      "text": "[music]"
+    },
+    {
+      "start": 129.19,
+      "end": 131.08,
+      "text": "Press the clutch pedal, and a release"
+    },
+    {
+      "start": 131.09,
+      "end": 133.48,
+      "text": "bearing pushes on the spring's fingers."
+    },
+    {
+      "start": 133.49,
+      "end": 135.68,
+      "text": "The pressure plate pulls back, the disc"
+    },
+    {
+      "start": 135.69,
+      "end": 137.68,
+      "text": "is set free, and the engine is"
+    },
+    {
+      "start": 137.69,
+      "end": 140.82,
+      "text": "disconnected from the gearbox."
+    },
+    {
+      "start": 140.83,
+      "end": 141.58,
+      "text": "[music]"
+    },
+    {
+      "start": 141.59,
+      "end": 143.98,
+      "text": "Let the pedal up slowly, and the disc"
+    },
+    {
+      "start": 143.99,
+      "end": 146.88,
+      "text": "begins to grip, slipping at first, then"
+    },
+    {
+      "start": 146.89,
+      "end": 149.58,
+      "text": "locking on. That's how a car pulls away"
+    }
+  ],
+  "full_text": "How a gearbox works. The clutch and the manual gearbox, inside and out. Let's dive in. Your car's engine is happiest spinning somewhere between about 800 [music] and 6,000 times a minute. Yet the very same engine can creep along at walking pace or cruise down the highway at 130 km an hour. How? The answer is hidden between the engine and the wheels. [music] Last time we saw how the engine turns fire into a spinning crankshaft, but that spin still has to reach the wheels. On its way, it passes through two clever machines, the clutch [music] and the gearbox. Think of a bicycle. Climbing a hill, you pick a low gear. Your legs [music] spin quickly, the wheel turns slowly, but with lots of force. On a flat road, a high gear lets every push of the pedals carry you much further. A car engine has the same problem. It only works well within a narrow range of speeds. The gearbox lets it stay there, whether the car is crawling or flying. [music] When a small gear drives a big one, the big gear turns more slowly, but with more turning force. This small gear has 15 teeth [music] and the big one has 37. So the big gear turns about two and a half times slower and pushes about two and a half times harder. [music] But before we change gears, there's a problem to solve. While the engine runs, it never stops spinning. Yet the wheels must be able to stop. That's the job of the clutch. The clutch sits right behind the engine. A friction disk is squeezed between the engine's flywheel and a pressure which is pushed by a powerful spring. Squeezed together, they spin as one, and the engine's power flows through. [music] Press the clutch pedal, and a release bearing pushes on the spring's fingers. The pressure plate pulls back, the disc is set free, and the engine is disconnected from the gearbox. [music] Let the pedal up slowly, and the disc begins to grip, slipping at first, then locking on. That's how a car pulls away smoothly. Now, the gearbox itself. Power enters through the input shaft. A gear on it constantly turns the countershaft below, which carries a whole row of gears of different sizes. [music] Each of those gears meshes with a partner on the output shaft, which leads towards the wheels. [music] But here's the surprise. The partner gears are not fixed to the output shaft. They spin freely around it all the time. That's what neutral means. The engine runs, the gears spin, but the output shaft and the car stay [music] still. To choose a gear, a sliding collar called a synchronizer locks one of those gears to the output shaft. Just before it locks, it gently matches their speeds, so the teeth slide together without grinding. [music] In first gear, a small countershaft gear drives the largest gear on the output shaft. The wheels turn almost four times slower than the engine, but with almost four times the force, perfect for pulling away. Second gear, then third. The gear pairs become more equal in size, trading some of that force for more speed. [music] In fourth gear, the synchronizer locks the input and output shafts directly together, so the output spins exactly as fast as the engine. And reverse, an extra little gear called the idler slides in between. That one extra gear flips the direction of rotation and the car rolls backwards. Now, let's put it all together. As the car speeds up, the engine revs climb in each gear. The driver shifts up, the revs drop, and the car keeps accelerating. The gearbox keeps the engine in its comfortable range from a standing start all the way to highway speed. [music] Automatic gearboxes do the same job, but they use clever planetary gears and computers to change gear for you. That's a story for another episode. [music] So, the next time a car pulls away smoothly, picture the clutch gently gripping and the gears quietly trading speed for strength. Next time, how that power finally reaches the wheels and why your wheels must turn at different speeds in every corner. Subscribe so you don't miss it. >> [music]",
+  "video_id": "rErMxOpI7wE",
+  "vtt_file": "rErMxOpI7wE.en.vtt"
+}

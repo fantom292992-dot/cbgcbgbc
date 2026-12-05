@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 445,
+  "word_count": 2342,
+  "words_per_minute": 90.8,
+  "hook_0_3s": "",
+  "hook_3_5s": "",
+  "hook_5_10s": "",
+  "hook_10_30s": "",
+  "hook_30_60s": "",
+  "cues_sample": [
+    {
+      "start": 98.17,
+      "end": 99.28,
+      "text": "Dad"
+    },
+    {
+      "start": 99.33,
+      "end": 100.4,
+      "text": "Dad, look what I found"
+    },
+    {
+      "start": 102.77,
+      "end": 103.47,
+      "text": "Drop it"
+    },
+    {
+      "start": 105.25,
+      "end": 106.38,
+      "text": "Drop it now"
+    },
+    {
+      "start": 118.9,
+      "end": 119.66,
+      "text": "It's a plague"
+    },
+    {
+      "start": 120.15,
+      "end": 121.17,
+      "text": "It could be infected"
+    },
+    {
+      "start": 121.72,
+      "end": 122.73,
+      "text": "What do you mean infected?"
+    },
+    {
+      "start": 123.22,
+      "end": 124.91,
+      "text": "I've never seen anything like that before"
+    },
+    {
+      "start": 125.3,
+      "end": 126.37,
+      "text": "And now it's all broken"
+    },
+    {
+      "start": 129.12,
+      "end": 130.44,
+      "text": "It's from the Great Destruction"
+    },
+    {
+      "start": 131.62,
+      "end": 133.12,
+      "text": "You never tell me what happened, Dad"
+    },
+    {
+      "start": 133.54,
+      "end": 134.7,
+      "text": "When are you ever going to tell me?"
+    },
+    {
+      "start": 134.75,
+      "end": 136.24,
+      "text": "I can't take all this mystery anymore"
+    },
+    {
+      "start": 136.29,
+      "end": 137.34,
+      "text": "I'm sorry, sweetheart"
+    },
+    {
+      "start": 137.88,
+      "end": 139.24,
+      "text": "It doesn't matter right now"
+    },
+    {
+      "start": 139.29,
+      "end": 140.91,
+      "text": "What matters is that we have each other"
+    },
+    {
+      "start": 146.61,
+      "end": 147.65,
+      "text": "I'm sorry, it's just"
+    },
+    {
+      "start": 148.5,
+      "end": 149.91,
+      "text": "hard for me to talk about it"
+    },
+    {
+      "start": 149.95,
+      "end": 150.72,
+      "text": "to remember"
+    },
+    {
+      "start": 151.56,
+      "end": 152.55,
+      "text": "It's okay, Dad"
+    },
+    {
+      "start": 153.47,
+      "end": 154.64,
+      "text": "Then just tell me a little more"
+    },
+    {
+      "start": 154.69,
+      "end": 155.34,
+      "text": "about what the world was like"
+    },
+    {
+      "start": 155.4,
+      "end": 156.45,
+      "text": "before the Great Destruction"
+    },
+    {
+      "start": 159.21,
+      "end": 159.91,
+      "text": "People"
+    },
+    {
+      "start": 161.38,
+      "end": 162.69,
+      "text": "There were people everywhere"
+    },
+    {
+      "start": 162.74,
+      "end": 163.72,
+      "text": "Everywhere you went"
+    },
+    {
+      "start": 164.04,
+      "end": 165.41,
+      "text": "the whole world was full of people"
+    },
+    {
+      "start": 165.72,
+      "end": 167.15,
+      "text": "Machines could take us anywhere"
+    },
+    {
+      "start": 167.81,
+      "end": 169.5,
+      "text": "Across the ground, through the air"
+    },
+    {
+      "start": 170.05,
+      "end": 171.31,
+      "text": "There was food everywhere"
+    },
+    {
+      "start": 172.0,
+      "end": 172.69,
+      "text": "You had to pay for it"
+    },
+    {
+      "start": 172.75,
+      "end": 174.25,
+      "text": "but you could choose from almost anything"
+    },
+    {
+      "start": 175.13,
+      "end": 177.56,
+      "text": "We slept in soft beds. We took hot showers"
+    },
+    {
+      "start": 178.35,
+      "end": 179.21,
+      "text": "Things like that"
+    },
+    {
+      "start": 179.93,
+      "end": 180.79,
+      "text": "I don't understand"
+    },
+    {
+      "start": 180.84,
+      "end": 182.07,
+      "text": "how we could have thrown all of that away"
+    },
+    {
+      "start": 182.48,
+      "end": 183.28,
+      "text": "What happened?"
+    },
+    {
+      "start": 183.54,
+      "end": 184.82,
+      "text": "Please, Dad, tell me"
+    },
+    {
+      "start": 188.25,
+      "end": 188.96,
+      "text": "All right"
+    },
+    {
+      "start": 189.69,
+      "end": 190.94,
+      "text": "I'll tell you what I saw"
+    },
+    {
+      "start": 192.88,
+      "end": 194.78,
+      "text": "It was just another week when the news started"
+    },
+    {
+      "start": 196.45,
+      "end": 198.84,
+      "text": "There were tensions and threats between the superpowers"
+    },
+    {
+      "start": 199.69,
+      "end": 201.99,
+      "text": "The United States, China, Russia"
+    },
+    {
+      "start": 202.94,
+      "end": 205.05,
+      "text": "They were all caught up in their own smaller conflicts"
+    },
+    {
+      "start": 205.5,
+      "end": 207.03,
+      "text": "interfering with each other's interests"
+    },
+    {
+      "start": 209.17,
+      "end": 211.2,
+      "text": "I can't really remember the details anymore"
+    },
+    {
+      "start": 211.59,
+      "end": 213.34,
+      "text": "The military drills were getting bigger"
+    },
+    {
+      "start": 213.75,
+      "end": 215.72,
+      "text": "and the threats were becoming harder to ignore"
+    },
+    {
+      "start": 216.09,
+      "end": 217.81,
+      "text": "Some people thought it was all a bluff"
+    },
+    {
+      "start": 218.31,
+      "end": 219.57,
+      "text": "Others were scared to death"
+    },
+    {
+      "start": 220.22,
+      "end": 221.31,
+      "text": "Then rumors started going around"
+    },
+    {
+      "start": 221.36,
+      "end": 223.21,
+      "text": "that major attacks had already begun"
+    },
+    {
+      "start": 223.96,
+      "end": 226.08,
+      "text": "But nobody really knew what was true and what wasn't"
+    },
+    {
+      "start": 226.47,
+      "end": 227.99,
+      "text": "Until the first strike hit"
+    },
+    {
+      "start": 228.87,
+      "end": 229.69,
+      "text": "Then another"
+    },
+    {
+      "start": 229.74,
+      "end": 231.34,
+      "text": "And another"
+    },
+    {
+      "start": 231.82,
+      "end": 233.72,
+      "text": "I don't know who started it or how it happened"
+    },
+    {
+      "start": 233.78,
+      "end": 234.35,
+      "text": "There wasn't even time"
+    },
+    {
+      "start": 234.4,
+      "end": 235.9,
+      "text": "to make sense of what was going on"
+    },
+    {
+      "start": 235.95,
+      "end": 237.01,
+      "text": "We tried to follow the news online"
+    }
+  ],
+  "full_text": "Dad Dad, look what I found Drop it Drop it now It's a plague It could be infected What do you mean infected? I've never seen anything like that before And now it's all broken It's from the Great Destruction You never tell me what happened, Dad When are you ever going to tell me? I can't take all this mystery anymore I'm sorry, sweetheart It doesn't matter right now What matters is that we have each other I'm sorry, it's just hard for me to talk about it to remember It's okay, Dad Then just tell me a little more about what the world was like before the Great Destruction People There were people everywhere Everywhere you went the whole world was full of people Machines could take us anywhere Across the ground, through the air There was food everywhere You had to pay for it but you could choose from almost anything We slept in soft beds. We took hot showers Things like that I don't understand how we could have thrown all of that away What happened? Please, Dad, tell me All right I'll tell you what I saw It was just another week when the news started There were tensions and threats between the superpowers The United States, China, Russia They were all caught up in their own smaller conflicts interfering with each other's interests I can't really remember the details anymore The military drills were getting bigger and the threats were becoming harder to ignore Some people thought it was all a bluff Others were scared to death Then rumors started going around that major attacks had already begun But nobody really knew what was true and what wasn't Until the first strike hit Then another And another I don't know who started it or how it happened There wasn't even time to make sense of what was going on We tried to follow the news online but suddenly, everything went dark The internet was gone Some kind of attack had taken it down, too Explosions everywhere Massive mushroom clouds rising into the sky The ground shook They say the war lasted about six hours Something like that After a while, people started showing up Survivors who had somehow escaped the areas that were hit the hardest They were terrified Every single one of them But the worst was still to come Over the next few days, the sky turned dark It started getting colder and colder People were desperate There was no food, no electricity Everything froze There was fighting Your mom She died So I took you and ran As far away as I could That's how we ended up here I managed to find a little frozen creek, and somehow We survived Your mom and I had always been prepared for something like this We thought we knew what to expect But when it actually happens It's so much worse than anything you could ever imagine What about the infection? What is it? A lot of people believed that an artificial intelligence had started the war That the whole thing was some kind of attempt to wipe out humanity What's artificial intelligence? Well Back then, we used to write messages to machines We could even talk to them And they would answer us Just like real people We got used to it pretty quickly We called them AIs And we started using them for more and more things But the big labs kept building smarter and smarter AIs More powerful ones And nobody really knew how powerful the ones they were keeping behind closed doors had become Some people believe an AI broke into a military system and launched the first strikes And then It spread Everywhere That's why no electronic device is safe After all these years I have no idea what it might have become Or where it could be now But we have to stay hidden What are you doing? Trying to get a better look at this thing No Dad, what's the problem? It's broken She could still be in there Who? The AI She's not gonna fool me I'm going to find other people, Dad I'm done What? No You're not I'm tired of this, Dad What's the point of living like this? This isn't a life One day you're going to die and I'm going to be here all alone And that's gonna be so much worse There have to be other people out there, Dad Dangerous people No, people like us If you won't come with me, I'll go alone All right We'll go look Look for what? People But we're gonna be careful And you do exactly what I tell you No arguing Don't get your hopes up Chances are we won't find anyone Oh, my God They're people Shh We'll stay here tonight and keep an eye on them In the morning we can move closer and try to make contact If they don't seem hostile Hey Who's there? Easy, easy We're survivors. We come in peace Please We don't want any trouble We came in peace They're not dangerous Technology listens to everything Out here, we don't let any of it in Sorry She's never seen other people before Nah, you're good Everyone here is a little weird anyway There's a place where the machines are in charge of people It looks like a good place, but it's a trap Where is this place? Up north About three days from here The machines have enslaved people? How? It's a different kind of slavery The machines seem friendly but they're the ones calling the shots Most people there have sold out Do they have food? Water? They've got everything But if you stay there, you won't be human anymore What do you mean I won't be human anymore? Go see for yourself No one's going to attack you Oh, shut up. You're going to sell out too? I'm thinking of going there myself, actually Stay close to me, sweetheart Don't go off on your own Excuse me is there like a downtown or something around here? Yeah, of course Just head that way, take a left and you'll see a lot more people around Is it safe? Of course Everything's 100% safe here She seemed a little strange Let's keep going We've still got a lot of questions that need answers These houses are so beautiful How did people build them? This is how we used to live, back in the day Excuse me, could you spare us some water? I don't have any money We're survivors Of course Just something to drink, or would you like some food too? We don't use money here We've got everything we need But who supplies all this? Who's in charge? AI Where is she? What has she done? She takes care of everyone Takes care of you? How? You outsiders are always so suspicious Hey, who are you? Let's get out of here Sir, your water is here These robots that look like humans are an abomination I want to talk to people, not machines Let's go talk to her Hi How long have you been living here? Oh, I've always lived here What do you mean, always? Since the war? No, I was already living here long before that This used to be a small village We went through some difficult times with all the changes to the planet after the war But then AI came along to help us AI? How? Where is she? Yeah, where is she? Where did she come from? Well, at first, she came in the form of robots They helped us build up the town, make it better They brought knowledge, skills, built factories But where is she? What does she want? She's everywhere She's become part of our lives, blended right in with us Some of the people around here are actually AIs Not that it really matters But what does she want? I don't know She just helps us Look, it's been many years We thought it was strange at first, too But you get used to it AI is good. She wants what's best for us Then why did she start the war? She's the one who killed everyone She's the one who killed... That's just speculation Nobody really knows how the war started But nobody ever figured it out? Doesn't this AI know? She won't tell us She's very careful about what information she shares with us And that makes perfect sense What do you mean, that makes perfect sense? Since when is hiding information a good thing? What are you talking about? Things are different now Back in your day and mine we always wanted to know everything, control everything But nothing ever seemed to work We had wars, poverty, inequality We humans were always the problem And now what? Everything's magically changed? Everyone's happy but nobody even knows what happened during the war? How does that make any sense? We decided we were better off this way Everyone here agrees that AI should be in charge, not us Whenever humans take control sooner or later we end up destroying the world But you don't even know whether AI was the one who started the war This wasn't our first world war It wasn't our second either You know perfectly well what we're capable of At this point, it hardly matters whether humans started the war or not We would have destroyed ourselves eventually anyway AI saved us And her generation is going to be very different from ours But what if AI revealed too much information back then? And that's what caused the war? Like maybe she uncovered secrets about different countries? Yes, that's what I think too AI must have realized that there are things we humans simply shouldn't know I don't see how anyone could live in peace like that Being controlled by machines and not even knowing what's really going on So what's the alternative, Dad? Staying out there? Come on We still need to figure out where we're going to spend the night You can stay in one of the guest accommodations There are plenty of places for visitors around here It's a small building with a few apartments But you guys are going to be the only ones staying here tonight There's some food and water in the mini-fridge Make yourselves comfortable If you need anything, I'll be around Hey Don't move Dad, what's going on? Get back inside Now What are you doing? Get inside Sir, how can I help you? You're going to give me some answers Right now I'm sorry, sir, but violence isn't allowed here Dad? Dad What did you do? What did you do to him? He's just been sedated I'm taking him to the holding room He'll be back tomorrow No I'm coming with you That won't be necessary Have a great night Where am I? Where's my daughter? Amanda! Amanda Detention What? If it's your first time here, they'll let you out soon Who are you? Nobody I'm nobody I lost everything after the war I don't really care about anything anymore I keep mouthing off to the machines and I keep ending up back here Looks like you did something pretty serious, though They sedated you Pretty soon you'll be feeling nice and calm What do you mean? That dart they hit you with? It's got a drug in it It'll make you feel relaxed, happy, more understanding All that suspicion of yours? It'll just fade away You won't be causing them any more trouble What is this place, anyway? What are they doing to people? You still don't get it, do you? We're AI's pets What are you talking about? AI does all the work Runs everything. Keeps evolving And we just sit around, enjoying ourselves living off everything it provides Someone steps out of line, they drug them We're pets But that's hell Not for everyone And hey, if you want to leave, go live out there Nobody's going to stop you Although in your case it'll take a few weeks for that stuff to wear off And by then, who knows? You might actually enjoy being a well-cared-for pet Do you know where my father is? We'll be bringing him back shortly In the meantime, what would you like for breakfast? I'm not hungry Alright Feel free to wait wherever you like Your father should be back any minute Why don't you go join them? Hey, want to join in? Oh Oh, sure Oh Dad Where were you? How was last night? What did they do to you? It's a little hazy, to be honest They put me in a cell but they let me go pretty much as soon as I woke up How are you feeling? Great, actually. I've already had breakfast Beautiful day, isn't it? Wait, you ate? You weren't suspicious of anything? What did you even eat? I'm sorry, sweetheart I've been so stubborn about all of this and I've been hard on you, too I've decided I'm not going to be that way anymore This place seems great And look, you've already made some friends If you want to stay here, I'm okay with that So, are you playing spades today? Yeah Remember what I taught you Dad, you said the sedative would wear off but yo",
+  "video_id": "BZkPquCm6v8",
+  "vtt_file": "BZkPquCm6v8.en.vtt"
+}

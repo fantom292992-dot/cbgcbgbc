@@ -1,0 +1,79 @@
+{
+  "channel_id": "UCL50aoGaLXw36DgYTsglCNw",
+  "channel_name": "Capitalore",
+  "channel_url": "https://www.youtube.com/channel/UCL50aoGaLXw36DgYTsglCNw",
+  "channel_handle": "@capitalore-f9u",
+  "primary_niche": "business-finance-breakdowns",
+  "niches_seen": [
+    "business-finance-breakdowns"
+  ],
+  "subscriber_count": 12,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 6,
+  "videos_tab_count": 6,
+  "shorts_tab_count": 0,
+  "median_views": 91.0,
+  "mean_views": 152.2,
+  "max_views": 476,
+  "min_views": 11,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 476,
+  "best_views_to_subs": 39.667,
+  "recent_videos": [
+    {
+      "video_id": "vywdueJr2kg",
+      "title": "The Fall of Jensen Huang: How Nvidia’s Founder Lost His Job",
+      "url": "https://www.youtube.com/watch?v=vywdueJr2kg",
+      "view_count": 11,
+      "duration_sec": 901,
+      "tab": "videos"
+    },
+    {
+      "video_id": "hkXisX8zYc4",
+      "title": "Why Nvidia Depends So Much on Jensen Huang ⚠️",
+      "url": "https://www.youtube.com/watch?v=hkXisX8zYc4",
+      "view_count": 51,
+      "duration_sec": 1008,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_kqGAilDaUE",
+      "title": "Stablecoins Are Becoming Banks. Here's the Catch 🏦",
+      "url": "https://www.youtube.com/watch?v=_kqGAilDaUE",
+      "view_count": 204,
+      "duration_sec": 871,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nC04eQTwBnU",
+      "title": "How Revolut Became a $115 Billion Company 💳",
+      "url": "https://www.youtube.com/watch?v=nC04eQTwBnU",
+      "view_count": 476,
+      "duration_sec": 882,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FEUgOzIYzkk",
+      "title": "$1.7 TRILLION Wiped Out! Is the AI Bubble Finally Bursting?",
+      "url": "https://www.youtube.com/watch?v=FEUgOzIYzkk",
+      "view_count": 40,
+      "duration_sec": 734,
+      "tab": "videos"
+    },
+    {
+      "video_id": "s16NZu5Wu0Q",
+      "title": "The $6.3 BILLION Crypto Heist",
+      "url": "https://www.youtube.com/watch?v=s16NZu5Wu0Q",
+      "view_count": 131,
+      "duration_sec": 720,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:31:27Z",
+  "data_source": "youtube_public_ytdlp"
+}

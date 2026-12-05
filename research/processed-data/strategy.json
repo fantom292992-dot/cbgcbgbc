@@ -1,0 +1,319 @@
+{
+  "executive_verdict": {
+    "A_best_overall": {
+      "niche_slug": "extreme-survival-scenarios",
+      "title": "3D / Stylized 'What-If & Extreme Survival' Simulations (Hybrid Long-Form Core + Linked Shorts)",
+      "why_it_won": "Ranks #1 Overall (8.96/10), #1 Fastest Potential YPP, #1 Difficulty/Opportunity Balance, and #1 in verified small-channel (<50k) repeatability (14 independent repeatable small channels and 16 unique small-channel 30d breakouts), paired with vidIQ Keyword Score 70 (HIGH) and Low competition. Crucially, visual storyboard inspection proved winners do NOT use expensive Hollywood CGI—Mr. Extinct (1,670 subs, 32k median) uses clean 2D vector cutouts + data bars, Extinction Shift (815 subs, 42k median) uses a single low-poly Blender stickman, and Elsewhere chronicles (3,300 subs, 655k views) uses one rigged humanoid on one island.",
+      "supporting_channels": [
+        {
+          "name": "Mr. Extinct",
+          "subs": 1670,
+          "median_views": 32000,
+          "url": "https://www.youtube.com/channel/UC2MaaIjaRPRzTo1U8YzIqeQ"
+        },
+        {
+          "name": "What1fy",
+          "subs": 4660,
+          "median_views": 51500,
+          "url": "https://www.youtube.com/channel/UCGOm49IO4nPkOmBhNPm84IA"
+        },
+        {
+          "name": "Extinction Shift",
+          "subs": 815,
+          "median_views": 42000,
+          "url": "https://www.youtube.com/channel/UCYoRZsfVuxC-imA1wBN7b7w"
+        },
+        {
+          "name": "Elsewhere chronicles",
+          "subs": 3300,
+          "median_views": 2600,
+          "url": "https://www.youtube.com/channel/UCTbHIVABoFbZGGvBm7I3gxg"
+        }
+      ],
+      "supporting_videos": [
+        {
+          "title": "Would A Sperm Whale Survive Every Prehistoric Ocean?",
+          "views": 654504,
+          "url": "https://www.youtube.com/watch?v=4s4P9alhh0E"
+        },
+        {
+          "title": "Scientists Left Claude Alone on a Simulated Island for 30 Hours",
+          "views": 655099,
+          "url": "https://www.youtube.com/watch?v=Jql5lhC3Z1Q"
+        },
+        {
+          "title": "What If Everything Your Mom Said Came True?",
+          "views": 634984,
+          "url": "https://www.youtube.com/watch?v=pFy4sonPXJ4"
+        },
+        {
+          "title": "Dinosaur Outbreak: 30 Days Trapped On The 30th Floor",
+          "views": 33165,
+          "url": "https://www.youtube.com/watch?v=XOfYDK2Zefc"
+        }
+      ],
+      "production_strategy": "Build one reusable modular Blender + Remotion survival kit (1 rigged low-poly protagonist + 3 environments: Deep Ocean, Urban High-Rise, Isolated Island + Remotion HUD survival meters: Oxygen/Calories/Day Counter). Narrate in your own English voice at 165-171 WPM. Publish 2 Long-Form videos/week (8-12 min) plus 2 derivative Shorts linked directly to the parent long-form episode.",
+      "new_creator_accessibility": "Zero existing audience required; curiosity-gap survival premises earn Browse/Home feed testing regardless of 0 subscribers, and stylized low-poly/2D cutaways fit cleanly inside 11 hrs/video (~2 videos/week within 21-28 hrs) at ~$8/video.",
+      "failure_modes": [
+        "Over-scoping Blender CGI beyond 3-4h/day causing burnout",
+        "Publishing weak/generic premises without an immediate 0-10s visual crisis hook",
+        "Over-relying on Shorts without driving viewers to 8+ min long-form episodes"
+      ]
+    },
+    "B_fastest_monetization": {
+      "niche_slug": "extreme-survival-scenarios",
+      "title": "Narrative 3D Survival & Prehistoric 'What-If' Long-Form (Accelerated by 1-2 Linked Shorts/Week)",
+      "why_it_won": "Beats pure Shorts on real monetization speed: hitting 4,000 long-form watch hours requires ~50,000 total watch-page views at a 4.8-min AVD (achievable in ~3-5 months at realistic 14k median views/video), whereas Shorts requires 10,000,000 views in 90 days for Tier 2 ad sharing. Combining narrative Long-Form with prehistoric survival crossovers (Mr. Extinct / Extinction Shift) maximizes both watch hours per view and small-channel breakout odds.",
+      "supporting_channels": [
+        {
+          "name": "Extinction Shift",
+          "subs": 815,
+          "median_views": 42000,
+          "url": "https://www.youtube.com/channel/UCYoRZsfVuxC-imA1wBN7b7w"
+        },
+        {
+          "name": "Era Swap",
+          "subs": 3800,
+          "median_views": 113000,
+          "url": "https://www.youtube.com/channel/UCn2abhriupGV_xLn-TVwfGA"
+        },
+        {
+          "name": "Mr. Extinct",
+          "subs": 1670,
+          "median_views": 32000,
+          "url": "https://www.youtube.com/channel/UC2MaaIjaRPRzTo1U8YzIqeQ"
+        }
+      ],
+      "supporting_videos": [
+        {
+          "title": "How Long Would the Scariest Dinosaurs Survive in Today's World?",
+          "views": 112681,
+          "url": "https://www.youtube.com/watch?v=2xFb_42YZYI"
+        },
+        {
+          "title": "Would A Sperm Whale Survive Every Prehistoric Ocean?",
+          "views": 654504,
+          "url": "https://www.youtube.com/watch?v=4s4P9alhh0E"
+        }
+      ],
+      "production_strategy": "Target 8-12 minute narrated 'Pass/Fail Survival' gauntlets (6-8 escalating eras/stages per video) where a single Blender/2D asset set powers rapid 10-hour turnarounds, plus 1-2 vertical 35s teaser Shorts pointing via Related Video to the full episode.",
+      "new_creator_accessibility": "High watch-hour density per view + proven sub-5k channel medians (32k-113k views).",
+      "failure_modes": [
+        "Dropping narration and turning into silent comparison videos (triggers Inauthentic Content rejection at YPP review)",
+        "Poor thumbnail contrast at mobile sizes"
+      ]
+    },
+    "C_best_long_term_business": {
+      "niche_slug": "3d-engineering-explainers",
+      "title": "3D Engineering & 'How It Works' Explainers (Long-Term IP & Sponsorship Asset)",
+      "why_it_won": "Ranked #1 in Long-Term Advertising Revenue potential across all 23 niches: 9.4/10 Monetization Safety (100% original Blender/Three.js IP), highest vidIQ Keyword Score (72 HIGH, Very high search volume), evergreen 5+ year search tail, and estimated $7.50-$16.50 Tier-1 Long-Form RPM plus high-ticket engineering/software sponsorship potential. Exploded Works (22,500 subs, 40k median, 13 hits >=20k) hit 8.1K VPH / 18.1x outlier on 'How WiFi Actually Works'.",
+      "supporting_channels": [
+        {
+          "name": "Exploded Works",
+          "subs": 22500,
+          "median_views": 40000,
+          "url": "https://www.youtube.com/channel/UCbtcMFuRIpCfgLI9rHwRCXw"
+        },
+        {
+          "name": "Pile To Palace",
+          "subs": 26400,
+          "median_views": 666000,
+          "url": "https://www.youtube.com/channel/UCTq1rPqYWBgaOnLJ0EUddeA"
+        },
+        {
+          "name": "Guitar Assembly",
+          "subs": 2450,
+          "median_views": 30000,
+          "url": "https://www.youtube.com/channel/UCdWR7mvOT8lIXE2Pn1lnz4w"
+        }
+      ],
+      "supporting_videos": [
+        {
+          "title": "How Electricity Actually Works (3D Animation)",
+          "views": 387906,
+          "url": "https://www.youtube.com/watch?v=dV5WhAYSmkQ"
+        },
+        {
+          "title": "How Computers Actually Work (3D Animation)",
+          "views": 175315,
+          "url": "https://www.youtube.com/watch?v=6WHizJ8CSPY"
+        },
+        {
+          "title": "How a Toilet Becomes a Secret Elevator",
+          "views": 1028382,
+          "url": "https://www.youtube.com/shorts/v08WTP6N0Fk"
+        }
+      ],
+      "production_strategy": "Use Exploded Works' stylized matte Blender shader aesthetic (not photorealistic raytracing) paired with Three.js particle/electron flows and Remotion callout pills. Start with tighter 8-10 min single-mechanism explainers before expanding to 25-30 min deep dives once templates are built, OR pivot your validated Survival channel toward engineering cutaways in Month 4-6.",
+      "new_creator_accessibility": "Higher modeling ramp (~15 hrs/video initially), so slower upload cadence (1 video every 5 days), making it ideal as a Month 4+ flagship evolution or dedicated long-term moat once workflow speed improves.",
+      "failure_modes": [
+        "Slow initial upload velocity during YPP climb if episodes take >20 hrs each",
+        "Overly academic titles instead of curiosity-driven 'How X Actually Works' hooks"
+      ]
+    },
+    "D_best_alternative": {
+      "niche_slug": "monte-carlo-simulations",
+      "title": "Narrated Computational & Physics Simulations ('We Simulated X 1,000 Times' via Three.js/Blender)",
+      "why_it_won": "Ranked #4 in Difficulty/Opportunity Balance, #1 in Competition Ease (9.8/10, Low vidIQ competition, highest 7-day search turnover 3/14), and #1 in Production Feasibility (8.8/10 — only ~7.25 hrs/video, 3 videos/week possible!). Uniquely leverages this creator's Three.js + Blender + Remotion coding edge.",
+      "supporting_channels": [
+        {
+          "name": "Visual Mathematics Lab",
+          "subs": 896,
+          "median_views": 26000,
+          "url": "https://www.youtube.com/channel/UCtZchqYOJCjt4BEEm-mT0-Q"
+        },
+        {
+          "name": "PADLOX",
+          "subs": 2840,
+          "median_views": 11000,
+          "url": "https://www.youtube.com/channel/UCd76Dn8uJH8jq9xzhB9QbJA"
+        },
+        {
+          "name": "Toggle Lab",
+          "subs": 335,
+          "median_views": 420,
+          "url": "https://www.youtube.com/channel/UCVppnYxQtoO8YkJrJQJ1vPQ"
+        }
+      ],
+      "supporting_videos": [
+        {
+          "title": "We Sailed Titanic 1,000 Times. Only 12 Sank.",
+          "views": 84210,
+          "url": "https://www.youtube.com/watch?v=OaKgVOzJ1bY"
+        },
+        {
+          "title": "How Close Can Circles Get to Math Symbols?",
+          "views": 201781,
+          "url": "https://www.youtube.com/watch?v=ruBSEIQm_lM"
+        },
+        {
+          "title": "Verity's Most Satisfying Physics Simulations",
+          "views": 180844,
+          "url": "https://www.youtube.com/watch?v=663TEoNnO-Q"
+        }
+      ],
+      "production_strategy": "Write Three.js / Python / Blender physics runners outputting deterministic scenarios, wrap in Remotion live probability/counter HUDs, and ALWAYS narrate at 160-170 WPM (Toggle Lab style, NOT silent PADLOX loops) to guarantee 100% YPP Inauthentic-Content safety.",
+      "new_creator_accessibility": "Fastest per-video turnaround (7.25 hrs) and $0-$3 cost; high Before->After split thumbnail CTR potential.",
+      "failure_modes": [
+        "Silent/un-narrated loops getting rejected for Inauthentic Content",
+        "Repeating identical ball-bounce templates instead of varied real-world simulations"
+      ]
+    }
+  },
+  "single_vs_multi_channel_verdict": {
+    "verdict": "START WITH ONE CHANNEL ONLY (Single-Channel Focus for Months 1-3)",
+    "reasoning": "With 3-4 hours/day (21-28 hours/week), running 2+ channels from zero divides asset-library compounding, delays YPP watch-hour accumulation across two separate 4,000-hour counters, and doubles thumbnail/title iteration overhead before product-market fit is proven. Only consider spinning up a second channel (e.g., an automated Three.js Simulation Shorts/LF spin-off or 3D Engineering channel) AFTER Channel #1 clears YPP Tier 2 (1,000 subs + 4,000 watch hrs) and achieves a repeatable <10-hour production pipeline."
+  },
+  "controlled_testing_strategy": {
+    "test_batch_size": "8 Long-Form Videos + 6 Linked Shorts over Days 1-30",
+    "primary_kpis": [
+      "Impressions Click-Through Rate (CTR) >= 5.5% in first 48h (target >= 7%)",
+      "Average Percentage Viewed (APV) >= 42% on 8-12 min episodes (retention >= 65% at 0:30 mark)",
+      "Browse/Suggested impressions share growing past 50% by Video #6",
+      "Median views reaching >= 3,000-5,000+ within 14 days on at least 2 of first 8 uploads"
+    ],
+    "decision_gates": {
+      "continue_and_double_down": "At least 2 of first 8 videos exceed 10,000 views OR overall channel CTR >= 6% and 0:30 retention >= 65%.",
+      "pivot_packaging_only": "0:30 retention >= 65% and APV >= 45%, but CTR < 4.5% -> keep niche, overhaul thumbnail/title curiosity contrast (shift closer to Mr. Extinct charcoal/red or Elsewhere chronicles minimalist diorama).",
+      "pivot_subniche": "After 8 videos (with >= 2 thumbnail tests each), median views < 800 AND 0:30 retention < 50% -> pivot directly into Alternative D (Narrated Three.js/Blender 1,000-Times Simulations) or Prehistoric-focused survival using the exact same Blender/Remotion stack."
+    }
+  },
+  "thirty_day_launch_plan": {
+    "channel_positioning": "High-curiosity, 100% original 3D/stylized simulation & survival science channel answering visceral 'What If / Would It Survive / We Simulated 1,000 Times' questions with crisp telemetry HUDs and fast 165-170 WPM English narration.",
+    "content_pillars": [
+      "Pillar 1 — Extreme Environment & Prehistoric Survival Gauntlets (Mr. Extinct / Extinction Shift model)",
+      "Pillar 2 — Quantitative 'We Simulated X 1,000 Times' 3D Scenarios (Toggle Lab / Mapocalypse model)",
+      "Pillar 3 — Everyday-to-Extreme Physics & Engineering Stress Tests (bridge to high-RPM Engineering audience)"
+    ],
+    "first_video_concepts": [
+      {
+        "num": 1,
+        "pillar": "Pillar 1",
+        "title": "Could a Great White Survive Every Prehistoric Ocean?",
+        "format": "Long-Form (10 min)",
+        "visual_hook": "2D/3D scale cutaway + glowing oxygen/food meters + high-contrast monochrome/red thumbnail ('Still King?')"
+      },
+      {
+        "num": 2,
+        "pillar": "Pillar 2",
+        "title": "We Simulated the Titanic 1,000 Times With Modern Safety Gear",
+        "format": "Long-Form (9 min)",
+        "visual_hook": "Three.js iceberg impact simulation + live survival counter HUD + Before/After split thumbnail ('12% -> 94%')"
+      },
+      {
+        "num": 3,
+        "pillar": "Pillar 1",
+        "title": "30 Days Trapped on the 50th Floor During a Megafauna Outbreak",
+        "format": "Long-Form (10 min)",
+        "visual_hook": "Low-poly capsule protagonist looking out high-rise window + Day/Calorie HUD"
+      },
+      {
+        "num": 4,
+        "pillar": "Pillar 3",
+        "title": "What Actually Happens If You Drop an Anchor in the Mariana Trench?",
+        "format": "Long-Form (9 min)",
+        "visual_hook": "Blender 3D ocean depth scale descent + real pressure gauge (PSI) + Remotion telemetry"
+      },
+      {
+        "num": 5,
+        "pillar": "Pillar 2",
+        "title": "We Left 10 AI Agents in a 3D Survival City With Zero Rules",
+        "format": "Long-Form (11 min)",
+        "visual_hook": "Elsewhere chronicles-inspired minimalist dark island/city + behavior log cards ('NO ORDERS')"
+      },
+      {
+        "num": 6,
+        "pillar": "Pillar 1",
+        "title": "How Long Would You Last in Every Planet's Storm?",
+        "format": "Long-Form (9 min)",
+        "visual_hook": "Low-poly astronaut + wind-speed/temperature HUD gauges"
+      },
+      {
+        "num": 7,
+        "pillar": "Pillar 3",
+        "title": "How a Nuclear Submarine Survives 90 Days Underwater (3D Cutaway)",
+        "format": "Long-Form (11 min)",
+        "visual_hook": "Exploded Works-style stylized cutaway testing high-RPM engineering crossover"
+      },
+      {
+        "num": 8,
+        "pillar": "Pillar 2",
+        "title": "We Simulated 100 Years of Earth Without Friction in 3D",
+        "format": "Long-Form (9 min)",
+        "visual_hook": "Blender physics chaos + day-by-day Remotion timeline"
+      }
+    ],
+    "publishing_schedule": [
+      {
+        "week": "Week 1 (Days 1-7)",
+        "focus": "Setup & Asset Kit + Launch #1-#2",
+        "deliverables": "Assemble Blender low-poly protagonist/biomes + Remotion HUD components + audio mic chain (Days 1-3); publish Long-Form #1 (Day 5) + Linked Short #1 (Day 6); begin #2."
+      },
+      {
+        "week": "Week 2 (Days 8-14)",
+        "focus": "Cadence Lock (#2-#4)",
+        "deliverables": "Publish Long-Form #2 (Day 8) + Linked Short #2 (Day 9); Long-Form #3 (Day 12) + Linked Short #3 (Day 13). Review first 48h CTR & 0:30 retention."
+      },
+      {
+        "week": "Week 3 (Days 15-21)",
+        "focus": "Format Crossover Testing (#4-#6)",
+        "deliverables": "Publish Long-Form #4 (Day 15), #5 AI-Agent crossover (Day 18), #6 (Day 21) + 2 Linked Shorts. A/B test 2 thumbnail styles per video via YouTube Test & Compare."
+      },
+      {
+        "week": "Week 4 (Days 22-30)",
+        "focus": "Engineering Crossover & Gate Audit (#7-#8)",
+        "deliverables": "Publish Long-Form #7 high-RPM Engineering crossover (Day 25) & #8 (Day 29) + Linked Short. Run Day-30 KPI audit against Decision Gates."
+      }
+    ],
+    "thumbnail_rules": [
+      "Max 2-4 words in bold sans-serif OR zero text if visual scale contrast speaks instantly.",
+      "Pick 1 of 2 proven archetypes: (A) Dark/Minimalist Diorama with glowing focal subject ('NO ORDERS'), or (B) High-Contrast Predator/Scale Split with 1 bright red/yellow focal cue ('Still King?').",
+      "Test legibility at 168x94px (mobile feed size) before exporting."
+    ],
+    "title_rules": [
+      "Stay under 58 characters where possible to prevent mobile truncation.",
+      "Lead with concrete stake or simulation number: 'Would X Survive...', 'We Simulated X 1,000 Times', '30 Days Trapped...'.",
+      "Never repeat the exact words printed inside the thumbnail."
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "channel_id": "UCqzg9KKR1Bra1nznLxcftVw",
+  "channel_name": "Foxsplash 3D",
+  "channel_url": "https://www.youtube.com/channel/UCqzg9KKR1Bra1nznLxcftVw",
+  "channel_handle": "@Foxsplash3D",
+  "primary_niche": "science-physics-simulations",
+  "niches_seen": [
+    "science-physics-simulations"
+  ],
+  "subscriber_count": 45300,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 7,
+  "videos_tab_count": 7,
+  "shorts_tab_count": 0,
+  "median_views": 801000,
+  "mean_views": 1326285.7,
+  "max_views": 3500000,
+  "min_views": 279000,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 7,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 7,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 801324,
+  "best_views_to_subs": 17.689,
+  "recent_videos": [
+    {
+      "video_id": "tP6ncSxs3bU",
+      "title": "Insanely Satisfying 3D Physics Simulations | Showcase",
+      "url": "https://www.youtube.com/watch?v=tP6ncSxs3bU",
+      "view_count": 801000,
+      "duration_sec": 486,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nvgVAIZhLP4",
+      "title": "The Most Oddly Satisfying 3D Physics Simulation",
+      "url": "https://www.youtube.com/watch?v=nvgVAIZhLP4",
+      "view_count": 355000,
+      "duration_sec": 484,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6JR3y4e5wL4",
+      "title": "Extreme 3D Physics Simulations | Satisfying Showcase",
+      "url": "https://www.youtube.com/watch?v=6JR3y4e5wL4",
+      "view_count": 3100000,
+      "duration_sec": 499,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DI7SqYGcJNw",
+      "title": "Super Satisfying 3D Physics Simulations | Showcase",
+      "url": "https://www.youtube.com/watch?v=DI7SqYGcJNw",
+      "view_count": 346000,
+      "duration_sec": 510,
+      "tab": "videos"
+    },
+    {
+      "video_id": "y0O-o4KenAo",
+      "title": "Incredible 3D Physics Simulations | Oddly Satisfying",
+      "url": "https://www.youtube.com/watch?v=y0O-o4KenAo",
+      "view_count": 903000,
+      "duration_sec": 508,
+      "tab": "videos"
+    },
+    {
+      "video_id": "F-Rp6HgGfxI",
+      "title": "The Most Satisfying 3D Physics Simulation Showcase",
+      "url": "https://www.youtube.com/watch?v=F-Rp6HgGfxI",
+      "view_count": 3500000,
+      "duration_sec": 509,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3hp2iImc6bw",
+      "title": "Satisfying 3D Physics Simulation Showcase",
+      "url": "https://www.youtube.com/watch?v=3hp2iImc6bw",
+      "view_count": 279000,
+      "duration_sec": 497,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:49Z",
+  "data_source": "youtube_public_ytdlp"
+}

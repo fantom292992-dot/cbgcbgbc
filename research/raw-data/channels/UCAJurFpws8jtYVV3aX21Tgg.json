@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCAJurFpws8jtYVV3aX21Tgg",
+  "channel_name": "Blackout Docs",
+  "channel_url": "https://www.youtube.com/channel/UCAJurFpws8jtYVV3aX21Tgg",
+  "channel_handle": "@BlackoutDocs",
+  "primary_niche": "history-visual-docs",
+  "niches_seen": [
+    "history-visual-docs"
+  ],
+  "subscriber_count": 107000,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 23,
+  "videos_tab_count": 3,
+  "shorts_tab_count": 20,
+  "median_views": 10000,
+  "mean_views": 12521.7,
+  "max_views": 42000,
+  "min_views": 1000,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 0,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 0,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 12011614,
+  "best_views_to_subs": 112.258,
+  "recent_videos": [
+    {
+      "video_id": "oR2z7HnCEuI",
+      "title": "Why the World’s Biggest Crane Collapsed in Seconds",
+      "url": "https://www.youtube.com/watch?v=oR2z7HnCEuI",
+      "view_count": 2200,
+      "duration_sec": 679,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xcSah28NuFo",
+      "title": "How One Corporate Decision Killed 23 People",
+      "url": "https://www.youtube.com/watch?v=xcSah28NuFo",
+      "view_count": 1200,
+      "duration_sec": 489,
+      "tab": "videos"
+    },
+    {
+      "video_id": "DDk_aIDySWA",
+      "title": "​The Unchecked Ego That Crashed a $100M Bomber",
+      "url": "https://www.youtube.com/watch?v=DDk_aIDySWA",
+      "view_count": 1300,
+      "duration_sec": 549,
+      "tab": "videos"
+    },
+    {
+      "video_id": "OevKoZxC9Lw",
+      "title": "Baby Falcons Scared Of Butterfly #shorts",
+      "url": "https://www.youtube.com/shorts/OevKoZxC9Lw",
+      "view_count": 1600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "s61V6QbseIQ",
+      "title": "Lion Forgot Milk At Store #shorts",
+      "url": "https://www.youtube.com/shorts/s61V6QbseIQ",
+      "view_count": 2500,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "GHaVPccFHSw",
+      "title": "Venom Failed On This Animal #shorts",
+      "url": "https://www.youtube.com/shorts/GHaVPccFHSw",
+      "view_count": 1700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "noR2OtH0fH0",
+      "title": "Dog Crawled Under Car #shorts",
+      "url": "https://www.youtube.com/shorts/noR2OtH0fH0",
+      "view_count": 20000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ZKJ7qh0aDSo",
+      "title": "It Eats Through One Hole #shorts",
+      "url": "https://www.youtube.com/shorts/ZKJ7qh0aDSo",
+      "view_count": 41000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "vpdODNr4ohY",
+      "title": "Not Just A Chunky Cat? #shorts",
+      "url": "https://www.youtube.com/shorts/vpdODNr4ohY",
+      "view_count": 29000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "No8QYeQ6zy0",
+      "title": "A 400-lb Silverback Dad Completely Defeated by Toddler Energy #shorts",
+      "url": "https://www.youtube.com/shorts/No8QYeQ6zy0",
+      "view_count": 1800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "1o2OhQCU-Hw",
+      "title": "Apex Predator Chose Play Over Attack #shorts",
+      "url": "https://www.youtube.com/shorts/1o2OhQCU-Hw",
+      "view_count": 12000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "jLFRtkCHPow",
+      "title": "​What Happens When He Touches It #shorts",
+      "url": "https://www.youtube.com/shorts/jLFRtkCHPow",
+      "view_count": 2600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "-phX7mne3RA",
+      "title": "Never Poke This Weird Thing at the Beach #shorts",
+      "url": "https://www.youtube.com/shorts/-phX7mne3RA",
+      "view_count": 5800,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "By4DDlcRvLk",
+      "title": "How Sea Cucumbers Clean The Seafloor #shorts",
+      "url": "https://www.youtube.com/shorts/By4DDlcRvLk",
+      "view_count": 1000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "viSbhuHrFrc",
+      "title": "White Horse Holds Still Until Safe #shorts",
+      "url": "https://www.youtube.com/shorts/viSbhuHrFrc",
+      "view_count": 13000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "du89eGNe8pM",
+      "title": "Carp Steal Food From Swans' Bills #shorts",
+      "url": "https://www.youtube.com/shorts/du89eGNe8pM",
+      "view_count": 17000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ztAIdHj3imM",
+      "title": "Watch How He Freed Hurting Elephant #shorts",
+      "url": "https://www.youtube.com/shorts/ztAIdHj3imM",
+      "view_count": 22000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "kHoFAxErwIw",
+      "title": "Both Think They Are The Boss #shorts",
+      "url": "https://www.youtube.com/shorts/kHoFAxErwIw",
+      "view_count": 42000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "oA4plDXzbNY",
+      "title": "Trapped In Rushing Water, Puppies Saved! #shorts",
+      "url": "https://www.youtube.com/shorts/oA4plDXzbNY",
+      "view_count": 10000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "f3EME0BfyDM",
+      "title": "Mom Seal Thought Baby Didn't Survive #shorts",
+      "url": "https://www.youtube.com/shorts/f3EME0BfyDM",
+      "view_count": 1300,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:47Z",
+  "data_source": "youtube_public_ytdlp"
+}

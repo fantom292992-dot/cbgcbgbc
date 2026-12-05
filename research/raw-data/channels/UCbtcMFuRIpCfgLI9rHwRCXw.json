@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCbtcMFuRIpCfgLI9rHwRCXw",
+  "channel_name": "Exploded Works",
+  "channel_url": "https://www.youtube.com/channel/UCbtcMFuRIpCfgLI9rHwRCXw",
+  "channel_handle": "@explodedworks",
+  "primary_niche": "3d-engineering-explainers",
+  "niches_seen": [
+    "3d-engineering-explainers"
+  ],
+  "subscriber_count": 22500,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 40000.0,
+  "mean_views": 174285,
+  "max_views": 731000,
+  "min_views": 2500,
+  "outlier_hits_2x_median": 9,
+  "outlier_hits_2x_subs": 9,
+  "strong_hits_20k": 13,
+  "strong_hits_100k": 9,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 3,
+  "best_discovered_views": 387906,
+  "best_views_to_subs": 17.24,
+  "recent_videos": [
+    {
+      "video_id": "u6iVcu-BDBE",
+      "title": "How Fuel Is Actually Made From Crude Oil (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=u6iVcu-BDBE",
+      "view_count": 20000,
+      "duration_sec": 1847,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Lv8aTcYV_MI",
+      "title": "How WiFi Actually Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=Lv8aTcYV_MI",
+      "view_count": 354000,
+      "duration_sec": 1526,
+      "tab": "videos"
+    },
+    {
+      "video_id": "woVAlY5rqoY",
+      "title": "How Cars Are Actually Made (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=woVAlY5rqoY",
+      "view_count": 40000,
+      "duration_sec": 1477,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dV5WhAYSmkQ",
+      "title": "How Electricity Actually Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=dV5WhAYSmkQ",
+      "view_count": 388000,
+      "duration_sec": 1821,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6WHizJ8CSPY",
+      "title": "How Computers Actually Work (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=6WHizJ8CSPY",
+      "view_count": 175000,
+      "duration_sec": 1245,
+      "tab": "videos"
+    },
+    {
+      "video_id": "WE11LXhN7d8",
+      "title": "How Planes Find Their Way (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=WE11LXhN7d8",
+      "view_count": 106000,
+      "duration_sec": 970,
+      "tab": "videos"
+    },
+    {
+      "video_id": "rMnwg7vwxKA",
+      "title": "How the Internet Actually Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=rMnwg7vwxKA",
+      "view_count": 717000,
+      "duration_sec": 1005,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YvDZerYC5LM",
+      "title": "How Money Is Actually Made (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=YvDZerYC5LM",
+      "view_count": 12000,
+      "duration_sec": 748,
+      "tab": "videos"
+    },
+    {
+      "video_id": "cIhJcazZ3u4",
+      "title": "How a Car Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=cIhJcazZ3u4",
+      "view_count": 40000,
+      "duration_sec": 949,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2NxIT7mUIiw",
+      "title": "How a Jet Engine Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=2NxIT7mUIiw",
+      "view_count": 31000,
+      "duration_sec": 719,
+      "tab": "videos"
+    },
+    {
+      "video_id": "EZWg_McCrkI",
+      "title": "How a Transmission Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=EZWg_McCrkI",
+      "view_count": 283000,
+      "duration_sec": 613,
+      "tab": "videos"
+    },
+    {
+      "video_id": "FSbSlaxH2sE",
+      "title": "How the B-2 Spirit Stealth Bomber Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=FSbSlaxH2sE",
+      "view_count": 3800,
+      "duration_sec": 576,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IVcL5vWE38k",
+      "title": "How the SR-71 Blackbird Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=IVcL5vWE38k",
+      "view_count": 9000,
+      "duration_sec": 670,
+      "tab": "videos"
+    },
+    {
+      "video_id": "P6DiKm1aD3M",
+      "title": "How the A-10 Warthog Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=P6DiKm1aD3M",
+      "view_count": 5000,
+      "duration_sec": 557,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PJRR61LANh0",
+      "title": "How a Tank Works (Leopard 2 | 3D Animation)",
+      "url": "https://www.youtube.com/watch?v=PJRR61LANh0",
+      "view_count": 2500,
+      "duration_sec": 549,
+      "tab": "videos"
+    },
+    {
+      "video_id": "R99LbYSZ-6I",
+      "title": "How an Aircraft Carrier Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=R99LbYSZ-6I",
+      "view_count": 13000,
+      "duration_sec": 667,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tvysr6zhivk",
+      "title": "How Freight Trains Actually Work (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=tvysr6zhivk",
+      "view_count": 3400,
+      "duration_sec": 547,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1Qd-YJCxMP4",
+      "title": "How a Plane Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=1Qd-YJCxMP4",
+      "view_count": 731000,
+      "duration_sec": 627,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XCUkg0ut61I",
+      "title": "How a Car Engine Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=XCUkg0ut61I",
+      "view_count": 309000,
+      "duration_sec": 844,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wyjefTFIwqg",
+      "title": "How a Nuclear Submarine Works (3D Animation)",
+      "url": "https://www.youtube.com/watch?v=wyjefTFIwqg",
+      "view_count": 243000,
+      "duration_sec": 622,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:18Z",
+  "data_source": "youtube_public_ytdlp"
+}

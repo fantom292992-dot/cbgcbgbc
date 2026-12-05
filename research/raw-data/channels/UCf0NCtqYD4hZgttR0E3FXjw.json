@@ -1,0 +1,111 @@
+{
+  "channel_id": "UCf0NCtqYD4hZgttR0E3FXjw",
+  "channel_name": "ByMosX",
+  "channel_url": "https://www.youtube.com/channel/UCf0NCtqYD4hZgttR0E3FXjw",
+  "channel_handle": "@ByMosx",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 10900,
+  "channel_tier": "small_10k_50k",
+  "recent_sampled_count": 10,
+  "videos_tab_count": 10,
+  "shorts_tab_count": 0,
+  "median_views": 103000.0,
+  "mean_views": 236800,
+  "max_views": 1000000,
+  "min_views": 17000,
+  "outlier_hits_2x_median": 3,
+  "outlier_hits_2x_subs": 9,
+  "strong_hits_20k": 9,
+  "strong_hits_100k": 7,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 393499,
+  "best_views_to_subs": 36.101,
+  "recent_videos": [
+    {
+      "video_id": "Rt7gnbb-2Mg",
+      "title": "DEADWEIGHT | Sci-Fi Short Film (Cosmic Horror)",
+      "url": "https://www.youtube.com/watch?v=Rt7gnbb-2Mg",
+      "view_count": 393000,
+      "duration_sec": 366,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1ur_6Q2lCPk",
+      "title": "THE DRYS | Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=1ur_6Q2lCPk",
+      "view_count": 186000,
+      "duration_sec": 354,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Ok1pJgviP5Y",
+      "title": "The Hunt of the False God | A Dystopian Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=Ok1pJgviP5Y",
+      "view_count": 101000,
+      "duration_sec": 658,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NFLzrj-e5tA",
+      "title": "THE CALL | Dystopian Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=NFLzrj-e5tA",
+      "view_count": 105000,
+      "duration_sec": 737,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jmN7piiEPJo",
+      "title": "There Are Others Down Here | Dystopian Sci-Fi AI Short Film",
+      "url": "https://www.youtube.com/watch?v=jmN7piiEPJo",
+      "view_count": 100000,
+      "duration_sec": 482,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tHYP1OeBYwY",
+      "title": "It Looked Directly at Him | Dystopian Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=tHYP1OeBYwY",
+      "view_count": 380000,
+      "duration_sec": 608,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nHwikFFqo7c",
+      "title": "A Man With Nothing Left To Lose | Dystopian Sci-Fi AI Short Film",
+      "url": "https://www.youtube.com/watch?v=nHwikFFqo7c",
+      "view_count": 17000,
+      "duration_sec": 386,
+      "tab": "videos"
+    },
+    {
+      "video_id": "1Pyp9dXleUE",
+      "title": "It Woke Up After 1,000 Years | Dystopian Sci-Fi Short Film",
+      "url": "https://www.youtube.com/watch?v=1Pyp9dXleUE",
+      "view_count": 1000000,
+      "duration_sec": 371,
+      "tab": "videos"
+    },
+    {
+      "video_id": "bMewbajKjRk",
+      "title": "ALPHA: The Last Survivor | Sci-Fi AI Short Film",
+      "url": "https://www.youtube.com/watch?v=bMewbajKjRk",
+      "view_count": 22000,
+      "duration_sec": 123,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XE3ad6Q87i8",
+      "title": "Two men go in. One walks out | Dystopian Sci-Fi AI Short Film",
+      "url": "https://www.youtube.com/watch?v=XE3ad6Q87i8",
+      "view_count": 64000,
+      "duration_sec": 214,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:26Z",
+  "data_source": "youtube_public_ytdlp"
+}

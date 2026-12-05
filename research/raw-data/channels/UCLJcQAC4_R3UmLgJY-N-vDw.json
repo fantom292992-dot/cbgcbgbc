@@ -1,0 +1,95 @@
+{
+  "channel_id": "UCLJcQAC4_R3UmLgJY-N-vDw",
+  "channel_name": "Milky Matters",
+  "channel_url": "https://www.youtube.com/channel/UCLJcQAC4_R3UmLgJY-N-vDw",
+  "channel_handle": "@milkymatters",
+  "primary_niche": "science-physics-simulations",
+  "niches_seen": [
+    "science-physics-simulations"
+  ],
+  "subscriber_count": 1250,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 8,
+  "videos_tab_count": 8,
+  "shorts_tab_count": 0,
+  "median_views": 5150.0,
+  "mean_views": 14650.4,
+  "max_views": 55000,
+  "min_views": 36,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 2,
+  "strong_hits_100k": 0,
+  "repeatability_status": "moderate_consistency",
+  "discovered_video_count": 1,
+  "best_discovered_views": 8731,
+  "best_views_to_subs": 6.985,
+  "recent_videos": [
+    {
+      "video_id": "gHe0-Z-oKdA",
+      "title": "Scientists Won a Nobel Prize for Testing If Reality Is Real",
+      "url": "https://www.youtube.com/watch?v=gHe0-Z-oKdA",
+      "view_count": 36,
+      "duration_sec": 2503,
+      "tab": "videos"
+    },
+    {
+      "video_id": "e_hHv7yI2M4",
+      "title": "Can You Upload Your Mind and Still Be You?",
+      "url": "https://www.youtube.com/watch?v=e_hHv7yI2M4",
+      "view_count": 367,
+      "duration_sec": 2142,
+      "tab": "videos"
+    },
+    {
+      "video_id": "XdkiLk2h2Zk",
+      "title": "What Really Happens to Time at the Speed of Light",
+      "url": "https://www.youtube.com/watch?v=XdkiLk2h2Zk",
+      "view_count": 5500,
+      "duration_sec": 2053,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dKxEObej6i0",
+      "title": "The Quantum Theory of Consciousness Is Finally Being Tested",
+      "url": "https://www.youtube.com/watch?v=dKxEObej6i0",
+      "view_count": 8700,
+      "duration_sec": 2130,
+      "tab": "videos"
+    },
+    {
+      "video_id": "B-TEDFebPO8",
+      "title": "The Theory of Time That Says Your Past Still Exists",
+      "url": "https://www.youtube.com/watch?v=B-TEDFebPO8",
+      "view_count": 3800,
+      "duration_sec": 2100,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Ok6ciQ2UiuQ",
+      "title": "You Are the Universe Experiencing Itself",
+      "url": "https://www.youtube.com/watch?v=Ok6ciQ2UiuQ",
+      "view_count": 39000,
+      "duration_sec": 2095,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4f4pBOLwhW4",
+      "title": "Why Time Speeds Up as You Get Older",
+      "url": "https://www.youtube.com/watch?v=4f4pBOLwhW4",
+      "view_count": 4800,
+      "duration_sec": 1893,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4Xc6rhfhDAw",
+      "title": "The Terrifying Possibility That We Are Alone",
+      "url": "https://www.youtube.com/watch?v=4Xc6rhfhDAw",
+      "view_count": 55000,
+      "duration_sec": 1868,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:53Z",
+  "data_source": "youtube_public_ytdlp"
+}

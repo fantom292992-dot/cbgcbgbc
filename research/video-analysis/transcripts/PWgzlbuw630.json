@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 620,
+  "word_count": 3631,
+  "words_per_minute": 156.2,
+  "hook_0_3s": "The United States is one of the most powerful countries the world has ever",
+  "hook_3_5s": "powerful countries the world has ever seen. But its rise to power was actually",
+  "hook_5_10s": "But its rise to power was actually [music] quite unexpected. In fact, just a few hundred years ago, the United",
+  "hook_10_30s": "a few hundred years ago, the United States didn't even exist. So how did it eventually become a world power? Before Europeans showed up, there were already hundreds of tribes living across the Americas, many of whom had lived there for thousands of years, each with their own cultures, customs, and societies. They were doing your regular human things, trading, hunting, worshipping",
+  "hook_30_60s": "They were doing your regular human things, trading, hunting, worshipping gods, building civilizations, and occasionally unaliving the neighbors because somebody wanted their land. You know, normal civilization stuff. The problem was that between these two worlds sat a minor geographical inconvenience known as the entire [ __ ] Atlantic Ocean, and nobody had quite figured out a reliable way to cross it until around 1000 AD, when a Viking sailor named Leif Erikson looked west from Greenland and decided there",
+  "cues_sample": [
+    {
+      "start": 1.59,
+      "end": 1.6,
+      "text": "The United States is one of the most"
+    },
+    {
+      "start": 1.6,
+      "end": 3.79,
+      "text": "powerful countries the world has ever"
+    },
+    {
+      "start": 3.8,
+      "end": 4.89,
+      "text": "seen."
+    },
+    {
+      "start": 4.9,
+      "end": 7.2,
+      "text": "But its rise to power was actually"
+    },
+    {
+      "start": 7.21,
+      "end": 9.99,
+      "text": "[music] quite unexpected. In fact, just"
+    },
+    {
+      "start": 10.0,
+      "end": 11.99,
+      "text": "a few hundred years ago, the United"
+    },
+    {
+      "start": 12.0,
+      "end": 14.79,
+      "text": "States didn't even exist. So how did it"
+    },
+    {
+      "start": 14.8,
+      "end": 17.59,
+      "text": "eventually become a world power? Before"
+    },
+    {
+      "start": 17.6,
+      "end": 19.49,
+      "text": "Europeans showed up, there were already"
+    },
+    {
+      "start": 19.5,
+      "end": 21.39,
+      "text": "hundreds of tribes living across the"
+    },
+    {
+      "start": 21.4,
+      "end": 23.59,
+      "text": "Americas, many of whom had lived there"
+    },
+    {
+      "start": 23.6,
+      "end": 25.79,
+      "text": "for thousands of years, each with their"
+    },
+    {
+      "start": 25.8,
+      "end": 28.69,
+      "text": "own cultures, customs, and societies."
+    },
+    {
+      "start": 28.7,
+      "end": 30.29,
+      "text": "They were doing your regular human"
+    },
+    {
+      "start": 30.3,
+      "end": 32.59,
+      "text": "things, trading, hunting, worshipping"
+    },
+    {
+      "start": 32.6,
+      "end": 34.79,
+      "text": "gods, building civilizations, and"
+    },
+    {
+      "start": 34.8,
+      "end": 36.89,
+      "text": "occasionally unaliving the neighbors"
+    },
+    {
+      "start": 36.9,
+      "end": 38.79,
+      "text": "because somebody wanted their land."
+    },
+    {
+      "start": 38.8,
+      "end": 41.39,
+      "text": "You know, normal civilization stuff. The"
+    },
+    {
+      "start": 41.4,
+      "end": 43.39,
+      "text": "problem was that between these two"
+    },
+    {
+      "start": 43.4,
+      "end": 45.79,
+      "text": "worlds sat a minor geographical"
+    },
+    {
+      "start": 45.8,
+      "end": 48.39,
+      "text": "inconvenience known as the entire"
+    },
+    {
+      "start": 48.4,
+      "end": 50.89,
+      "text": "[ __ ] Atlantic Ocean, and nobody had"
+    },
+    {
+      "start": 50.9,
+      "end": 52.59,
+      "text": "quite figured out a reliable way to"
+    },
+    {
+      "start": 52.6,
+      "end": 56.19,
+      "text": "cross it until around 1000 AD, when a"
+    },
+    {
+      "start": 56.2,
+      "end": 58.99,
+      "text": "Viking sailor named Leif Erikson looked"
+    },
+    {
+      "start": 59.0,
+      "end": 61.69,
+      "text": "west from Greenland and decided there"
+    },
+    {
+      "start": 61.7,
+      "end": 63.09,
+      "text": "wasn't enough freezing ocean in his"
+    },
+    {
+      "start": 63.1,
+      "end": 65.69,
+      "text": "life. He became the first known European"
+    },
+    {
+      "start": 65.7,
+      "end": 67.79,
+      "text": "to set foot in what the Norse called"
+    },
+    {
+      "start": 67.8,
+      "end": 70.79,
+      "text": "Vinland, around modern day Newfoundland."
+    },
+    {
+      "start": 70.8,
+      "end": 73.19,
+      "text": "Eventually, the Norse settlement failed,"
+    },
+    {
+      "start": 73.2,
+      "end": 75.29,
+      "text": "and for several hundred years, America"
+    },
+    {
+      "start": 75.3,
+      "end": 77.69,
+      "text": "remained free of Europeans."
+    },
+    {
+      "start": 77.7,
+      "end": 82.19,
+      "text": "Until Okay, hear me out. We sail west."
+    },
+    {
+      "start": 82.2,
+      "end": 83.89,
+      "text": "No. You don't even know what I was going"
+    },
+    {
+      "start": 83.9,
+      "end": 85.99,
+      "text": "to say. You want money to sail west to"
+    },
+    {
+      "start": 86.0,
+      "end": 87.59,
+      "text": "India."
+    },
+    {
+      "start": 87.6,
+      "end": 92.99,
+      "text": "Yes. No. Please. No. Please."
+    },
+    {
+      "start": 93.0,
+      "end": 94.59,
+      "text": "Christopher Columbus, if you ask me one"
+    },
+    {
+      "start": 94.6,
+      "end": 96.19,
+      "text": "more time, I'm going to take away your"
+    },
+    {
+      "start": 96.2,
+      "end": 97.59,
+      "text": "iPad."
+    },
+    {
+      "start": 97.6,
+      "end": 99.89,
+      "text": "[laughter] I HATE YOU."
+    },
+    {
+      "start": 99.9,
+      "end": 101.99,
+      "text": "King Ferdinand and Queen Isabella had"
+    },
+    {
+      "start": 102.0,
+      "end": 104.49,
+      "text": "good reason to keep saying no, but their"
+    },
+    {
+      "start": 104.5,
+      "end": 106.59,
+      "text": "arch rival Portugal started becoming a"
+    },
+    {
+      "start": 106.6,
+      "end": 108.59,
+      "text": "problem. They were rapidly dominating"
+    },
+    {
+      "start": 108.6,
+      "end": 110.69,
+      "text": "the sea routes down Africa and around"
+    },
+    {
+      "start": 110.7,
+      "end": 112.49,
+      "text": "the Cape of Good Hope, getting closer"
+    },
+    {
+      "start": 112.5,
+      "end": 114.69,
+      "text": "and closer to the ridiculously wealthy"
+    },
+    {
+      "start": 114.7,
+      "end": 117.19,
+      "text": "spice markets of Asia and getting filthy"
+    },
+    {
+      "start": 117.2,
+      "end": 119.88,
+      "text": "rich in the process. Spain needed its"
+    },
+    {
+      "start": 119.89,
+      "end": 120.78,
+      "text": "route."
+    },
+    {
+      "start": 120.79,
+      "end": 123.28,
+      "text": ">> So, Portugal is about to get all the"
+    },
+    {
+      "start": 123.29,
+      "end": 125.38,
+      "text": "spices. Uh."
+    },
+    {
+      "start": 125.39,
+      "end": 127.38,
+      "text": ">> Yes, Chris. I know."
+    },
+    {
+      "start": 127.39,
+      "end": 130.58,
+      "text": ">> And we don't have another route."
+    },
+    {
+      "start": 130.59,
+      "end": 131.78,
+      "text": ">> I know."
+    },
+    {
+      "start": 131.79,
+      "end": 134.88,
+      "text": ">> And I have a route."
+    },
+    {
+      "start": 134.89,
+      "end": 136.68,
+      "text": ">> Huh. You have an idea?"
+    }
+  ],
+  "full_text": "The United States is one of the most powerful countries the world has ever seen. But its rise to power was actually [music] quite unexpected. In fact, just a few hundred years ago, the United States didn't even exist. So how did it eventually become a world power? Before Europeans showed up, there were already hundreds of tribes living across the Americas, many of whom had lived there for thousands of years, each with their own cultures, customs, and societies. They were doing your regular human things, trading, hunting, worshipping gods, building civilizations, and occasionally unaliving the neighbors because somebody wanted their land. You know, normal civilization stuff. The problem was that between these two worlds sat a minor geographical inconvenience known as the entire [ __ ] Atlantic Ocean, and nobody had quite figured out a reliable way to cross it until around 1000 AD, when a Viking sailor named Leif Erikson looked west from Greenland and decided there wasn't enough freezing ocean in his life. He became the first known European to set foot in what the Norse called Vinland, around modern day Newfoundland. Eventually, the Norse settlement failed, and for several hundred years, America remained free of Europeans. Until Okay, hear me out. We sail west. No. You don't even know what I was going to say. You want money to sail west to India. Yes. No. Please. No. Please. Christopher Columbus, if you ask me one more time, I'm going to take away your iPad. [laughter] I HATE YOU. King Ferdinand and Queen Isabella had good reason to keep saying no, but their arch rival Portugal started becoming a problem. They were rapidly dominating the sea routes down Africa and around the Cape of Good Hope, getting closer and closer to the ridiculously wealthy spice markets of Asia and getting filthy rich in the process. Spain needed its route. >> So, Portugal is about to get all the spices. Uh. >> Yes, Chris. I know. >> And we don't have another route. >> I know. >> And I have a route. >> Huh. You have an idea? >> Same thing. >> Fine. You can go. >> Yippee! >> Columbus packed up his ships and headed straight into the Atlantic. And then came the exciting part. Ocean. Lots and lots of ocean. >> Are we there yet? >> No. >> Are we there yet? >> No. >> Are we there yet? >> If you ask me one more time, I'M TURNING THIS SHIP AROUND AND ADDING $50 TO THE PRICE OF SUGAR. >> UH. What's a dollar? >> For the most part, though, the voyage went pretty smoothly. And after around 33 days, a sailor named Rodrigo de Triana looked out across the horizon and finally saw something that was not water. >> AHOY! LAND! [screaming] >> I DID IT! >> YOU? >> YES. >> UH. I saw it. >> Right? >> So, I did it. >> Okay, communist. We did it. >> Columbus and his crew believed they landed in Asia. None of them realized they had stumbled into an entirely different part of the world. It is believed they landed on the island of Guanahani in the present-day Bahamas. And waiting there were the native Taíno people, who were about to have the worst visitors in recorded history. The Taíno looked at their strange, uninvited guests and, rather than immediately chasing them back into the ocean, welcomed them with food and gifts. Columbus was deeply moved by their hospitality. Just not in the way you'd hope. >> The people are very intelligent, very generous. They give us everything we ask for and treat us with incredible kindness. These guys would make fantastic servants. >> After >> a few weeks of exploring around the Bahamas and neighboring islands, Columbus gathered his gifts and went back to Spain to show them off to the king and queen, only leaving behind a small settlement of 39 people, which he named La Navidad. Guess who's back? >> Columbus, I wasn't expecting you to come back so quickly. Did you get the spices? >> Well, surprisingly no spices in Asia, but I did find lots and lots of gold. >> COLUMBUS, YOU DIRTY DOG, YOU'VE DONE IT. YOU HEAR THAT, ISABELLA? WITH THIS MUCH GOLD, I could live like a king. >> So the following year, Columbus set sail to America with around 1,500 settlers ready to turn this exciting new discovery into something profitable. But as he arrived at the settlement of La Navidad, he found that all the people he'd left behind were killed by the locals and the settlement was sacked. [laughter] So in 1493, Columbus established a new settlement called La Isabella on Hispaniola, in the modern-day Dominican Republic. That became a foothold for outward Spanish expansion into the Americas. Spain established settlements throughout the Caribbean and wreaked havoc, extracting gold, imposing forced labor, and enlivening the natives. Before long, Spain was rich, like stupid rich. Naturally, the rest of Europe looked at Spain's giant pile of money, and everyone wanted a piece. So the French and English started sending expeditions of their own. The French started getting involved, too. In 1524, Giovanni da Verrazzano explored much of the Atlantic coast on behalf of France. And then 10 years later, Jacques Cartier followed him north, exploring around the Gulf of St. Lawrence and claiming territory for the French crown. Over the following decades, France kept exploring and slowly establishing itself in the region, eventually laying claim to this enormous chunk of North America. And after what I can only assume was an exhausting brainstorming session, they called it New France. The The were a little late because they were busy back home having some minor disagreements over religion, you know, the Protestant Reformation. English expeditions properly kicked off in the 1570s and 1580s. And in 1583, Sir Humphrey Gilbert established England's first overseas settlement in the Americas at modern-day Newfoundland. It lasted about 5 minutes before Gilbert died on the voyage home and the whole settlement basically fell apart. England tried again. In 1585, they established a military outpost on Roanoke in modern-day North Carolina. But between severe food shortages and increasingly violent clashes with the local Native Americans, the whole thing became such a disaster that the colonists packed up and abandoned it by June 1586. They returned the following year and gave Roanoke another shot after the ship captain refused to take them further north to the intended destination of Chesapeake Bay. But this time, the colony mysteriously disappeared. Third time's the charm. So in 1607, England tried once again and established Jamestown. Against all odds, this colony survived and they figured out the lands in Virginia are perfect for growing tobacco, which is in high demand in Europe. Now Virginia is rich, but it's struggling to keep up with the tobacco demand in Europe. So they decided they could use a little extra help. And by extra help, I mean slavery. In 1619, the first group of Africans arrived in Virginia and over the following decades, the colonies developed an increasingly rigid system of racial hereditary slavery. In 1620, a group of pilgrims arrived and established Plymouth. The pilgrims were very religious and banned all the joys of life like gambling and celebrating Christmas. Over the years, more and more ships were coming to America and soon the entire East Coast was covered in British colonies. 13 to be exact. But they're not a unified country yet. Most settlers think of themselves as British. So how did 13 colonies full of British people become so pissed off at Britain that they decided to create an entirely new country? For that, Britain needs to win a very expensive war. It is 1754, which means it's time for the French and Indian War. Both Britain and France claimed this chunk of land around the Ohio River Valley, and they were both willing to fight for it. In May 1754, a 22-year-old George Washington led a Virginia militia into the disputed territory and managed to overwhelm a small French force IN A SKIRMISH. >> MONSIEUR, STOP SHOOTING. WE SURRENDER. >> WHOA, WHAT THE HELL, MAN? He was surrendering. Oops. This incident kickstarted the Seven Year War, which Great Britain won. During the peace negotiations, France was forced to give up this territory in North America. But before handing everything over, France gave half of Louisiana to Spain, basically as one final little FU to Britain, while the other half went to the British. France also surrendered its territories in Canada. Britain had won, but there was just one tiny problem. War ain't cheap. Britain came out of the whole thing buried in debt, and someone had to pay for it. Then Britain slowly turned its head toward the 13 colonies. >> Hey, MY FAVORITE COLONIST. OH, HEY. Remember when we spent like £30 million protecting you from the French? Yeah, thanks for that, by the way. Couldn't have done it without you. Right, right. So, about that money, maybe you could, you know, >> Um, no, we don't know. >> Pay us back? >> Nah, we're good. >> Nah, guess I'll just tax it out of you. >> The British introduced the controversial Stamp Act, which basically meant colonists now had to pay a tax on almost every piece of printed paper they used. The colonies were furious. As far as they were concerned, Britain was reaching into their pockets while giving them absolutely no representation in Parliament. Their disagreement soon turned violent and what followed was a long and bloody war of independence. On July 4th, 1776, the Americans adopted the Declaration of Independence. But declaring independence and actually getting Britain to accept it were two very different things. The war dragged on for another five years until 1781 when American and French forces trapped a major British army at Yorktown and forced General Cornwallis to surrender. That basically killed Britain's chances of winning the war and major fighting came to an end soon after. But technically, the war still wasn't over. Britain and the United States spent the next two years negotiating peace until the Treaty of Paris was signed in 1783, formally ending the war and recognizing the independence of the United States. Unfortunately, inventing a country turned out to be significantly easier than figuring out how to run one. The government they had created was a complete mess. The 13 former colonies were basically 13 independent countries loosely tied together and disagreed on almost everything. So in 1787, the founding fathers went back to the drawing board to cook up a new constitution and built an entirely new federal government that actually had some power. Once nine states ratified the constitution, it was officially adopted and George Washington became the first president of the United States. But at the time of independence, the United States was only this big and sitting immediately to the west was a ridiculous amount of land controlled by Spain. So how does this skinny little country hugging the Atlantic coast turn into the continent-spanning giga-chad we know today? Well, somebody's about to offer them a hell of a real estate deal. Over in France, a young charismatic general named Napoleon Bonaparte was spending most of his free time conquering Europe. Napoleon also had plans for an empire in America, so he made a deal with Spain to get Louisiana back under French control. This was slightly concerning for the United States because the Mississippi River was basically their economic highway. American farmers depended on it to move goods down to New Orleans and out into the wider world. And having Napoleon sitting at the end of that river was not exactly comforting. So, President Thomas Jefferson sent delegates to France to negotiate a deal to buy New Orleans for $10 million. In the end, Napoleon offered to sell them the whole of Louisiana if they added five more million. And just like that, almost overnight, the country had doubled in size, which was convenient because the population was also exploding. The average family had around seven children, and every one of those children eventually needed their own patch o",
+  "video_id": "PWgzlbuw630",
+  "vtt_file": "PWgzlbuw630.en.vtt"
+}

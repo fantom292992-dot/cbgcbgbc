@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC-eLf1k0Ta3n38dCD5eyGqA",
+  "channel_name": "What If Sim",
+  "channel_url": "https://www.youtube.com/channel/UC-eLf1k0Ta3n38dCD5eyGqA",
+  "channel_handle": "@whatifsimhq",
+  "primary_niche": "monte-carlo-simulations",
+  "niches_seen": [
+    "monte-carlo-simulations"
+  ],
+  "subscriber_count": 357,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 3100.0,
+  "mean_views": 5011.5,
+  "max_views": 42000,
+  "min_views": 39,
+  "outlier_hits_2x_median": 1,
+  "outlier_hits_2x_subs": 16,
+  "strong_hits_20k": 1,
+  "strong_hits_100k": 0,
+  "repeatability_status": "isolated_viral",
+  "discovered_video_count": 1,
+  "best_discovered_views": 42329,
+  "best_views_to_subs": 118.569,
+  "recent_videos": [
+    {
+      "video_id": "zojIScfwr80",
+      "title": "Count Every Baby Mandelbrot Hiding in the Set: 1,013 at Period 11",
+      "url": "https://www.youtube.com/watch?v=zojIScfwr80",
+      "view_count": 39,
+      "duration_sec": 435,
+      "tab": "videos"
+    },
+    {
+      "video_id": "NKNVXJgvWIs",
+      "title": "I Morphed the Mandelbrot Set Into a Burning Ship in 100 Steps",
+      "url": "https://www.youtube.com/watch?v=NKNVXJgvWIs",
+      "view_count": 3400,
+      "duration_sec": 445,
+      "tab": "videos"
+    },
+    {
+      "video_id": "E0PBQIcsRdQ",
+      "title": "Throw 1,000,000 Random Dots and the Sierpinski Triangle Draws Itself",
+      "url": "https://www.youtube.com/watch?v=E0PBQIcsRdQ",
+      "view_count": 635,
+      "duration_sec": 437,
+      "tab": "videos"
+    },
+    {
+      "video_id": "i6fzSliKn1E",
+      "title": "Pi Is Hiding Inside the Mandelbrot Set. I Counted 3,141,593 Steps to Find It",
+      "url": "https://www.youtube.com/watch?v=i6fzSliKn1E",
+      "view_count": 6300,
+      "duration_sec": 439,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-05Zw8gp3ms",
+      "title": "You Asked: Run the Julia Set Backwards and 1 Point Becomes 1,048,576",
+      "url": "https://www.youtube.com/watch?v=-05Zw8gp3ms",
+      "view_count": 1700,
+      "duration_sec": 427,
+      "tab": "videos"
+    },
+    {
+      "video_id": "TuM98KF1eGs",
+      "title": "Change the Power and the Mandelbrot Set Grows 7 Heads",
+      "url": "https://www.youtube.com/watch?v=TuM98KF1eGs",
+      "view_count": 4400,
+      "duration_sec": 495,
+      "tab": "videos"
+    },
+    {
+      "video_id": "T2D2raoK-54",
+      "title": "You Asked: Two Fractals, One Tiny Difference. Can You Spot It in 300 Steps?",
+      "url": "https://www.youtube.com/watch?v=T2D2raoK-54",
+      "view_count": 2700,
+      "duration_sec": 486,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AZHoZ1IxJg4",
+      "title": "Flip One Sign in the Mandelbrot Set and a Burning Ship Appears",
+      "url": "https://www.youtube.com/watch?v=AZHoZ1IxJg4",
+      "view_count": 4900,
+      "duration_sec": 481,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dLEOL2WXJ7Q",
+      "title": "You Asked: Watch 1 Blob Become the Mandelbrot Set in 1,000 Steps",
+      "url": "https://www.youtube.com/watch?v=dLEOL2WXJ7Q",
+      "view_count": 42000,
+      "duration_sec": 430,
+      "tab": "videos"
+    },
+    {
+      "video_id": "VBe2LKQG4A4",
+      "title": "This Screen Said 5 Nukes Were Coming. What Would You Have Done?",
+      "url": "https://www.youtube.com/watch?v=VBe2LKQG4A4",
+      "view_count": 176,
+      "duration_sec": 444,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pmlpIx4CykU",
+      "title": "This Lightning Bolt Forked 1,506 Times Before It Hit the Ground",
+      "url": "https://www.youtube.com/watch?v=pmlpIx4CykU",
+      "view_count": 760,
+      "duration_sec": 459,
+      "tab": "videos"
+    },
+    {
+      "video_id": "X_Vyg431yfw",
+      "title": "What Do 30,000 Numbers Draw When They Follow 3n+1?",
+      "url": "https://www.youtube.com/watch?v=X_Vyg431yfw",
+      "view_count": 520,
+      "duration_sec": 465,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Y9MBGDjxj_A",
+      "title": "Rule 30 Turned 1 Cell Into 146,735 Cells",
+      "url": "https://www.youtube.com/watch?v=Y9MBGDjxj_A",
+      "view_count": 1900,
+      "duration_sec": 441,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Pofwj8-Q8OY",
+      "title": "I Packed Circles Into a Koch Snowflake Until 8,567 Fit",
+      "url": "https://www.youtube.com/watch?v=Pofwj8-Q8OY",
+      "view_count": 3600,
+      "duration_sec": 309,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gLwHei1Q1_Y",
+      "title": "This Tree Kept Splitting Until It Had 1,048,575 Branches",
+      "url": "https://www.youtube.com/watch?v=gLwHei1Q1_Y",
+      "view_count": 3500,
+      "duration_sec": 326,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4WaNVHdadxQ",
+      "title": "1 Hexagon Became 823,543 Hexagons",
+      "url": "https://www.youtube.com/watch?v=4WaNVHdadxQ",
+      "view_count": 2900,
+      "duration_sec": 311,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zOoSuVxH5Zo",
+      "title": "10 MORE Fractal Rules That Get Out Of Control",
+      "url": "https://www.youtube.com/watch?v=zOoSuVxH5Zo",
+      "view_count": 9600,
+      "duration_sec": 326,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uL5VaAkzJvY",
+      "title": "11 MORE Fractal Rules That Get Out Of Control",
+      "url": "https://www.youtube.com/watch?v=uL5VaAkzJvY",
+      "view_count": 6300,
+      "duration_sec": 355,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iOmThraMzXM",
+      "title": "8 MORE Fractal Rules That Get Out Of Control",
+      "url": "https://www.youtube.com/watch?v=iOmThraMzXM",
+      "view_count": 1600,
+      "duration_sec": 244,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6qfcDAPJY-Q",
+      "title": "13 Fractal Rules That Get WAY Out Of Control",
+      "url": "https://www.youtube.com/watch?v=6qfcDAPJY-Q",
+      "view_count": 3300,
+      "duration_sec": 476,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:53Z",
+  "data_source": "youtube_public_ytdlp"
+}

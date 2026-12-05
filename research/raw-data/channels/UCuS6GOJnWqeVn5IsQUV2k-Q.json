@@ -1,0 +1,95 @@
+{
+  "channel_id": "UCuS6GOJnWqeVn5IsQUV2k-Q",
+  "channel_name": "2Hmed Ai",
+  "channel_url": "https://www.youtube.com/channel/UCuS6GOJnWqeVn5IsQUV2k-Q",
+  "channel_handle": "@2Hmedai",
+  "primary_niche": "3d-engineering-explainers",
+  "niches_seen": [
+    "3d-engineering-explainers"
+  ],
+  "subscriber_count": 276,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 8,
+  "videos_tab_count": 8,
+  "shorts_tab_count": 0,
+  "median_views": 843.0,
+  "mean_views": 1196.5,
+  "max_views": 3900,
+  "min_views": 35,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 4,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 3943,
+  "best_views_to_subs": 14.286,
+  "recent_videos": [
+    {
+      "video_id": "bDTfxM-BbsE",
+      "title": "The Secret To Zack D Films Style Animation? It’s Code.",
+      "url": "https://www.youtube.com/watch?v=bDTfxM-BbsE",
+      "view_count": 35,
+      "duration_sec": 385,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jONOtGAzq3g",
+      "title": "How to Make Viral 3D Shorts With Claude Code Zero Blender + Free Skill",
+      "url": "https://www.youtube.com/watch?v=jONOtGAzq3g",
+      "view_count": 3900,
+      "duration_sec": 667,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uWelqdC6fpo",
+      "title": "كيف تحصل على ChatGPT Plus لسنتين؟ (مجاناً ) 🛡️",
+      "url": "https://www.youtube.com/watch?v=uWelqdC6fpo",
+      "view_count": 1300,
+      "duration_sec": 70,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PI-eeRnCqXk",
+      "title": "قم بعمل فيديوهات Veo3 بشكل مجاني تمامًا 🔥",
+      "url": "https://www.youtube.com/watch?v=PI-eeRnCqXk",
+      "view_count": 113,
+      "duration_sec": 117,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gB2WTH-Ux3Y",
+      "title": "اكتشفت أداة تقطع فيديوهاتك وتنشرها بدالك! (Overlap AI 😱🔥",
+      "url": "https://www.youtube.com/watch?v=gB2WTH-Ux3Y",
+      "view_count": 138,
+      "duration_sec": 448,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CQ7UCl96DKQ",
+      "title": "طريقة سرّية لتفعيل ChatGPT Pro مجانًا 💥 (بدون بطاقة!)",
+      "url": "https://www.youtube.com/watch?v=CQ7UCl96DKQ",
+      "view_count": 1300,
+      "duration_sec": 128,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Is_aVLtWhr8",
+      "title": "أنشر 100 ريلز تلقائيًا بدون ما تلمس جوالك! | السر اللي ما أحد قالك عليه في Make.com",
+      "url": "https://www.youtube.com/watch?v=Is_aVLtWhr8",
+      "view_count": 386,
+      "duration_sec": 716,
+      "tab": "videos"
+    },
+    {
+      "video_id": "xpgKnmQIjWQ",
+      "title": "أتمتة إنشاء ونشر ريلز إنستغرام باستخدام Google Sheets وCanva وMake (Integromat)",
+      "url": "https://www.youtube.com/watch?v=xpgKnmQIjWQ",
+      "view_count": 2400,
+      "duration_sec": 651,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:20Z",
+  "data_source": "youtube_public_ytdlp"
+}

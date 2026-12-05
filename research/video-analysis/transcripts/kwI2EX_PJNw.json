@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 774,
+  "word_count": 5310,
+  "words_per_minute": 201.9,
+  "hook_0_3s": "If you're not into the Catsy fandom at all, you probably have a lot of questions. Why are there",
+  "hook_3_5s": "probably have a lot of questions. Why are there only two participants left? Who is their target audience? What the hell is even",
+  "hook_5_10s": "only two participants left? Who is their target audience? What the hell is even happening? Let me tell you all the gossip and share my",
+  "hook_10_30s": "you all the gossip and share my thoughts, feelings, and responses. Let's start with what the hell happened in Detroit? You may or may not have seen TikTok about it, but recently, on November 3rd, Catsy was scheduled to perform at Little Caesars Arena in Detroit, however, just 30 minutes before the 8:00 PM start time, they canceled the show, causing real chaos. Hundreds of little girls were crying in the parking lot. Mothers were angry everywhere. The fans were very upset.",
+  "hook_30_60s": "everywhere. The fans were very upset. Here is their official statement. We are very sorry to announce that tonight's show at Little Caesars Arena has been postponed due to illness . Unfortunately, Megan is unwell and cannot perform today, so we want to make sure she has time to rest and recover. We know that many of you have traveled the distance, made plans, and waited for this evening. We are incredibly disappointed that we will not be able to see you, and we sincerely apologize for the inconvenience. Thank you for your patience , understanding, and for always giving us so much love. We love you and look forward to seeing you soon . What happened next was truly crazy, and I'm not exaggerating at all. There were a lot of kids at Little Caesars Arena that night",
+  "cues_sample": [
+    {
+      "start": 1.73,
+      "end": 1.74,
+      "text": "If you're not into the Catsy fandom at all, you"
+    },
+    {
+      "start": 1.74,
+      "end": 3.22,
+      "text": "probably have a lot of questions. Why are there"
+    },
+    {
+      "start": 3.23,
+      "end": 5.3,
+      "text": "only two participants left? Who is their"
+    },
+    {
+      "start": 5.31,
+      "end": 7.37,
+      "text": "target audience? What the hell is even"
+    },
+    {
+      "start": 7.38,
+      "end": 9.19,
+      "text": "happening? Let me tell"
+    },
+    {
+      "start": 9.2,
+      "end": 10.54,
+      "text": "you all the gossip and share my"
+    },
+    {
+      "start": 10.55,
+      "end": 11.94,
+      "text": "thoughts, feelings, and responses."
+    },
+    {
+      "start": 11.95,
+      "end": 13.82,
+      "text": "Let's start with what the hell happened in"
+    },
+    {
+      "start": 13.83,
+      "end": 16.18,
+      "text": "Detroit? You may or may not have seen"
+    },
+    {
+      "start": 16.19,
+      "end": 17.78,
+      "text": "TikTok about it, but recently, on"
+    },
+    {
+      "start": 17.79,
+      "end": 20.07,
+      "text": "November 3rd, Catsy was scheduled to perform at"
+    },
+    {
+      "start": 20.07,
+      "end": 22.06,
+      "text": "Little Caesars Arena in Detroit, however, just"
+    },
+    {
+      "start": 22.07,
+      "end": 23.82,
+      "text": "30 minutes before the 8:00 PM start time, they"
+    },
+    {
+      "start": 23.83,
+      "end": 26.08,
+      "text": "canceled the show, causing real"
+    },
+    {
+      "start": 26.09,
+      "end": 28.14,
+      "text": "chaos. Hundreds of little girls were crying"
+    },
+    {
+      "start": 28.15,
+      "end": 30.0,
+      "text": "in the parking lot. Mothers were angry"
+    },
+    {
+      "start": 30.01,
+      "end": 32.13,
+      "text": "everywhere. The fans were very upset."
+    },
+    {
+      "start": 32.15,
+      "end": 34.32,
+      "text": "Here is their official statement. We are very sorry"
+    },
+    {
+      "start": 34.33,
+      "end": 36.18,
+      "text": "to announce that tonight's show at"
+    },
+    {
+      "start": 36.19,
+      "end": 37.69,
+      "text": "Little Caesars Arena has been postponed due to illness"
+    },
+    {
+      "start": 37.7,
+      "end": 39.19,
+      "text": ". Unfortunately, Megan is unwell and cannot"
+    },
+    {
+      "start": 39.2,
+      "end": 40.66,
+      "text": "perform today, so we want to"
+    },
+    {
+      "start": 40.66,
+      "end": 42.19,
+      "text": "make sure she has time to"
+    },
+    {
+      "start": 42.2,
+      "end": 43.98,
+      "text": "rest and recover. We know that"
+    },
+    {
+      "start": 43.99,
+      "end": 45.65,
+      "text": "many of you have traveled the distance, made"
+    },
+    {
+      "start": 45.66,
+      "end": 47.05,
+      "text": "plans, and waited for this evening. We are"
+    },
+    {
+      "start": 47.06,
+      "end": 48.57,
+      "text": "incredibly disappointed that we will not be able to"
+    },
+    {
+      "start": 48.58,
+      "end": 50.11,
+      "text": "see you, and we sincerely apologize"
+    },
+    {
+      "start": 50.12,
+      "end": 51.73,
+      "text": "for the inconvenience. Thank you for your patience"
+    },
+    {
+      "start": 51.74,
+      "end": 53.15,
+      "text": ", understanding, and for always giving"
+    },
+    {
+      "start": 53.16,
+      "end": 54.6,
+      "text": "us so much love. We love you and"
+    },
+    {
+      "start": 54.61,
+      "end": 56.17,
+      "text": "look forward to seeing you soon"
+    },
+    {
+      "start": 56.18,
+      "end": 57.57,
+      "text": ". What happened next was"
+    },
+    {
+      "start": 57.58,
+      "end": 59.08,
+      "text": "truly crazy, and I'm not"
+    },
+    {
+      "start": 59.09,
+      "end": 60.9,
+      "text": "exaggerating at all. There were a lot of kids at Little Caesars Arena that night"
+    },
+    {
+      "start": 60.91,
+      "end": 62.48,
+      "text": "who were"
+    },
+    {
+      "start": 62.49,
+      "end": 64.45,
+      "text": "just desperate. So it's only natural"
+    },
+    {
+      "start": 64.46,
+      "end": 66.27,
+      "text": "that many mothers took to the web to"
+    },
+    {
+      "start": 66.28,
+      "end": 67.93,
+      "text": "express their displeasure, and this"
+    },
+    {
+      "start": 67.94,
+      "end": 69.46,
+      "text": "led to a mini-conflict between"
+    },
+    {
+      "start": 69.47,
+      "end": 71.12,
+      "text": "angry moms and ardent"
+    },
+    {
+      "start": 71.13,
+      "end": 72.89,
+      "text": "Catsy fans, and you can imagine how"
+    },
+    {
+      "start": 72.9,
+      "end": 75.29,
+      "text": "it ended. It was a complete mess. This"
+    },
+    {
+      "start": 75.3,
+      "end": 77.64,
+      "text": "also gave rise to many rumors about what"
+    },
+    {
+      "start": 77.66,
+      "end": 79.78,
+      "text": "exactly happened on November 3rd. I saw"
+    },
+    {
+      "start": 79.79,
+      "end": 82.06,
+      "text": "a lot of comments that Megan"
+    },
+    {
+      "start": 82.07,
+      "end": 84.43,
+      "text": "was rushed to the hospital due to a seizure, which, by the way"
+    },
+    {
+      "start": 84.44,
+      "end": 86.63,
+      "text": ", is not true. There was also a very popular"
+    },
+    {
+      "start": 86.64,
+      "end": 88.55,
+      "text": "TikTok that said Lara was at the"
+    },
+    {
+      "start": 88.56,
+      "end": 90.68,
+      "text": "club that night because it was her"
+    },
+    {
+      "start": 90.69,
+      "end": 92.44,
+      "text": "birthday, and this added to the"
+    },
+    {
+      "start": 92.45,
+      "end": 94.3,
+      "text": "drama as people started"
+    },
+    {
+      "start": 94.31,
+      "end": 96.46,
+      "text": "to assume that the concert was canceled just"
+    },
+    {
+      "start": 96.47,
+      "end": 98.41,
+      "text": "because Lara wanted to hang out, which is"
+    },
+    {
+      "start": 98.42,
+      "end": 100.53,
+      "text": "hard to even believe. However, this rumor"
+    },
+    {
+      "start": 100.55,
+      "end": 102.59,
+      "text": "was debunked on many levels, as"
+    },
+    {
+      "start": 102.6,
+      "end": 104.65,
+      "text": "it turned out that the photo used"
+    },
+    {
+      "start": 104.66,
+      "end": 106.36,
+      "text": "to spread this rumor was from"
+    },
+    {
+      "start": 106.37,
+      "end": 107.8,
+      "text": "Coachella, as can be seen from"
+    },
+    {
+      "start": 107.81,
+      "end": 109.88,
+      "text": "Lara's hairstyle in that photo, which is nothing like"
+    }
+  ],
+  "full_text": "If you're not into the Catsy fandom at all, you probably have a lot of questions. Why are there only two participants left? Who is their target audience? What the hell is even happening? Let me tell you all the gossip and share my thoughts, feelings, and responses. Let's start with what the hell happened in Detroit? You may or may not have seen TikTok about it, but recently, on November 3rd, Catsy was scheduled to perform at Little Caesars Arena in Detroit, however, just 30 minutes before the 8:00 PM start time, they canceled the show, causing real chaos. Hundreds of little girls were crying in the parking lot. Mothers were angry everywhere. The fans were very upset. Here is their official statement. We are very sorry to announce that tonight's show at Little Caesars Arena has been postponed due to illness . Unfortunately, Megan is unwell and cannot perform today, so we want to make sure she has time to rest and recover. We know that many of you have traveled the distance, made plans, and waited for this evening. We are incredibly disappointed that we will not be able to see you, and we sincerely apologize for the inconvenience. Thank you for your patience , understanding, and for always giving us so much love. We love you and look forward to seeing you soon . What happened next was truly crazy, and I'm not exaggerating at all. There were a lot of kids at Little Caesars Arena that night who were just desperate. So it's only natural that many mothers took to the web to express their displeasure, and this led to a mini-conflict between angry moms and ardent Catsy fans, and you can imagine how it ended. It was a complete mess. This also gave rise to many rumors about what exactly happened on November 3rd. I saw a lot of comments that Megan was rushed to the hospital due to a seizure, which, by the way , is not true. There was also a very popular TikTok that said Lara was at the club that night because it was her birthday, and this added to the drama as people started to assume that the concert was canceled just because Lara wanted to hang out, which is hard to even believe. However, this rumor was debunked on many levels, as it turned out that the photo used to spread this rumor was from Coachella, as can be seen from Lara's hairstyle in that photo, which is nothing like her current light brown hair color. And she also denied these rumors herself in her message when she said, \"I couldn't go out, but I still had a great evening .\" My family flew in for the show, so I hung out with them, Yunjin, and Daniella in our dressing room, and we ate chocolate cake and pizza, lol. I still had a very, very wonderful birthday, and I'm very grateful. So, yeah, it just goes to show how quickly rumors spread, especially in the Catseye fandom. These fans can be a little crazy sometimes, and I feel like that happens with any very popular band. And you know, I think even if she had decided to go out that night, why would it have been a problem at all ? So, be careful what you believe online. If you see a comment on TikTok or a random video on TikTok, it may or may not be true . But what you can definitely believe is that I will always look my best . Maybe not right now, but if you want to see it in action, follow my Instagram to learn more about me and get exclusive updates . Join our club there. However , the plot becomes even more confusing. Not only did Catseye postpone their Detroit show, they also moved up their next shows in Chicago and Minneapolis to the 5th and 7th. The platforms announcing the postponement cited Meghan's illness as the reason, but Catseye's official Instagram eventually revealed that the label had made the decision to postpone the Chicago and Minneapolis shows as Meghan recovers from a concussion. We are incredibly sorry to disappoint our fans. We know how much you have been waiting for these shows, and that many of you have traveled great distances to be there. We take this seriously and sincerely apologize for the disappointment. We will announce new dates as soon as possible, so please save your tickets. We can't wait to see you again in both cities. Thank you for your continued love, support, and understanding. I wonder why they didn't say right away that Meghan had a concussion, because I feel like the reaction to the cancellation with that information would have been much more understanding. And then, in the midst of all this madness, on November 5, Manon broke her silence and suddenly appeared to say hello. What does this mean? Probably nothing, but you never know for sure. Now you can ask if you are not part of the fandom . Although it's interesting, they canceled several shows just because one girl couldn't perform. Aren't there six of them? What happened to the \"show must go on\" rule? Well , if you want to learn more about the history of Catseye, you can watch my other video about them that I made a while ago. But, in essence, yes. So, Catseye initially debuted as a group of six members: Megan, Manon, Daniela, Yunche, Lara, and Sofia. On February 20, 2026, Manon, one of the participants, went on indefinite leave. I was genuinely shocked when I found out that this only happened in February of this year. It seems like an eternity has passed since Manon went on vacation, but yes, it was very shocking to me. Less than a year has passed since then . Oh, how quickly time flies. But also on August 7, 2026, Sofia, another participant, also went on vacation. So right now, as I record this video, and for the next few months, the official Catseye lineup is four girls. This is their most complete composition. At first there were six of them, and now there are four. So I do n't know if you've seen the video or the photo. When you see Catseye appearing with just two or three girls, sometimes it might just be an event for two or three, like a company event or a promotion, whatever they're doing there. Maybe they only booked two girls. But when they perform, usually if they appear in a lineup of two or three, it's because someone is sick or injured. I mean, now that one person is out, there are only three left, which is half of the original cast, which, you know, might raise the question: Why were there so many departures if they only debuted in the second half of 2024? And also, why were there so many illnesses and injuries? Well, regarding illnesses and injuries, there is a general understanding that these girls are definitely overworked. I mean, they're talking about 8- hour rehearsals, interviews, red carpets, fashion shows, tours, music festivals, collaborations, advertising campaigns. You can't escape Catseye even if you wanted to. And this is kind of their marketing strategy. With such a busy schedule, it's only natural that their bodies may not be able to cope due to pressure, stress, anxiety, and complete exhaustion. This is not sustainable for anyone. And Catseye's plans seem to only get bigger and more intense. Regarding interruptions in activity , let's look at them in a little more detail . The official statement they made regarding Manon's hiatus in February read: After candid and thoughtful conversations, we are announcing that Manon is taking a temporary break from group activities to focus on her health and well-being. We fully support this decision. CATSEYE continues to support each other and the fans, who are above all else for us . The group will continue with scheduled activities during this time, and we look forward to reuniting when the time is right. Thank you to our \"icons\" for your unwavering love, patience, and understanding. After that, Manon added her own message: \"I want you to hear it from me.\" \"I'm healthy, I'm fine, and I take care of myself.\" Thank you for your concern. Sometimes things don't turn out the way we planned, but I believe in a better outcome. Thank you for supporting me. I love you endlessly and can't wait for our meeting. It was interesting for me personally to come back to this because I was secretly convinced, given the various theories, that Manon's break was largely her own decision. I thought so because I thought HYBE x Geffen—not sure if I should pronounce it \" x\" as in \"Hunter x Hunter\"—really wanted her in the group. I will say \"x\". Sorry if that's wrong. So, I was convinced that HYBE x Geffen desperately wanted her in the group. They specifically found her, someone with no industry experience, gave her private training, and debuted her, despite gaps in training and development. I know the documentary isn't necessarily reliable, but I'm pretty sure she really missed a lot of rehearsals. You know, correct me if I'm wrong. So, from my perspective, it didn't make sense to do all this just to send her on indefinite leave. However, reading those messages, it seems that Manon did not want to leave the group. So I understand where the confusion comes from when people have different opinions on this. A few months later, Manon said: \" Thank you so much for all the love and support you send me.\" I am so grateful for the patience and kindness everyone has shown during this time. We are having positive conversations with HYBE x Geffen and I feel supported. I am happy and healthy. I will share the news soon. Thank you for always being there for me. Fast forward to August, the official statement regarding Sofia's hiatus, well, her temporary leave, was this: We are very sorry to announce that Sofia will be temporarily unable to participate in upcoming promotional events. We understand how much the \"icons \" were waiting for Sofia to appear on stage, but her mental health and well-being should be the priority. Sofia is receiving comprehensive support, and after careful consultation with medical professionals, she has been advised to take time for extended rest and treatment to fully recover. While Sofia herself is eager to perform alongside the participants, the health , safety, and long-term well-being of our artists will always be our highest priority. We will continue to closely monitor her progress and support her along the way. We plan to reassess her condition in September and share updated information with fans at that time. We sincerely appreciate your understanding and continued support for Sofia, and we look forward to her return to Cat's Eye. Now, comparing these messages one by one, this message about Sophia and the message from Manon—it's like heaven and earth to me. As for Manon, they immediately used the “G- word”—a break in activities—and stated that they fully supported her decision to step away from the business, with little explanation as to why. And they added that, they said, we could work together again when the time was right. This doesn't give me any hope for her quick return. You know, unlike the report about Sofia, where they seem to say: yes, in essence , we are forcing Sofia to take a break after consulting with doctors, and there is no mention of any pause in activity. And it seems to me that Sophia's answer is also different from Manon's answer. She shared on Instagram Stories: \"My heart is breaking from having to miss so much.\" You know how much I love being on stage, performing, and sharing these moments with you. This decision was not easy, but I am learning that health should come first . I understand that if I don't take care of my mind and body now, I won't be able to do what I love most for as long . Thank you for being so patient, understanding, and always giving me so much love . This means more to me than I can put into words. I promise I will do my best to get through this, recover properly, and come back stronger. In the meantime, please be kind and give Cat's Eye all your love while we fulfill our promise to be with you in everything we do. In the meantime, I will be here, as one of the icons, with all of you. See you soon. Then, as promised, the company provided updated information in September. We want to share some news regarding Sofia's upcoming schedule. Sofia is focused on her well-bein",
+  "video_id": "kwI2EX_PJNw",
+  "vtt_file": "kwI2EX_PJNw.en.vtt"
+}

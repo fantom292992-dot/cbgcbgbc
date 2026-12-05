@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCd76Dn8uJH8jq9xzhB9QbJA",
+  "channel_name": "PADLOX",
+  "channel_url": "https://www.youtube.com/channel/UCd76Dn8uJH8jq9xzhB9QbJA",
+  "channel_handle": "@PADLOX13",
+  "primary_niche": "monte-carlo-simulations",
+  "niches_seen": [
+    "monte-carlo-simulations"
+  ],
+  "subscriber_count": 2840,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 23,
+  "videos_tab_count": 3,
+  "shorts_tab_count": 20,
+  "median_views": 11000,
+  "mean_views": 54143.5,
+  "max_views": 305000,
+  "min_views": 1600,
+  "outlier_hits_2x_median": 8,
+  "outlier_hits_2x_subs": 19,
+  "strong_hits_20k": 8,
+  "strong_hits_100k": 4,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 180844,
+  "best_views_to_subs": 63.677,
+  "recent_videos": [
+    {
+      "video_id": "663TEoNnO-Q",
+      "title": "Verity’s Most Satisfying Physics Simulations | 11 Minutes Non-Stop",
+      "url": "https://www.youtube.com/watch?v=663TEoNnO-Q",
+      "view_count": 180000,
+      "duration_sec": 676,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Q7v8nyHyFD0",
+      "title": "Verity at 100% Air?! | 11 Minutes of the Most Satisfying 3D Physics Simulations | ASMR",
+      "url": "https://www.youtube.com/watch?v=Q7v8nyHyFD0",
+      "view_count": 197000,
+      "duration_sec": 683,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-WBrhuI5bMI",
+      "title": "Verity at 1000% Softness?! | The Best 3D Physics Simulations ASMR",
+      "url": "https://www.youtube.com/watch?v=-WBrhuI5bMI",
+      "view_count": 305000,
+      "duration_sec": 697,
+      "tab": "videos"
+    },
+    {
+      "video_id": "IOQ-VKQfbc8",
+      "title": "Verity vs Tight Squeezing Stars 😬⭐",
+      "url": "https://www.youtube.com/shorts/IOQ-VKQfbc8",
+      "view_count": 1700,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "MFH6u3_J9Tg",
+      "title": "Lovity at 0% vs 100% Softness 😳",
+      "url": "https://www.youtube.com/shorts/MFH6u3_J9Tg",
+      "view_count": 1600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "FAE13XBxR94",
+      "title": "Suzy Says vs 6 Materials 😱 | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/FAE13XBxR94",
+      "view_count": 2500,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "j0Bhr_LH5pA",
+      "title": "Verity vs Tower: 1–1000 KG 💥 | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/j0Bhr_LH5pA",
+      "view_count": 19000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "jc9MTUH4rkM",
+      "title": "Lovity vs Glass 🤯 1 → 1,000,000 Faces!",
+      "url": "https://www.youtube.com/shorts/jc9MTUH4rkM",
+      "view_count": 8400,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "CNK6Vc0zSV8",
+      "title": "O Algo Keys vs Hydraulic Press 🔑😱 SOFT 30% → 1000% #Shorts",
+      "url": "https://www.youtube.com/shorts/CNK6Vc0zSV8",
+      "view_count": 256000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "bKjyb_6nXic",
+      "title": "Nokia vs 1,000 Hammer Hits 🔨 Satisfying Destruction | ASMR",
+      "url": "https://www.youtube.com/shorts/bKjyb_6nXic",
+      "view_count": 9100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "iJeZCyOqBUA",
+      "title": "Verity vs Vacuum Pressure 😱 0.1 → 10 | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/iJeZCyOqBUA",
+      "view_count": 15000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "jkAMQURuLG4",
+      "title": "Lovity vs 6 Tools 💖 What’s Inside? | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/jkAMQURuLG4",
+      "view_count": 10000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "Fbkgub0InT4",
+      "title": "Lovity vs 1000 Pressure 😱 Will She Escape? | ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/Fbkgub0InT4",
+      "view_count": 9100,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "2u8Frgc7UHI",
+      "title": "iPhone 17 Pro Max vs 1,000 Hammer Hits 🔨💥 | Satisfying ASMR",
+      "url": "https://www.youtube.com/shorts/2u8Frgc7UHI",
+      "view_count": 11000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "MGGHF3BK1Kc",
+      "title": "Roblox Noob Fart Power: 25% to 1000% 💨 | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/MGGHF3BK1Kc",
+      "view_count": 6900,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "ptSIiIV1Tpo",
+      "title": "Verity vs Train 🚂 Which Armor Wins? | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/ptSIiIV1Tpo",
+      "view_count": 4600,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "6EFVLE-rB4I",
+      "title": "Verity vs 100 Blades 😱 Only a Smile Survives! #Shorts",
+      "url": "https://www.youtube.com/shorts/6EFVLE-rB4I",
+      "view_count": 33000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "GvbXxJLYEzw",
+      "title": "Falsity vs Vacuum Cleaner 😱 67% → OVER 9000% | ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/GvbXxJLYEzw",
+      "view_count": 7200,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "gTOEQPRN2Zw",
+      "title": "Will It Hold? 😱 Lovity vs Minecraft Blocks | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/gTOEQPRN2Zw",
+      "view_count": 31000,
+      "duration_sec": null,
+      "tab": "shorts"
+    },
+    {
+      "video_id": "3l1z93ekt_E",
+      "title": "Kirby vs 10,000 Brushes 🫧 | Satisfying ASMR #Shorts",
+      "url": "https://www.youtube.com/shorts/3l1z93ekt_E",
+      "view_count": 74000,
+      "duration_sec": null,
+      "tab": "shorts"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:54Z",
+  "data_source": "youtube_public_ytdlp"
+}

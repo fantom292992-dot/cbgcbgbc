@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 463,
+  "word_count": 2990,
+  "words_per_minute": 170.0,
+  "hook_0_3s": "Picture the most dangerous animal in the deep sea.",
+  "hook_3_5s": "deep sea. 52 ft long, up to 50 tons, with a head",
+  "hook_5_10s": "52 ft long, up to 50 tons, with a head that takes up as much as a third of its body. It eats about a ton of food every day,",
+  "hook_10_30s": "It eats about a ton of food every day, and it hunts in total darkness using the loudest sound any animal makes. Its skin is covered in round scars left by the suckers of giant squid. Almost nothing alive will go near a full-grown male sperm whale. Here's the question. If you drop this animal into every ocean earth has ever had, would it still be",
+  "hook_30_60s": "If you drop this animal into every ocean earth has ever had, would it still be king? Because the crown already has a crack in it. In October of 1997, about 80 miles off Central California, researchers watched nine sperm whales form a tight circle at the surface, [music] heads in, tails out. Around them were roughly 35 killer whales. For at [music] least 4 hours, the orcas charged in waves, wounded, backed off, and came again. One sperm whale was killed and dragged away. The team behind the report in",
+  "cues_sample": [
+    {
+      "start": 2.09,
+      "end": 2.1,
+      "text": "Picture the most dangerous animal in the"
+    },
+    {
+      "start": 2.1,
+      "end": 3.39,
+      "text": "deep sea."
+    },
+    {
+      "start": 3.4,
+      "end": 7.19,
+      "text": "52 ft long, up to 50 tons, with a head"
+    },
+    {
+      "start": 7.2,
+      "end": 8.89,
+      "text": "that takes up as much as a third of its"
+    },
+    {
+      "start": 8.9,
+      "end": 9.99,
+      "text": "body."
+    },
+    {
+      "start": 10.0,
+      "end": 12.39,
+      "text": "It eats about a ton of food every day,"
+    },
+    {
+      "start": 12.4,
+      "end": 14.69,
+      "text": "and it hunts in total darkness using the"
+    },
+    {
+      "start": 14.7,
+      "end": 17.79,
+      "text": "loudest sound any animal makes. Its skin"
+    },
+    {
+      "start": 17.8,
+      "end": 19.79,
+      "text": "is covered in round scars left by the"
+    },
+    {
+      "start": 19.8,
+      "end": 21.89,
+      "text": "suckers of giant squid."
+    },
+    {
+      "start": 21.9,
+      "end": 23.79,
+      "text": "Almost nothing alive will go near a"
+    },
+    {
+      "start": 23.8,
+      "end": 26.39,
+      "text": "full-grown male sperm whale."
+    },
+    {
+      "start": 26.4,
+      "end": 27.79,
+      "text": "Here's the question."
+    },
+    {
+      "start": 27.8,
+      "end": 30.09,
+      "text": "If you drop this animal into every ocean"
+    },
+    {
+      "start": 30.1,
+      "end": 32.29,
+      "text": "earth has ever had, would it still be"
+    },
+    {
+      "start": 32.3,
+      "end": 33.29,
+      "text": "king?"
+    },
+    {
+      "start": 33.3,
+      "end": 35.29,
+      "text": "Because the crown already has a crack in"
+    },
+    {
+      "start": 35.3,
+      "end": 36.39,
+      "text": "it."
+    },
+    {
+      "start": 36.4,
+      "end": 39.49,
+      "text": "In October of 1997, about 80 miles off"
+    },
+    {
+      "start": 39.5,
+      "end": 41.79,
+      "text": "Central California, researchers watched"
+    },
+    {
+      "start": 41.8,
+      "end": 43.99,
+      "text": "nine sperm whales form a tight circle at"
+    },
+    {
+      "start": 44.0,
+      "end": 46.09,
+      "text": "the surface, [music] heads in, tails"
+    },
+    {
+      "start": 46.1,
+      "end": 46.99,
+      "text": "out."
+    },
+    {
+      "start": 47.0,
+      "end": 49.19,
+      "text": "Around them were roughly 35 killer"
+    },
+    {
+      "start": 49.2,
+      "end": 50.29,
+      "text": "whales."
+    },
+    {
+      "start": 50.3,
+      "end": 52.19,
+      "text": "For at [music] least 4 hours, the orcas"
+    },
+    {
+      "start": 52.2,
+      "end": 55.19,
+      "text": "charged in waves, wounded, backed off,"
+    },
+    {
+      "start": 55.2,
+      "end": 56.59,
+      "text": "and came again."
+    },
+    {
+      "start": 56.6,
+      "end": 58.49,
+      "text": "One sperm whale was killed and dragged"
+    },
+    {
+      "start": 58.5,
+      "end": 60.79,
+      "text": "away. The team behind the report in"
+    },
+    {
+      "start": 60.8,
+      "end": 63.59,
+      "text": "Marine Mammal Science in 2001 thought"
+    },
+    {
+      "start": 63.6,
+      "end": 66.09,
+      "text": "several others wouldn't survive. Let's"
+    },
+    {
+      "start": 66.1,
+      "end": 68.69,
+      "text": "test them. We're taking one adult male,"
+    },
+    {
+      "start": 68.7,
+      "end": 71.29,
+      "text": "no pod, no time to adapt, and dropping"
+    },
+    {
+      "start": 71.3,
+      "end": 74.09,
+      "text": "him into 10 oceans across half a billion"
+    },
+    {
+      "start": 74.1,
+      "end": 75.29,
+      "text": "years."
+    },
+    {
+      "start": 75.3,
+      "end": 77.39,
+      "text": "None of this ever happened, which means"
+    },
+    {
+      "start": 77.4,
+      "end": 79.39,
+      "text": "every verdict is our own reasoning from"
+    },
+    {
+      "start": 79.4,
+      "end": 81.29,
+      "text": "the fossils, and you're welcome to argue"
+    },
+    {
+      "start": 81.3,
+      "end": 83.69,
+      "text": "with it. A crown means he runs that"
+    },
+    {
+      "start": 83.7,
+      "end": 86.79,
+      "text": "ocean. A pass means he gets out alive. A"
+    },
+    {
+      "start": 86.8,
+      "end": 88.99,
+      "text": "skull means you can probably work it out"
+    },
+    {
+      "start": 89.0,
+      "end": 91.49,
+      "text": "yourself. [music] He gets one advantage,"
+    },
+    {
+      "start": 91.5,
+      "end": 93.49,
+      "text": "and you should keep an eye on it. He can"
+    },
+    {
+      "start": 93.5,
+      "end": 96.79,
+      "text": "dive past 7,000 ft for up to 2 hours,"
+    },
+    {
+      "start": 96.8,
+      "end": 98.79,
+      "text": "and in every ocean we'll ask the same"
+    },
+    {
+      "start": 98.8,
+      "end": 101.49,
+      "text": "thing. When it goes wrong, can the deep"
+    },
+    {
+      "start": 101.5,
+      "end": 102.69,
+      "text": "save him?"
+    },
+    {
+      "start": 102.7,
+      "end": 105.29,
+      "text": "We start 500 million years ago, and it"
+    },
+    {
+      "start": 105.3,
+      "end": 108.79,
+      "text": "goes wrong fast. This is the Cambrian."
+    },
+    {
+      "start": 108.8,
+      "end": 110.59,
+      "text": "If you stood on land here, you'd see"
+    },
+    {
+      "start": 110.6,
+      "end": 113.09,
+      "text": "bare rock and nothing else, not one"
+    },
+    {
+      "start": 113.1,
+      "end": 115.49,
+      "text": "blade of grass. All of life is in the"
+    },
+    {
+      "start": 115.5,
+      "end": 117.69,
+      "text": "water, and nearly all of it would fit in"
+    },
+    {
+      "start": 117.7,
+      "end": 120.28,
+      "text": "your hand. Trilobites crawl across the"
+    },
+    {
+      "start": 120.29,
+      "end": 122.38,
+      "text": "floor like armored pill bugs, and the"
+    },
+    {
+      "start": 122.39,
+      "end": 124.38,
+      "text": "most feared predator on earth is"
+    },
+    {
+      "start": 124.39,
+      "end": 127.28,
+      "text": "Anomalocaris. [music] It has two spiny"
+    },
+    {
+      "start": 127.29,
+      "end": 129.78,
+      "text": "grasping arms, a round mouth, and a body"
+    },
+    {
+      "start": 129.79,
+      "end": 133.08,
+      "text": "about 3 ft long, roughly a large dog."
+    }
+  ],
+  "full_text": "Picture the most dangerous animal in the deep sea. 52 ft long, up to 50 tons, with a head that takes up as much as a third of its body. It eats about a ton of food every day, and it hunts in total darkness using the loudest sound any animal makes. Its skin is covered in round scars left by the suckers of giant squid. Almost nothing alive will go near a full-grown male sperm whale. Here's the question. If you drop this animal into every ocean earth has ever had, would it still be king? Because the crown already has a crack in it. In October of 1997, about 80 miles off Central California, researchers watched nine sperm whales form a tight circle at the surface, [music] heads in, tails out. Around them were roughly 35 killer whales. For at [music] least 4 hours, the orcas charged in waves, wounded, backed off, and came again. One sperm whale was killed and dragged away. The team behind the report in Marine Mammal Science in 2001 thought several others wouldn't survive. Let's test them. We're taking one adult male, no pod, no time to adapt, and dropping him into 10 oceans across half a billion years. None of this ever happened, which means every verdict is our own reasoning from the fossils, and you're welcome to argue with it. A crown means he runs that ocean. A pass means he gets out alive. A skull means you can probably work it out yourself. [music] He gets one advantage, and you should keep an eye on it. He can dive past 7,000 ft for up to 2 hours, and in every ocean we'll ask the same thing. When it goes wrong, can the deep save him? We start 500 million years ago, and it goes wrong fast. This is the Cambrian. If you stood on land here, you'd see bare rock and nothing else, not one blade of grass. All of life is in the water, and nearly all of it would fit in your hand. Trilobites crawl across the floor like armored pill bugs, and the most feared predator on earth is Anomalocaris. [music] It has two spiny grasping arms, a round mouth, and a body about 3 ft long, roughly a large dog. Newer studies even suggest it preferred soft prey over hard shells. Then our whale splashes down, and he's instantly the largest animal that has ever lived. The gap between first and second place is about 49 ft. He could swallow the top predator of the entire planet by accident. The catch is that there's nothing here worth ruling. [music] He needs a ton of food a day, and you could clear a whole bay of Anomalocaris and still not cover breakfast. The air is a problem, too. One model in Nature Communications in 2018 puts Cambrian oxygen between 2 and 11% against 21 today. Other estimates run higher, and scientists still argue about it, but every breath you took here would feel thin. His escape route is useless as well because the deep is where he goes for squid, and squid don't exist yet. The biggest animal on earth slowly starves, king of absolutely everything. Verdict? Skull. What he needs is food with some weight to it. Does waiting 50 million years help? It does. The seas are high now, spilling across the edges of the continents, and a huge landmass called Gondwana sits right over the South Pole. Remember that because it's coming back. For the first time, something in the water looks like a meal. Picture a relative of the squid living inside a long, straight shell, basically an ice cream cone with tentacles. The largest of these was Endoceras. You might have heard these things reach 30 ft. That number comes from a secondhand report in 1955. The shell was destroyed in the field and never photographed, which is a very convenient way to lose your best fossil. The best estimate from a 2015 study led by Christian Klug is closer to 19 ft, about the length of a pickup truck. The bad news is the weight. A 2025 study put the biggest ones at around 220 pounds, one heavy human, and a good part of that is shell. In other words, it's like ordering a foot long and getting mostly wrapper. He'd need at least nine of the largest cones on Earth every single day. He can find them with his clicks, and nothing here can hurt him, but you can't run an animal this size on snacks. Then the ice comes. It spreads out from Gondwana. The sea drops by about 500 feet, and nearly 85% of marine species disappear. Verdict, a pass, and he's lost some weight. We'll jump past the Silurian where nothing can trouble him. What finally grows big enough to fight back? Fish. We're 360 million years ago now, and the land has changed. The first real forests are growing, and their deep roots are breaking down rock. One team thinks the soil washing off the land fed algae blooms that stripped oxygen from the water, though other researchers aren't convinced. Keep that in mind. In the sea, this is the age of fishes, and one fish sits at the top of every list you've ever seen. Dunkleosteus has a head wrapped in plates of bone, and instead of teeth, it has sharp, bony blades. A 2006 study by Philip Anderson and Mark Westneat in Biology Letters put its bite at about 1,100 pounds of force. For decades, it was described as up to 33 feet long. Then in 2023, Russell Engelman ran the numbers properly in the journal Diversity. The typical adult came out around 11 feet, the biggest around 13. It turns out it was short, chunky, and about as heavy as a 15-foot great white. The most feared fish in the world fits along our whale's body four times. Its armor covers only the front, which leaves him looking at a soft tail attached to a very angry helmet. Nothing here can stop him, and for the first time, there are real fish to eat. [music] Verdict, Crown. Then the ocean itself starts to choke, and by the end of the Devonian, the armored fish are gone. Three oceans in, the score is one skull, one pass, and one crown. Who takes over the empty throne? Sharks, or at least things that looked like sharks. 300 million years ago, vast swamp forests are turning into coal, and the continents are crushing together into Pangea. Models put oxygen at 25 to 30% and you can see it in the insects. Dragonflies here have wingspans of 2 and 1/2 ft, which is a lot of dragonfly. In the sea, the strangest teeth in history are on display. Edestus, more than 22 ft long, has a single row of blades in each jaw, like a giant pair of garden shears. Helicoprion, at 20 to 25 ft, grew its lower teeth in a spiral. In 2013, a teen led by Leif Tapanila showed the whole spiral sat inside the lower jaw with no teeth on top at all. Neither animal was a true shark. They were closer to today's ratfish. Tapanila thinks that saw was good for slicing squid, which makes Helicoprion the first animal here going after his dinner. Sperm whales eat sharks and skates today, and you can guess what a sea full of soft 20-ft fish looks like to him. Verdict? Crown. And his easiest one yet. Let him enjoy it. About 252 million years ago, giant eruptions warmed the tropical seas by at least 18° Fahrenheit and drained the oxygen from the water. A 2018 study in Science led by Justin Penn blames that combination. Up to 90% of marine species vanish. He keeps the crown because that's the last sliver of a very long reign, but nothing is left to rule. What crawls out of the biggest disaster ever? Something that used to walk. Pangea is one giant landmass. [music] The old reefs are gone, and ammonites, coiled relatives of the squid, are filling the empty sea. Then reptiles come back to the water, and these ones turn into giants almost overnight. In 2021, a team led by Martin Sander published a skull from the mountains of Nevada in the journal Science. Cymbospondylus youngorum lived about 246 million years ago. It stretched past 55 ft and carried a 6 and 1/2 ft skull, longer than most people are tall. It got that big roughly 3 million years after its ancestors took to the water, and whales took far longer to do the same. For the first time in this video, you have to say something uncomfortable. Our whale may not be the biggest animal in the water. You're probably expecting a fight, but here's what actually happens. This ichthyosaur seems to have grown huge on ammonites and small eel-like animals. It isn't looking for a 50-ton whale, and he isn't looking for a reptile full of bones. He goes down for his dinner, it hunts higher up, and both of them have to come up for air. Two of the largest animals alive look each other over, do the math, and leave. Verdict, a pass, and you're allowed to feel a little cheated. A truce only lasts until something shows up that actually wants a fight. Who wants one? The pliosaurs. [music] Pangea is finally tearing apart, and the first crack of what will become the Atlantic is opening up. The sea is packed [music] with ammonites and fish. The top of it belongs to reptiles with four huge flippers and a head like a crocodile that never stopped growing. On the Arctic island of Svalbard, a team from the University of Oslo dug up one so big that the headlines called it Predator X and promised 50 ft. When Espen Knutsen's team published in 2012, the number fell to between 33 and [music] 42. Its skull alone ran up to 8 ft, about the length of a sofa. For the first time since we started, something in the water is looking at our whale and seeing food. Think about that for a second. He's heavier, but he has teeth in only one jaw, and he has to surface to breathe. He does something you haven' seen him do yet. He runs [music] straight down. And here, at last, the trick pays off. A pliosaur breathes air as well, and nothing suggests it could chase him to [music] 7,000 ft. He waits in the dark, finds his dinner down there, and comes up somewhere else. Verdict? A pass, but only because he could leave. That's two crowns, three passes, [music] and one skull. And he just spent an entire ocean being hunted. When does he finally get to be the monster? Right now. 80 million years ago, a shallow sea splits North America in two. This is the ocean of mosasaurs, giant marine lizards with a second row of teeth on the roof of the mouth placed to stop prey backing out. Mosasaurus hoffmannii is the biggest, and depending on which study you read, it reached anywhere from 36 to 59 ft. The one weight estimate we have is around 11 tons, about a quarter of our whale. It would still be a terrible thing to meet at the surface, but for once, something that size has to think twice. The real reason this ocean is different came out in 2026. Yasuhiro Iba's team in Japan published 27 fossil jaws in Science and described giant finned octopuses from the Cretaceous. The biggest, may have reached 62 ft, and the press called it a real kraken. The low end of that estimate is 23 ft, and other researchers warn it may have stayed under 33. Either way, remember those round scars? This one is personal. Every other ocean asked him to do something new. This one just asks him to do his job, down in the dark, with his clicks, against the kind of animal he's eaten his whole life. Some sperm whales have been found with as many as 18,000 squid beaks in their stomachs, which tells you how he feels about this. For once, the kraken is the one being hunted. Verdict? Crown. Then an asteroid hits, [music] and the mosasaurs go with it. The sea is empty again. Who fills it this time? His own family. 40 million years ago, a shallow sea covers what's now the Egyptian desert. And today, you can walk among the skeletons. It's called the Valley of the Whales, and about a thousand animals have been identified there. [music] The strangest part is the legs. These whales still have tiny hind legs with ankles [music] and feet, no bigger than your arm, leftover from ancestors that walked on land. The top hunter is Basilosaurus. Scientists first mistook it for a giant reptile and gave it a name meaning king lizard. That makes it the first animal in this video with king in its name, and it's neither a king nor a lizard. It's about 50 ft long and built like a serpent. In 2015, Eric Snively's team estimated its bite in PLOS 1 at more than 3,600 lb of force. At the time, that",
+  "video_id": "4s4P9alhh0E",
+  "vtt_file": "4s4P9alhh0E.en.vtt"
+}

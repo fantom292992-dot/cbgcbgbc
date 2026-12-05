@@ -1,0 +1,26 @@
+{
+  "transcript_status": "available",
+  "cue_count": 2,
+  "word_count": 10,
+  "words_per_minute": 0.8,
+  "hook_0_3s": "",
+  "hook_3_5s": "",
+  "hook_5_10s": "",
+  "hook_10_30s": "",
+  "hook_30_60s": "",
+  "cues_sample": [
+    {
+      "start": 445.69,
+      "end": 445.69,
+      "text": "China, Russia, Australia, Canada, United"
+    },
+    {
+      "start": 445.69,
+      "end": 617.89,
+      "text": "States, Ghana, Peru, Mexico, Indonesia"
+    }
+  ],
+  "full_text": "China, Russia, Australia, Canada, United States, Ghana, Peru, Mexico, Indonesia",
+  "video_id": "gY5vJIIN_Qo",
+  "vtt_file": "gY5vJIIN_Qo.en.vtt"
+}

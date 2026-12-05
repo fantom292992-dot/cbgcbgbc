@@ -1,0 +1,2617 @@
+{
+  "verified_policies": {
+    "verified_date": "2026-12-05",
+    "ypp_tiers": {
+      "tier_1_early_access": {
+        "name": "Expanded YouTube Partner Program (Fan Funding & Shopping)",
+        "subscribers": 500,
+        "recent_uploads_90d": 3,
+        "watch_hours_365d": 3000,
+        "or_shorts_views_90d": 3000000,
+        "unlocks": [
+          "Channel Memberships",
+          "Super Chat",
+          "Super Stickers",
+          "Super Thanks",
+          "YouTube Shopping"
+        ],
+        "includes_ad_revenue": false,
+        "source_url": "https://support.google.com/youtube/answer/13429240?hl=en"
+      },
+      "tier_2_full_monetization": {
+        "name": "Full YouTube Partner Program (Watch Page & Shorts Feed Ads + Premium)",
+        "subscribers": 1000,
+        "watch_hours_365d": 4000,
+        "or_shorts_views_90d": 10000000,
+        "unlocks": [
+          "Watch Page Ads (55% creator share)",
+          "Shorts Feed Ads (45% of allocated creator pool)",
+          "YouTube Premium Revenue",
+          "All Tier 1 Features"
+        ],
+        "includes_ad_revenue": true,
+        "source_url": "https://support.google.com/youtube/answer/72851?hl=en"
+      }
+    },
+    "baseline_requirements": [
+      "Follow all YouTube channel monetization policies",
+      "Live in an eligible country/region where YPP is available",
+      "No active Community Guidelines strikes",
+      "2-Step Verification turned on for Google Account",
+      "Advanced features access enabled on YouTube",
+      "Active AdSense for YouTube account linked"
+    ],
+    "key_policies": {
+      "reused_content": {
+        "summary": "Repurposing third-party clips/media without significant original commentary, critique, narrative transformation, or educational/entertainment value is ineligible for YPP—even with copyright permission or Creative Commons.",
+        "source_url": "https://support.google.com/youtube/answer/1311392?hl=en"
+      },
+      "inauthentic_content": {
+        "former_name": "Repetitious content",
+        "summary": "Mass-produced, heavily templated, or automated content with minimal human creative variation (e.g., generic slideshows, scrolling text, automated AI loops) is ineligible for YPP.",
+        "source_url": "https://support.google.com/youtube/answer/1311392?hl=en"
+      },
+      "altered_or_synthetic_ai_disclosure": {
+        "summary": "Creators must toggle 'Yes' on Altered or Synthetic Content in YouTube Studio when realistic content depicts a real person's face/voice synthetically (e.g. Higgsfield face-swap on real footage if representing a real person or realistic unoccurred events) or alters real places/events. Production assistance (scripts, captions, color, stylized/clearly non-realistic 3D animation) does not require disclosure. Disclosure does not block monetization.",
+        "source_url": "https://support.google.com/youtube/answer/14328491?hl=en"
+      },
+      "under_18_adsense_requirement": {
+        "summary": "AdSense for YouTube publishers must be at least 18 years old. Creators under 18 can participate in YPP only by having an adult parent or legal guardian create, own, verify, and link an AdSense for YouTube account in the adult's own name (receiving payouts until the creator turns 18).",
+        "source_url": "https://support.google.com/adsense/answer/14230?hl=en"
+      },
+      "shorts_monetization_share": {
+        "summary": "Shorts Feed ad revenue is pooled per country, music licensing costs are deducted when tracks are used, and creators receive 45% of their allocated creator pool share. Shorts views do not count toward the 4,000 long-form watch hours requirement, and vice versa.",
+        "source_url": "https://support.google.com/youtube/answer/12504220?hl=en"
+      }
+    }
+  },
+  "shorts_vs_long_form_comparison": {
+    "shorts_ypp_benchmark": {
+      "tier1_month": 3,
+      "tier2_month": null,
+      "trajectory": [
+        {
+          "month": 1,
+          "monthly_views": 798000,
+          "cumulative_views": 798000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 798000,
+          "cumulative_subs": 1756
+        },
+        {
+          "month": 2,
+          "monthly_views": 1254000,
+          "cumulative_views": 2052000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 2052000,
+          "cumulative_subs": 4515
+        },
+        {
+          "month": 3,
+          "monthly_views": 1710000,
+          "cumulative_views": 3762000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 3762000,
+          "cumulative_subs": 8277
+        },
+        {
+          "month": 4,
+          "monthly_views": 2052000,
+          "cumulative_views": 5814000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 5016000,
+          "cumulative_subs": 12791
+        },
+        {
+          "month": 5,
+          "monthly_views": 2280000,
+          "cumulative_views": 8094000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 6042000,
+          "cumulative_subs": 17807
+        },
+        {
+          "month": 6,
+          "monthly_views": 2394000,
+          "cumulative_views": 10488000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 6726000,
+          "cumulative_subs": 23074
+        },
+        {
+          "month": 7,
+          "monthly_views": 2508000,
+          "cumulative_views": 12996000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 7182000,
+          "cumulative_subs": 28592
+        },
+        {
+          "month": 8,
+          "monthly_views": 2622000,
+          "cumulative_views": 15618000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 7524000,
+          "cumulative_subs": 34360
+        },
+        {
+          "month": 9,
+          "monthly_views": 2736000,
+          "cumulative_views": 18354000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 7866000,
+          "cumulative_subs": 40379
+        },
+        {
+          "month": 10,
+          "monthly_views": 2850000,
+          "cumulative_views": 21204000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 8208000,
+          "cumulative_subs": 46649
+        },
+        {
+          "month": 11,
+          "monthly_views": 2964000,
+          "cumulative_views": 24168000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 8550000,
+          "cumulative_subs": 53170
+        },
+        {
+          "month": 12,
+          "monthly_views": 3078000,
+          "cumulative_views": 27246000,
+          "cumulative_watch_hours": 0.0,
+          "rolling_90d_shorts_views": 8892000,
+          "cumulative_subs": 59942
+        }
+      ]
+    },
+    "summary": "To hit Tier 2 Full Ad Monetization via Shorts requires 10,000,000 qualified Shorts views within ANY rolling 90-day window (~111,111 views/day every day for 90 days) PLUS 1,000 subscribers, and still earns ~$0.06-$0.22 RPM (45% creator pool share). By contrast, 10-16 min narrated Long-Form requires only ~50,000-65,000 total watch-page views at a 4.5-7.5 min AVD over 12 months to hit 4,000 watch hours, and earns $5.50-$16.50 RPM (55% direct ad share)."
+  },
+  "niches": [
+    {
+      "niche_slug": "extreme-survival-scenarios",
+      "niche_name": "Extreme Survival & What-If 3D Scenarios",
+      "primary_format": "Long-Form (8-15 min) + Modular Shorts Funnel",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 4.2,
+        "long_form_moderate": 6.8,
+        "long_form_optimistic": 10.5,
+        "shorts_conservative": 0.06,
+        "shorts_moderate": 0.12,
+        "shorts_optimistic": 0.22,
+        "provenance": "estimate (Tier-1 US/UK/CA/AU edutainment RPM range anchored to public industry benchmarks)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 630,
+        "moderate_monthly_usd": 2720,
+        "optimistic_monthly_usd": 10500,
+        "assumptions": "Assumes 150k / 400k / 1.0M monthly Tier-1 long-form views after establishing repeatability; excludes Shorts bonus."
+      },
+      "safety_score": 8.5,
+      "safety_factors": {
+        "copyright_exposure": "Low (100% original 3D/2D scenes & charts)",
+        "third_party_footage_reliance": "None to Minimal (optional fossil/news photo citations)",
+        "original_narration": "Yes (creator's own English voice at ~165-171 WPM)",
+        "original_scripting": "Yes (custom survival rules, day-by-day escalation)",
+        "original_animation": "Yes (Blender low-poly / stylized 2D + Remotion HUD)",
+        "transformative_contribution": "Very High (original scenario simulation & educational physics/biology)",
+        "repetitiveness_risk": "Low (each survival constraint creates distinct mechanics)",
+        "reused_content_risk": "Very Low",
+        "inauthentic_content_risk": "Very Low when narrated",
+        "ai_disclosure_needed": "No for stylized 3D/2D; Yes ONLY if realistic synthetic video/Higgsfield face-swap of real events/people is used"
+      },
+      "safety_remediation": [
+        "Keep violence cartoonish/clinical (oxygen bars, 'skull/pass' icons like Mr. Extinct) rather than graphic gore to avoid limited-ad yellow icons.",
+        "Pair Shorts strictly as vertical cutdowns/teasers linked via 'Related Video' to 8+ min long-form episodes so Shorts do not cannibalize AdSense RPM."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Long-Form Primary (8 uploads/month, 10-min avg, 4.8-min AVD, 6.5 subs per 1k views)",
+        "pessimistic": {
+          "assumptions": "8 uploads/mo @ 4,500 median views/video, 4.2 min AVD, 5.0 subs/1k views",
+          "tier1_month": 5,
+          "tier2_month": 7,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 12600,
+              "cumulative_views": 12600,
+              "cumulative_watch_hours": 882.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 63
+            },
+            {
+              "month": 2,
+              "monthly_views": 19800,
+              "cumulative_views": 32400,
+              "cumulative_watch_hours": 2268.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 162
+            },
+            {
+              "month": 3,
+              "monthly_views": 27000,
+              "cumulative_views": 59400,
+              "cumulative_watch_hours": 4158.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 297
+            },
+            {
+              "month": 4,
+              "monthly_views": 32400,
+              "cumulative_views": 91800,
+              "cumulative_watch_hours": 6426.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 459
+            },
+            {
+              "month": 5,
+              "monthly_views": 36000,
+              "cumulative_views": 127800,
+              "cumulative_watch_hours": 8946.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 639
+            },
+            {
+              "month": 6,
+              "monthly_views": 37800,
+              "cumulative_views": 165600,
+              "cumulative_watch_hours": 11592.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 828
+            },
+            {
+              "month": 7,
+              "monthly_views": 39600,
+              "cumulative_views": 205200,
+              "cumulative_watch_hours": 14364.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1026
+            },
+            {
+              "month": 8,
+              "monthly_views": 41400,
+              "cumulative_views": 246600,
+              "cumulative_watch_hours": 17262.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1233
+            },
+            {
+              "month": 9,
+              "monthly_views": 43200,
+              "cumulative_views": 289800,
+              "cumulative_watch_hours": 20286.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1449
+            },
+            {
+              "month": 10,
+              "monthly_views": 45000,
+              "cumulative_views": 334800,
+              "cumulative_watch_hours": 23436.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1674
+            },
+            {
+              "month": 11,
+              "monthly_views": 46800,
+              "cumulative_views": 381600,
+              "cumulative_watch_hours": 26712.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1908
+            },
+            {
+              "month": 12,
+              "monthly_views": 48600,
+              "cumulative_views": 430200,
+              "cumulative_watch_hours": 30114.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2151
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "8 uploads/mo @ 14,000 median views/video (below Mr. Extinct 32k & What1fy 51.5k medians), 4.8 min AVD, 6.5 subs/1k views",
+          "tier1_month": 2,
+          "tier2_month": 3,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 39200,
+              "cumulative_views": 39200,
+              "cumulative_watch_hours": 3136.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 255
+            },
+            {
+              "month": 2,
+              "monthly_views": 61600,
+              "cumulative_views": 100800,
+              "cumulative_watch_hours": 8064.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 655
+            },
+            {
+              "month": 3,
+              "monthly_views": 84000,
+              "cumulative_views": 184800,
+              "cumulative_watch_hours": 14784.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1201
+            },
+            {
+              "month": 4,
+              "monthly_views": 100800,
+              "cumulative_views": 285600,
+              "cumulative_watch_hours": 22848.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1856
+            },
+            {
+              "month": 5,
+              "monthly_views": 112000,
+              "cumulative_views": 397600,
+              "cumulative_watch_hours": 31808.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2584
+            },
+            {
+              "month": 6,
+              "monthly_views": 117600,
+              "cumulative_views": 515200,
+              "cumulative_watch_hours": 41216.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3348
+            },
+            {
+              "month": 7,
+              "monthly_views": 123200,
+              "cumulative_views": 638400,
+              "cumulative_watch_hours": 51072.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4149
+            },
+            {
+              "month": 8,
+              "monthly_views": 128800,
+              "cumulative_views": 767200,
+              "cumulative_watch_hours": 61376.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4986
+            },
+            {
+              "month": 9,
+              "monthly_views": 134400,
+              "cumulative_views": 901600,
+              "cumulative_watch_hours": 72128.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5860
+            },
+            {
+              "month": 10,
+              "monthly_views": 140000,
+              "cumulative_views": 1041600,
+              "cumulative_watch_hours": 83328.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6770
+            },
+            {
+              "month": 11,
+              "monthly_views": 145600,
+              "cumulative_views": 1187200,
+              "cumulative_watch_hours": 94976.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7716
+            },
+            {
+              "month": 12,
+              "monthly_views": 151200,
+              "cumulative_views": 1338400,
+              "cumulative_watch_hours": 107072.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 8699
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "8 uploads/mo @ 32,000 median views/video (matching Mr. Extinct observed median), 5.2 min AVD, 8.0 subs/1k views",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 89600,
+              "cumulative_views": 89600,
+              "cumulative_watch_hours": 7765.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 717
+            },
+            {
+              "month": 2,
+              "monthly_views": 140800,
+              "cumulative_views": 230400,
+              "cumulative_watch_hours": 19968.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1843
+            },
+            {
+              "month": 3,
+              "monthly_views": 192000,
+              "cumulative_views": 422400,
+              "cumulative_watch_hours": 36608.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3379
+            },
+            {
+              "month": 4,
+              "monthly_views": 230400,
+              "cumulative_views": 652800,
+              "cumulative_watch_hours": 56576.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5222
+            },
+            {
+              "month": 5,
+              "monthly_views": 256000,
+              "cumulative_views": 908800,
+              "cumulative_watch_hours": 78762.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7270
+            },
+            {
+              "month": 6,
+              "monthly_views": 268800,
+              "cumulative_views": 1177600,
+              "cumulative_watch_hours": 102058.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 9420
+            },
+            {
+              "month": 7,
+              "monthly_views": 281600,
+              "cumulative_views": 1459200,
+              "cumulative_watch_hours": 126464.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 11673
+            },
+            {
+              "month": 8,
+              "monthly_views": 294400,
+              "cumulative_views": 1753600,
+              "cumulative_watch_hours": 151978.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 14028
+            },
+            {
+              "month": 9,
+              "monthly_views": 307200,
+              "cumulative_views": 2060800,
+              "cumulative_watch_hours": 178602.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 16486
+            },
+            {
+              "month": 10,
+              "monthly_views": 320000,
+              "cumulative_views": 2380800,
+              "cumulative_watch_hours": 206336.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 19046
+            },
+            {
+              "month": 11,
+              "monthly_views": 332800,
+              "cumulative_views": 2713600,
+              "cumulative_watch_hours": 235178.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 21708
+            },
+            {
+              "month": 12,
+              "monthly_views": 345600,
+              "cumulative_views": 3059200,
+              "cumulative_watch_hours": 265130.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 24473
+            }
+          ]
+        }
+      }
+    },
+    {
+      "niche_slug": "prehistoric-paleo-3d",
+      "niche_name": "Prehistoric & Paleontology 3D Creature Survival",
+      "primary_format": "Long-Form (8-16 min) + Scale Shorts",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 5.0,
+        "long_form_moderate": 7.8,
+        "long_form_optimistic": 11.5,
+        "shorts_conservative": 0.05,
+        "shorts_moderate": 0.1,
+        "shorts_optimistic": 0.19,
+        "provenance": "estimate (Science/Nature Documentary Tier-1 US/UK/CA/AU range)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 600,
+        "moderate_monthly_usd": 2340,
+        "optimistic_monthly_usd": 9200,
+        "assumptions": "Assumes 120k / 300k / 800k monthly Tier-1 long-form views."
+      },
+      "safety_score": 9.0,
+      "safety_factors": {
+        "copyright_exposure": "Very Low (original Blender/2D creatures & biomes)",
+        "third_party_footage_reliance": "None",
+        "original_narration": "Yes (CRITICAL: narrated survival/science, NOT silent size charts!)",
+        "original_scripting": "Yes (fossil evidence + survival mechanics)",
+        "original_animation": "Yes (reusable rigged 3D/2D animal pack)",
+        "transformative_contribution": "High",
+        "repetitiveness_risk": "Moderate IF doing silent linear size comparisons (PRTK/SizeRush style); Low when framed as survival narratives",
+        "reused_content_risk": "Very Low",
+        "inauthentic_content_risk": "Low (as long as voiceover + unique ecology facts are included)",
+        "ai_disclosure_needed": "No for stylized 3D/2D paleo animation"
+      },
+      "safety_remediation": [
+        "NEVER publish silent linear size-comparison pans without voiceover—YouTube Inauthentic Content reviewers routinely flag silent sliding charts as repetitious.",
+        "Narrate paleontological biology, bite force, and oxygen/climate constraints (like Mr. Extinct / Extinction Shift)."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Long-Form Primary (8 uploads/month, 10-min avg, 5.0-min AVD)",
+        "pessimistic": {
+          "assumptions": "8 uploads/mo @ 3,800 views/video, 4.4 min AVD, 5.0 subs/1k",
+          "tier1_month": 5,
+          "tier2_month": 8,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 10640,
+              "cumulative_views": 10640,
+              "cumulative_watch_hours": 780.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 53
+            },
+            {
+              "month": 2,
+              "monthly_views": 16720,
+              "cumulative_views": 27360,
+              "cumulative_watch_hours": 2006.4,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 137
+            },
+            {
+              "month": 3,
+              "monthly_views": 22800,
+              "cumulative_views": 50160,
+              "cumulative_watch_hours": 3678.4,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 251
+            },
+            {
+              "month": 4,
+              "monthly_views": 27360,
+              "cumulative_views": 77520,
+              "cumulative_watch_hours": 5684.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 388
+            },
+            {
+              "month": 5,
+              "monthly_views": 30400,
+              "cumulative_views": 107920,
+              "cumulative_watch_hours": 7914.1,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 540
+            },
+            {
+              "month": 6,
+              "monthly_views": 31920,
+              "cumulative_views": 139840,
+              "cumulative_watch_hours": 10254.9,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 700
+            },
+            {
+              "month": 7,
+              "monthly_views": 33440,
+              "cumulative_views": 173280,
+              "cumulative_watch_hours": 12707.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 867
+            },
+            {
+              "month": 8,
+              "monthly_views": 34960,
+              "cumulative_views": 208240,
+              "cumulative_watch_hours": 15270.9,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1042
+            },
+            {
+              "month": 9,
+              "monthly_views": 36480,
+              "cumulative_views": 244720,
+              "cumulative_watch_hours": 17946.1,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1224
+            },
+            {
+              "month": 10,
+              "monthly_views": 38000,
+              "cumulative_views": 282720,
+              "cumulative_watch_hours": 20732.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1414
+            },
+            {
+              "month": 11,
+              "monthly_views": 39520,
+              "cumulative_views": 322240,
+              "cumulative_watch_hours": 23630.9,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1612
+            },
+            {
+              "month": 12,
+              "monthly_views": 41040,
+              "cumulative_views": 363280,
+              "cumulative_watch_hours": 26640.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1817
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "8 uploads/mo @ 12,000 views/video (conservative vs Era Swap 113k / Extinction Shift 42k medians), 5.0 min AVD, 6.5 subs/1k",
+          "tier1_month": 2,
+          "tier2_month": 3,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 33600,
+              "cumulative_views": 33600,
+              "cumulative_watch_hours": 2800.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 218
+            },
+            {
+              "month": 2,
+              "monthly_views": 52800,
+              "cumulative_views": 86400,
+              "cumulative_watch_hours": 7200.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 561
+            },
+            {
+              "month": 3,
+              "monthly_views": 72000,
+              "cumulative_views": 158400,
+              "cumulative_watch_hours": 13200.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1029
+            },
+            {
+              "month": 4,
+              "monthly_views": 86400,
+              "cumulative_views": 244800,
+              "cumulative_watch_hours": 20400.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1591
+            },
+            {
+              "month": 5,
+              "monthly_views": 96000,
+              "cumulative_views": 340800,
+              "cumulative_watch_hours": 28400.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2215
+            },
+            {
+              "month": 6,
+              "monthly_views": 100800,
+              "cumulative_views": 441600,
+              "cumulative_watch_hours": 36800.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2870
+            },
+            {
+              "month": 7,
+              "monthly_views": 105600,
+              "cumulative_views": 547200,
+              "cumulative_watch_hours": 45600.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3556
+            },
+            {
+              "month": 8,
+              "monthly_views": 110400,
+              "cumulative_views": 657600,
+              "cumulative_watch_hours": 54800.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4274
+            },
+            {
+              "month": 9,
+              "monthly_views": 115200,
+              "cumulative_views": 772800,
+              "cumulative_watch_hours": 64400.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5023
+            },
+            {
+              "month": 10,
+              "monthly_views": 120000,
+              "cumulative_views": 892800,
+              "cumulative_watch_hours": 74400.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5803
+            },
+            {
+              "month": 11,
+              "monthly_views": 124800,
+              "cumulative_views": 1017600,
+              "cumulative_watch_hours": 84800.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6614
+            },
+            {
+              "month": 12,
+              "monthly_views": 129600,
+              "cumulative_views": 1147200,
+              "cumulative_watch_hours": 95600.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7456
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "8 uploads/mo @ 35,000 views/video (matching Extinction Shift / Primal Rexonic medians), 5.5 min AVD, 7.5 subs/1k",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 98000,
+              "cumulative_views": 98000,
+              "cumulative_watch_hours": 8983.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 735
+            },
+            {
+              "month": 2,
+              "monthly_views": 154000,
+              "cumulative_views": 252000,
+              "cumulative_watch_hours": 23100.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1890
+            },
+            {
+              "month": 3,
+              "monthly_views": 210000,
+              "cumulative_views": 462000,
+              "cumulative_watch_hours": 42350.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3465
+            },
+            {
+              "month": 4,
+              "monthly_views": 252000,
+              "cumulative_views": 714000,
+              "cumulative_watch_hours": 65450.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5355
+            },
+            {
+              "month": 5,
+              "monthly_views": 280000,
+              "cumulative_views": 994000,
+              "cumulative_watch_hours": 91116.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7455
+            },
+            {
+              "month": 6,
+              "monthly_views": 294000,
+              "cumulative_views": 1288000,
+              "cumulative_watch_hours": 118066.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 9660
+            },
+            {
+              "month": 7,
+              "monthly_views": 308000,
+              "cumulative_views": 1596000,
+              "cumulative_watch_hours": 146300.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 11970
+            },
+            {
+              "month": 8,
+              "monthly_views": 322000,
+              "cumulative_views": 1918000,
+              "cumulative_watch_hours": 175816.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 14385
+            },
+            {
+              "month": 9,
+              "monthly_views": 336000,
+              "cumulative_views": 2254000,
+              "cumulative_watch_hours": 206616.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 16905
+            },
+            {
+              "month": 10,
+              "monthly_views": 350000,
+              "cumulative_views": 2604000,
+              "cumulative_watch_hours": 238700.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 19530
+            },
+            {
+              "month": 11,
+              "monthly_views": 364000,
+              "cumulative_views": 2968000,
+              "cumulative_watch_hours": 272066.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 22260
+            },
+            {
+              "month": 12,
+              "monthly_views": 378000,
+              "cumulative_views": 3346000,
+              "cumulative_watch_hours": 306716.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 25095
+            }
+          ]
+        }
+      }
+    },
+    {
+      "niche_slug": "animated-storytelling",
+      "niche_name": "Stylized Animated Storytelling & Tales",
+      "primary_format": "Long-Form Short Films (5-12 min) or 3D Physics Shorts",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 3.2,
+        "long_form_moderate": 5.2,
+        "long_form_optimistic": 8.0,
+        "shorts_conservative": 0.04,
+        "shorts_moderate": 0.09,
+        "shorts_optimistic": 0.16,
+        "provenance": "estimate (Entertainment/Animation Tier-1 RPM range)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 384,
+        "moderate_monthly_usd": 1560,
+        "optimistic_monthly_usd": 6400,
+        "assumptions": "Assumes 120k / 300k / 800k monthly Tier-1 long-form views."
+      },
+      "safety_score": 8.6,
+      "safety_factors": {
+        "copyright_exposure": "Low (original stories & characters)",
+        "third_party_footage_reliance": "None",
+        "original_narration": "Yes",
+        "original_scripting": "Yes (original sci-fi/cosmic horror/fiction)",
+        "original_animation": "Yes (Blender + AI-assisted keyframes + compositing)",
+        "transformative_contribution": "Very High",
+        "repetitiveness_risk": "Low",
+        "reused_content_risk": "Very Low",
+        "inauthentic_content_risk": "Low (provided stories are cohesive, not random AI clip montages)",
+        "ai_disclosure_needed": "Yes if realistic AI video (e.g. Causality realistic war scenes) depicts realistic unoccurred events"
+      },
+      "safety_remediation": [
+        "Maintain character & world consistency across shots so AI-assisted scenes feel authored, avoiding 'AI slop' audience drop-off.",
+        "Apply YouTube Studio 'Altered or synthetic content' label whenever photorealistic AI scenes depict realistic settings."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Long-Form Short Films (4 uploads/month due to higher animation hours, 7-min avg)",
+        "pessimistic": {
+          "assumptions": "4 uploads/mo @ 5,000 views/video, 3.8 min AVD, 6.0 subs/1k",
+          "tier1_month": 6,
+          "tier2_month": 10,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 7000,
+              "cumulative_views": 7000,
+              "cumulative_watch_hours": 443.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 42
+            },
+            {
+              "month": 2,
+              "monthly_views": 11000,
+              "cumulative_views": 18000,
+              "cumulative_watch_hours": 1140.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 108
+            },
+            {
+              "month": 3,
+              "monthly_views": 15000,
+              "cumulative_views": 33000,
+              "cumulative_watch_hours": 2090.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 198
+            },
+            {
+              "month": 4,
+              "monthly_views": 18000,
+              "cumulative_views": 51000,
+              "cumulative_watch_hours": 3230.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 306
+            },
+            {
+              "month": 5,
+              "monthly_views": 20000,
+              "cumulative_views": 71000,
+              "cumulative_watch_hours": 4496.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 426
+            },
+            {
+              "month": 6,
+              "monthly_views": 21000,
+              "cumulative_views": 92000,
+              "cumulative_watch_hours": 5826.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 552
+            },
+            {
+              "month": 7,
+              "monthly_views": 22000,
+              "cumulative_views": 114000,
+              "cumulative_watch_hours": 7220.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 684
+            },
+            {
+              "month": 8,
+              "monthly_views": 23000,
+              "cumulative_views": 137000,
+              "cumulative_watch_hours": 8676.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 822
+            },
+            {
+              "month": 9,
+              "monthly_views": 24000,
+              "cumulative_views": 161000,
+              "cumulative_watch_hours": 10196.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 966
+            },
+            {
+              "month": 10,
+              "monthly_views": 25000,
+              "cumulative_views": 186000,
+              "cumulative_watch_hours": 11780.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1116
+            },
+            {
+              "month": 11,
+              "monthly_views": 26000,
+              "cumulative_views": 212000,
+              "cumulative_watch_hours": 13426.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1272
+            },
+            {
+              "month": 12,
+              "monthly_views": 27000,
+              "cumulative_views": 239000,
+              "cumulative_watch_hours": 15136.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1434
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "4 uploads/mo @ 18,000 views/video, 4.5 min AVD, 7.5 subs/1k",
+          "tier1_month": 3,
+          "tier2_month": 4,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 25200,
+              "cumulative_views": 25200,
+              "cumulative_watch_hours": 1890.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 189
+            },
+            {
+              "month": 2,
+              "monthly_views": 39600,
+              "cumulative_views": 64800,
+              "cumulative_watch_hours": 4860.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 486
+            },
+            {
+              "month": 3,
+              "monthly_views": 54000,
+              "cumulative_views": 118800,
+              "cumulative_watch_hours": 8910.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 891
+            },
+            {
+              "month": 4,
+              "monthly_views": 64800,
+              "cumulative_views": 183600,
+              "cumulative_watch_hours": 13770.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1377
+            },
+            {
+              "month": 5,
+              "monthly_views": 72000,
+              "cumulative_views": 255600,
+              "cumulative_watch_hours": 19170.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1917
+            },
+            {
+              "month": 6,
+              "monthly_views": 75600,
+              "cumulative_views": 331200,
+              "cumulative_watch_hours": 24840.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2484
+            },
+            {
+              "month": 7,
+              "monthly_views": 79200,
+              "cumulative_views": 410400,
+              "cumulative_watch_hours": 30780.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3078
+            },
+            {
+              "month": 8,
+              "monthly_views": 82800,
+              "cumulative_views": 493200,
+              "cumulative_watch_hours": 36990.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3699
+            },
+            {
+              "month": 9,
+              "monthly_views": 86400,
+              "cumulative_views": 579600,
+              "cumulative_watch_hours": 43470.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4347
+            },
+            {
+              "month": 10,
+              "monthly_views": 90000,
+              "cumulative_views": 669600,
+              "cumulative_watch_hours": 50220.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5022
+            },
+            {
+              "month": 11,
+              "monthly_views": 93600,
+              "cumulative_views": 763200,
+              "cumulative_watch_hours": 57240.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5724
+            },
+            {
+              "month": 12,
+              "monthly_views": 97200,
+              "cumulative_views": 860400,
+              "cumulative_watch_hours": 64530.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6453
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "4 uploads/mo @ 65,000 views/video (below Khalan Studio 82k / ByMosX 103k medians), 5.0 min AVD, 9.0 subs/1k",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 91000,
+              "cumulative_views": 91000,
+              "cumulative_watch_hours": 7583.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 819
+            },
+            {
+              "month": 2,
+              "monthly_views": 143000,
+              "cumulative_views": 234000,
+              "cumulative_watch_hours": 19500.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2106
+            },
+            {
+              "month": 3,
+              "monthly_views": 195000,
+              "cumulative_views": 429000,
+              "cumulative_watch_hours": 35750.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3861
+            },
+            {
+              "month": 4,
+              "monthly_views": 234000,
+              "cumulative_views": 663000,
+              "cumulative_watch_hours": 55250.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5967
+            },
+            {
+              "month": 5,
+              "monthly_views": 260000,
+              "cumulative_views": 923000,
+              "cumulative_watch_hours": 76916.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 8307
+            },
+            {
+              "month": 6,
+              "monthly_views": 273000,
+              "cumulative_views": 1196000,
+              "cumulative_watch_hours": 99666.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 10764
+            },
+            {
+              "month": 7,
+              "monthly_views": 286000,
+              "cumulative_views": 1482000,
+              "cumulative_watch_hours": 123500.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 13338
+            },
+            {
+              "month": 8,
+              "monthly_views": 299000,
+              "cumulative_views": 1781000,
+              "cumulative_watch_hours": 148416.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 16029
+            },
+            {
+              "month": 9,
+              "monthly_views": 312000,
+              "cumulative_views": 2093000,
+              "cumulative_watch_hours": 174416.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 18837
+            },
+            {
+              "month": 10,
+              "monthly_views": 325000,
+              "cumulative_views": 2418000,
+              "cumulative_watch_hours": 201500.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 21762
+            },
+            {
+              "month": 11,
+              "monthly_views": 338000,
+              "cumulative_views": 2756000,
+              "cumulative_watch_hours": 229666.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 24804
+            },
+            {
+              "month": 12,
+              "monthly_views": 351000,
+              "cumulative_views": 3107000,
+              "cumulative_watch_hours": 258916.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 27963
+            }
+          ]
+        }
+      }
+    },
+    {
+      "niche_slug": "history-visual-docs",
+      "niche_name": "Visual & Animated History Documentaries",
+      "primary_format": "Long-Form (14-25 min) + Historical Fact Shorts",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 5.5,
+        "long_form_moderate": 8.5,
+        "long_form_optimistic": 12.5,
+        "shorts_conservative": 0.06,
+        "shorts_moderate": 0.12,
+        "shorts_optimistic": 0.22,
+        "provenance": "estimate (History/Education Tier-1 US/UK/CA/AU range)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 660,
+        "moderate_monthly_usd": 2550,
+        "optimistic_monthly_usd": 10000,
+        "assumptions": "Assumes 120k / 300k / 800k monthly Tier-1 long-form views."
+      },
+      "safety_score": 8.6,
+      "safety_factors": {
+        "copyright_exposure": "Low when using original comic/3D illustrations + maps (HIGH if ripping History Channel footage like never Told You!)",
+        "third_party_footage_reliance": "None if using illustrated/Blender scenes + public domain archives",
+        "original_narration": "Yes (~173 WPM documentary voiceover)",
+        "original_scripting": "Yes",
+        "original_animation": "Yes (consistent comic/map motion graphics)",
+        "transformative_contribution": "Very High",
+        "repetitiveness_risk": "Low",
+        "reused_content_risk": "Low (when avoiding TV documentary clips)",
+        "inauthentic_content_risk": "Low",
+        "ai_disclosure_needed": "No for stylized comic/2D illustration; Yes if photorealistic synthetic historical video"
+      },
+      "safety_remediation": [
+        "Follow The Entire War's clean illustrated + map model rather than pulling watermarked TV clips (spotted in never Told You storyboard).",
+        "Frame military/conflict history objectively and educationally without graphic gore to prevent yellow-icon limited ads."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Long-Form Documentaries (6 uploads/month, 16-min avg, 7.5-min AVD)",
+        "pessimistic": {
+          "assumptions": "6 uploads/mo @ 4,000 views/video, 6.5 min AVD, 5.5 subs/1k",
+          "tier1_month": 6,
+          "tier2_month": 9,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 8400,
+              "cumulative_views": 8400,
+              "cumulative_watch_hours": 910.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 46
+            },
+            {
+              "month": 2,
+              "monthly_views": 13200,
+              "cumulative_views": 21600,
+              "cumulative_watch_hours": 2340.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 119
+            },
+            {
+              "month": 3,
+              "monthly_views": 18000,
+              "cumulative_views": 39600,
+              "cumulative_watch_hours": 4290.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 218
+            },
+            {
+              "month": 4,
+              "monthly_views": 21600,
+              "cumulative_views": 61200,
+              "cumulative_watch_hours": 6630.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 337
+            },
+            {
+              "month": 5,
+              "monthly_views": 24000,
+              "cumulative_views": 85200,
+              "cumulative_watch_hours": 9230.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 469
+            },
+            {
+              "month": 6,
+              "monthly_views": 25200,
+              "cumulative_views": 110400,
+              "cumulative_watch_hours": 11960.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 608
+            },
+            {
+              "month": 7,
+              "monthly_views": 26400,
+              "cumulative_views": 136800,
+              "cumulative_watch_hours": 14820.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 753
+            },
+            {
+              "month": 8,
+              "monthly_views": 27600,
+              "cumulative_views": 164400,
+              "cumulative_watch_hours": 17810.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 905
+            },
+            {
+              "month": 9,
+              "monthly_views": 28800,
+              "cumulative_views": 193200,
+              "cumulative_watch_hours": 20930.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1063
+            },
+            {
+              "month": 10,
+              "monthly_views": 30000,
+              "cumulative_views": 223200,
+              "cumulative_watch_hours": 24180.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1228
+            },
+            {
+              "month": 11,
+              "monthly_views": 31200,
+              "cumulative_views": 254400,
+              "cumulative_watch_hours": 27560.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1400
+            },
+            {
+              "month": 12,
+              "monthly_views": 32400,
+              "cumulative_views": 286800,
+              "cumulative_watch_hours": 31070.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1578
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "6 uploads/mo @ 14,000 views/video (vs The Entire War 24k median), 7.5 min AVD, 7.0 subs/1k",
+          "tier1_month": 2,
+          "tier2_month": 4,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 29400,
+              "cumulative_views": 29400,
+              "cumulative_watch_hours": 3675.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 206
+            },
+            {
+              "month": 2,
+              "monthly_views": 46200,
+              "cumulative_views": 75600,
+              "cumulative_watch_hours": 9450.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 529
+            },
+            {
+              "month": 3,
+              "monthly_views": 63000,
+              "cumulative_views": 138600,
+              "cumulative_watch_hours": 17325.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 970
+            },
+            {
+              "month": 4,
+              "monthly_views": 75600,
+              "cumulative_views": 214200,
+              "cumulative_watch_hours": 26775.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1499
+            },
+            {
+              "month": 5,
+              "monthly_views": 84000,
+              "cumulative_views": 298200,
+              "cumulative_watch_hours": 37275.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2087
+            },
+            {
+              "month": 6,
+              "monthly_views": 88200,
+              "cumulative_views": 386400,
+              "cumulative_watch_hours": 48300.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2704
+            },
+            {
+              "month": 7,
+              "monthly_views": 92400,
+              "cumulative_views": 478800,
+              "cumulative_watch_hours": 59850.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3351
+            },
+            {
+              "month": 8,
+              "monthly_views": 96600,
+              "cumulative_views": 575400,
+              "cumulative_watch_hours": 71925.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4027
+            },
+            {
+              "month": 9,
+              "monthly_views": 100800,
+              "cumulative_views": 676200,
+              "cumulative_watch_hours": 84525.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4733
+            },
+            {
+              "month": 10,
+              "monthly_views": 105000,
+              "cumulative_views": 781200,
+              "cumulative_watch_hours": 97650.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5468
+            },
+            {
+              "month": 11,
+              "monthly_views": 109200,
+              "cumulative_views": 890400,
+              "cumulative_watch_hours": 111300.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6232
+            },
+            {
+              "month": 12,
+              "monthly_views": 113400,
+              "cumulative_views": 1003800,
+              "cumulative_watch_hours": 125475.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7026
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "6 uploads/mo @ 28,000 views/video, 8.2 min AVD, 8.5 subs/1k",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 58800,
+              "cumulative_views": 58800,
+              "cumulative_watch_hours": 8036.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 500
+            },
+            {
+              "month": 2,
+              "monthly_views": 92400,
+              "cumulative_views": 151200,
+              "cumulative_watch_hours": 20664.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1285
+            },
+            {
+              "month": 3,
+              "monthly_views": 126000,
+              "cumulative_views": 277200,
+              "cumulative_watch_hours": 37884.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2356
+            },
+            {
+              "month": 4,
+              "monthly_views": 151200,
+              "cumulative_views": 428400,
+              "cumulative_watch_hours": 58548.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3641
+            },
+            {
+              "month": 5,
+              "monthly_views": 168000,
+              "cumulative_views": 596400,
+              "cumulative_watch_hours": 81508.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5069
+            },
+            {
+              "month": 6,
+              "monthly_views": 176400,
+              "cumulative_views": 772800,
+              "cumulative_watch_hours": 105616.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6568
+            },
+            {
+              "month": 7,
+              "monthly_views": 184800,
+              "cumulative_views": 957600,
+              "cumulative_watch_hours": 130872.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 8139
+            },
+            {
+              "month": 8,
+              "monthly_views": 193200,
+              "cumulative_views": 1150800,
+              "cumulative_watch_hours": 157276.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 9781
+            },
+            {
+              "month": 9,
+              "monthly_views": 201600,
+              "cumulative_views": 1352400,
+              "cumulative_watch_hours": 184828.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 11495
+            },
+            {
+              "month": 10,
+              "monthly_views": 210000,
+              "cumulative_views": 1562400,
+              "cumulative_watch_hours": 213528.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 13280
+            },
+            {
+              "month": 11,
+              "monthly_views": 218400,
+              "cumulative_views": 1780800,
+              "cumulative_watch_hours": 243376.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 15136
+            },
+            {
+              "month": 12,
+              "monthly_views": 226800,
+              "cumulative_views": 2007600,
+              "cumulative_watch_hours": 274372.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 17064
+            }
+          ]
+        }
+      }
+    },
+    {
+      "niche_slug": "internet-culture-docs",
+      "niche_name": "Internet Culture & Creator Documentaries",
+      "primary_format": "Long-Form (18-40 min)",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 4.0,
+        "long_form_moderate": 6.2,
+        "long_form_optimistic": 9.5,
+        "shorts_conservative": 0.05,
+        "shorts_moderate": 0.1,
+        "shorts_optimistic": 0.18,
+        "provenance": "estimate (Entertainment/Commentary Tier-1 RPM range)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 600,
+        "moderate_monthly_usd": 2480,
+        "optimistic_monthly_usd": 9500,
+        "assumptions": "Assumes 150k / 400k / 1.0M monthly Tier-1 long-form views."
+      },
+      "safety_score": 6.4,
+      "safety_factors": {
+        "copyright_exposure": "Moderate-High (creator clips, music, stream VODs)",
+        "third_party_footage_reliance": "High (screenshots, clips, tweets, news articles)",
+        "original_narration": "Yes (152-204 WPM deep commentary)",
+        "original_scripting": "Yes (investigative synthesis)",
+        "original_animation": "Low-Moderate (motion graphics + Remotion evidence cards)",
+        "transformative_contribution": "High IF structured as critique/investigation",
+        "repetitiveness_risk": "Low",
+        "reused_content_risk": "Moderate (requires frequent original commentary & visual overlays)",
+        "inauthentic_content_risk": "Low",
+        "ai_disclosure_needed": "No (unless synthesizing voices/likenesses)"
+      },
+      "safety_remediation": [
+        "Keep third-party video clips under 5-8s bursts paired with Remotion data cards, highlighted text overlays, and continuous original narration.",
+        "Avoid defamation/harassment targets and sensitive crime allegations that trigger advertiser suitability restrictions."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Long-Form Investigative Docs (6 uploads/month, 22-min avg, 9.0-min AVD)",
+        "pessimistic": {
+          "assumptions": "6 uploads/mo @ 4,500 views/video, 7.5 min AVD, 5.0 subs/1k",
+          "tier1_month": 6,
+          "tier2_month": 9,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 9450,
+              "cumulative_views": 9450,
+              "cumulative_watch_hours": 1181.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 47
+            },
+            {
+              "month": 2,
+              "monthly_views": 14850,
+              "cumulative_views": 24300,
+              "cumulative_watch_hours": 3037.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 121
+            },
+            {
+              "month": 3,
+              "monthly_views": 20250,
+              "cumulative_views": 44550,
+              "cumulative_watch_hours": 5568.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 222
+            },
+            {
+              "month": 4,
+              "monthly_views": 24300,
+              "cumulative_views": 68850,
+              "cumulative_watch_hours": 8606.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 344
+            },
+            {
+              "month": 5,
+              "monthly_views": 27000,
+              "cumulative_views": 95850,
+              "cumulative_watch_hours": 11981.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 479
+            },
+            {
+              "month": 6,
+              "monthly_views": 28350,
+              "cumulative_views": 124200,
+              "cumulative_watch_hours": 15525.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 621
+            },
+            {
+              "month": 7,
+              "monthly_views": 29700,
+              "cumulative_views": 153900,
+              "cumulative_watch_hours": 19237.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 769
+            },
+            {
+              "month": 8,
+              "monthly_views": 31050,
+              "cumulative_views": 184950,
+              "cumulative_watch_hours": 23118.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 924
+            },
+            {
+              "month": 9,
+              "monthly_views": 32400,
+              "cumulative_views": 217350,
+              "cumulative_watch_hours": 27168.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1086
+            },
+            {
+              "month": 10,
+              "monthly_views": 33750,
+              "cumulative_views": 251100,
+              "cumulative_watch_hours": 31387.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1255
+            },
+            {
+              "month": 11,
+              "monthly_views": 35100,
+              "cumulative_views": 286200,
+              "cumulative_watch_hours": 35775.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1431
+            },
+            {
+              "month": 12,
+              "monthly_views": 36450,
+              "cumulative_views": 322650,
+              "cumulative_watch_hours": 40331.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1613
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "6 uploads/mo @ 16,000 views/video (vs LooniTalkzz 30k / BriBreezy 36.5k medians), 9.0 min AVD, 6.5 subs/1k",
+          "tier1_month": 2,
+          "tier2_month": 3,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 33600,
+              "cumulative_views": 33600,
+              "cumulative_watch_hours": 5040.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 218
+            },
+            {
+              "month": 2,
+              "monthly_views": 52800,
+              "cumulative_views": 86400,
+              "cumulative_watch_hours": 12960.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 561
+            },
+            {
+              "month": 3,
+              "monthly_views": 72000,
+              "cumulative_views": 158400,
+              "cumulative_watch_hours": 23760.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1029
+            },
+            {
+              "month": 4,
+              "monthly_views": 86400,
+              "cumulative_views": 244800,
+              "cumulative_watch_hours": 36720.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1591
+            },
+            {
+              "month": 5,
+              "monthly_views": 96000,
+              "cumulative_views": 340800,
+              "cumulative_watch_hours": 51120.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2215
+            },
+            {
+              "month": 6,
+              "monthly_views": 100800,
+              "cumulative_views": 441600,
+              "cumulative_watch_hours": 66240.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2870
+            },
+            {
+              "month": 7,
+              "monthly_views": 105600,
+              "cumulative_views": 547200,
+              "cumulative_watch_hours": 82080.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3556
+            },
+            {
+              "month": 8,
+              "monthly_views": 110400,
+              "cumulative_views": 657600,
+              "cumulative_watch_hours": 98640.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4274
+            },
+            {
+              "month": 9,
+              "monthly_views": 115200,
+              "cumulative_views": 772800,
+              "cumulative_watch_hours": 115920.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5023
+            },
+            {
+              "month": 10,
+              "monthly_views": 120000,
+              "cumulative_views": 892800,
+              "cumulative_watch_hours": 133920.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5803
+            },
+            {
+              "month": 11,
+              "monthly_views": 124800,
+              "cumulative_views": 1017600,
+              "cumulative_watch_hours": 152640.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6614
+            },
+            {
+              "month": 12,
+              "monthly_views": 129600,
+              "cumulative_views": 1147200,
+              "cumulative_watch_hours": 172080.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7456
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "6 uploads/mo @ 40,000 views/video, 10.0 min AVD, 8.0 subs/1k",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 84000,
+              "cumulative_views": 84000,
+              "cumulative_watch_hours": 14000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 672
+            },
+            {
+              "month": 2,
+              "monthly_views": 132000,
+              "cumulative_views": 216000,
+              "cumulative_watch_hours": 36000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1728
+            },
+            {
+              "month": 3,
+              "monthly_views": 180000,
+              "cumulative_views": 396000,
+              "cumulative_watch_hours": 66000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3168
+            },
+            {
+              "month": 4,
+              "monthly_views": 216000,
+              "cumulative_views": 612000,
+              "cumulative_watch_hours": 102000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4896
+            },
+            {
+              "month": 5,
+              "monthly_views": 240000,
+              "cumulative_views": 852000,
+              "cumulative_watch_hours": 142000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6816
+            },
+            {
+              "month": 6,
+              "monthly_views": 252000,
+              "cumulative_views": 1104000,
+              "cumulative_watch_hours": 184000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 8832
+            },
+            {
+              "month": 7,
+              "monthly_views": 264000,
+              "cumulative_views": 1368000,
+              "cumulative_watch_hours": 228000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 10944
+            },
+            {
+              "month": 8,
+              "monthly_views": 276000,
+              "cumulative_views": 1644000,
+              "cumulative_watch_hours": 274000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 13152
+            },
+            {
+              "month": 9,
+              "monthly_views": 288000,
+              "cumulative_views": 1932000,
+              "cumulative_watch_hours": 322000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 15456
+            },
+            {
+              "month": 10,
+              "monthly_views": 300000,
+              "cumulative_views": 2232000,
+              "cumulative_watch_hours": 372000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 17856
+            },
+            {
+              "month": 11,
+              "monthly_views": 312000,
+              "cumulative_views": 2544000,
+              "cumulative_watch_hours": 424000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 20352
+            },
+            {
+              "month": 12,
+              "monthly_views": 324000,
+              "cumulative_views": 2868000,
+              "cumulative_watch_hours": 478000.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 22944
+            }
+          ]
+        }
+      }
+    },
+    {
+      "niche_slug": "3d-engineering-explainers",
+      "niche_name": "3D Engineering & Industrial Explainers",
+      "primary_format": "Long-Form (12-28 min) + Modular 3D Cutaway Shorts",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 7.5,
+        "long_form_moderate": 11.5,
+        "long_form_optimistic": 16.5,
+        "shorts_conservative": 0.1,
+        "shorts_moderate": 0.22,
+        "shorts_optimistic": 0.35,
+        "provenance": "estimate (Tech/Engineering Education Tier-1 US/UK/CA/AU range)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 900,
+        "moderate_monthly_usd": 3450,
+        "optimistic_monthly_usd": 13200,
+        "assumptions": "Assumes 120k / 300k / 800k monthly Tier-1 long-form views; unlocks B2B/engineering sponsorship upside."
+      },
+      "safety_score": 9.4,
+      "safety_factors": {
+        "copyright_exposure": "Near Zero (100% original Blender/Three.js CAD & diagrams)",
+        "third_party_footage_reliance": "None",
+        "original_narration": "Yes (~166 WPM crisp instructional voiceover)",
+        "original_scripting": "Yes (deep first-principles engineering breakdowns)",
+        "original_animation": "Yes (original 3D cutaways & motion callouts)",
+        "transformative_contribution": "Maximum (100% original IP)",
+        "repetitiveness_risk": "Very Low",
+        "reused_content_risk": "Near Zero",
+        "inauthentic_content_risk": "Near Zero",
+        "ai_disclosure_needed": "No (3D CGI/CAD education is explicitly exempt from synthetic realistic-event labels)"
+      },
+      "safety_remediation": [
+        "Use stylized clean matte Blender shaders (like Exploded Works) rather than photorealistic textures to cut render time by 80% while preserving visual clarity."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Long-Form Technical Explainers (5 uploads/month, 16-min avg, 7.5-min AVD)",
+        "pessimistic": {
+          "assumptions": "5 uploads/mo @ 3,500 views/video, 6.5 min AVD, 6.0 subs/1k",
+          "tier1_month": 7,
+          "tier2_month": 11,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 6125,
+              "cumulative_views": 6125,
+              "cumulative_watch_hours": 663.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 37
+            },
+            {
+              "month": 2,
+              "monthly_views": 9625,
+              "cumulative_views": 15750,
+              "cumulative_watch_hours": 1706.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 95
+            },
+            {
+              "month": 3,
+              "monthly_views": 13125,
+              "cumulative_views": 28875,
+              "cumulative_watch_hours": 3128.1,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 174
+            },
+            {
+              "month": 4,
+              "monthly_views": 15750,
+              "cumulative_views": 44625,
+              "cumulative_watch_hours": 4834.4,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 268
+            },
+            {
+              "month": 5,
+              "monthly_views": 17500,
+              "cumulative_views": 62125,
+              "cumulative_watch_hours": 6730.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 373
+            },
+            {
+              "month": 6,
+              "monthly_views": 18375,
+              "cumulative_views": 80500,
+              "cumulative_watch_hours": 8720.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 483
+            },
+            {
+              "month": 7,
+              "monthly_views": 19250,
+              "cumulative_views": 99750,
+              "cumulative_watch_hours": 10806.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 599
+            },
+            {
+              "month": 8,
+              "monthly_views": 20125,
+              "cumulative_views": 119875,
+              "cumulative_watch_hours": 12986.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 720
+            },
+            {
+              "month": 9,
+              "monthly_views": 21000,
+              "cumulative_views": 140875,
+              "cumulative_watch_hours": 15261.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 846
+            },
+            {
+              "month": 10,
+              "monthly_views": 21875,
+              "cumulative_views": 162750,
+              "cumulative_watch_hours": 17631.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 977
+            },
+            {
+              "month": 11,
+              "monthly_views": 22750,
+              "cumulative_views": 185500,
+              "cumulative_watch_hours": 20095.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1113
+            },
+            {
+              "month": 12,
+              "monthly_views": 23625,
+              "cumulative_views": 209125,
+              "cumulative_watch_hours": 22655.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1255
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "5 uploads/mo @ 14,000 views/video (vs Exploded Works 40k median), 7.5 min AVD, 8.0 subs/1k",
+          "tier1_month": 2,
+          "tier2_month": 4,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 24500,
+              "cumulative_views": 24500,
+              "cumulative_watch_hours": 3062.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 196
+            },
+            {
+              "month": 2,
+              "monthly_views": 38500,
+              "cumulative_views": 63000,
+              "cumulative_watch_hours": 7875.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 504
+            },
+            {
+              "month": 3,
+              "monthly_views": 52500,
+              "cumulative_views": 115500,
+              "cumulative_watch_hours": 14437.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 924
+            },
+            {
+              "month": 4,
+              "monthly_views": 63000,
+              "cumulative_views": 178500,
+              "cumulative_watch_hours": 22312.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1428
+            },
+            {
+              "month": 5,
+              "monthly_views": 70000,
+              "cumulative_views": 248500,
+              "cumulative_watch_hours": 31062.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1988
+            },
+            {
+              "month": 6,
+              "monthly_views": 73500,
+              "cumulative_views": 322000,
+              "cumulative_watch_hours": 40250.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2576
+            },
+            {
+              "month": 7,
+              "monthly_views": 77000,
+              "cumulative_views": 399000,
+              "cumulative_watch_hours": 49875.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3192
+            },
+            {
+              "month": 8,
+              "monthly_views": 80500,
+              "cumulative_views": 479500,
+              "cumulative_watch_hours": 59937.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3836
+            },
+            {
+              "month": 9,
+              "monthly_views": 84000,
+              "cumulative_views": 563500,
+              "cumulative_watch_hours": 70437.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4508
+            },
+            {
+              "month": 10,
+              "monthly_views": 87500,
+              "cumulative_views": 651000,
+              "cumulative_watch_hours": 81375.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5208
+            },
+            {
+              "month": 11,
+              "monthly_views": 91000,
+              "cumulative_views": 742000,
+              "cumulative_watch_hours": 92750.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5936
+            },
+            {
+              "month": 12,
+              "monthly_views": 94500,
+              "cumulative_views": 836500,
+              "cumulative_watch_hours": 104562.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6692
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "5 uploads/mo @ 38,000 views/video (matching Exploded Works 40k median), 8.5 min AVD, 9.5 subs/1k",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 66500,
+              "cumulative_views": 66500,
+              "cumulative_watch_hours": 9420.8,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 632
+            },
+            {
+              "month": 2,
+              "monthly_views": 104500,
+              "cumulative_views": 171000,
+              "cumulative_watch_hours": 24225.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1625
+            },
+            {
+              "month": 3,
+              "monthly_views": 142500,
+              "cumulative_views": 313500,
+              "cumulative_watch_hours": 44412.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2979
+            },
+            {
+              "month": 4,
+              "monthly_views": 171000,
+              "cumulative_views": 484500,
+              "cumulative_watch_hours": 68637.5,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4603
+            },
+            {
+              "month": 5,
+              "monthly_views": 190000,
+              "cumulative_views": 674500,
+              "cumulative_watch_hours": 95554.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6408
+            },
+            {
+              "month": 6,
+              "monthly_views": 199500,
+              "cumulative_views": 874000,
+              "cumulative_watch_hours": 123816.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 8303
+            },
+            {
+              "month": 7,
+              "monthly_views": 209000,
+              "cumulative_views": 1083000,
+              "cumulative_watch_hours": 153425.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 10289
+            },
+            {
+              "month": 8,
+              "monthly_views": 218500,
+              "cumulative_views": 1301500,
+              "cumulative_watch_hours": 184379.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 12365
+            },
+            {
+              "month": 9,
+              "monthly_views": 228000,
+              "cumulative_views": 1529500,
+              "cumulative_watch_hours": 216679.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 14531
+            },
+            {
+              "month": 10,
+              "monthly_views": 237500,
+              "cumulative_views": 1767000,
+              "cumulative_watch_hours": 250325.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 16787
+            },
+            {
+              "month": 11,
+              "monthly_views": 247000,
+              "cumulative_views": 2014000,
+              "cumulative_watch_hours": 285316.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 19133
+            },
+            {
+              "month": 12,
+              "monthly_views": 256500,
+              "cumulative_views": 2270500,
+              "cumulative_watch_hours": 321654.2,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 21570
+            }
+          ]
+        }
+      }
+    },
+    {
+      "niche_slug": "monte-carlo-simulations",
+      "niche_name": "Large-Scale Computational & Physics Simulations",
+      "primary_format": "Hybrid (Three.js/Blender 8-12m LF + Viral Physics Shorts)",
+      "rpm_estimates_usd": {
+        "long_form_conservative": 5.5,
+        "long_form_moderate": 8.2,
+        "long_form_optimistic": 12.0,
+        "shorts_conservative": 0.06,
+        "shorts_moderate": 0.13,
+        "shorts_optimistic": 0.24,
+        "provenance": "estimate (Tech/Science Simulation Tier-1 range; assumes narrated long-form)"
+      },
+      "revenue_scenarios_at_scale": {
+        "conservative_monthly_usd": 660,
+        "moderate_monthly_usd": 2460,
+        "optimistic_monthly_usd": 9600,
+        "assumptions": "Assumes 120k / 300k / 800k monthly Tier-1 long-form views."
+      },
+      "safety_score": 7.8,
+      "safety_factors": {
+        "copyright_exposure": "Near Zero (100% original Three.js / Python / Blender code renders)",
+        "third_party_footage_reliance": "None",
+        "original_narration": "REQUIRED (silent loops like PADLOX 8.3 WPM risk Inauthentic Content rejection!)",
+        "original_scripting": "Yes (explain probability/physics rules & counterintuitive results)",
+        "original_animation": "Yes (procedural Three.js/Blender)",
+        "transformative_contribution": "High when narrated; Low if un-narrated compilation",
+        "repetitiveness_risk": "Moderate-High if reusing identical ball-bounce templates without narrative variation",
+        "reused_content_risk": "Very Low",
+        "inauthentic_content_risk": "Moderate (HIGH if silent; LOW if narrated & framed like Toggle Lab / Visual Mathematics Lab)",
+        "ai_disclosure_needed": "No (procedural 3D/code simulation)"
+      },
+      "safety_remediation": [
+        "MANDATORY: Always include original English voiceover explaining the experiment setup, edge cases, and math/physics takeaways—never publish silent compilation loops.",
+        "Vary simulation premises (maritime/disaster/ecology/probability) rather than repeating identical bouncing ball tracks."
+      ],
+      "ypp_scenarios": {
+        "format_modeled": "Narrated Long-Form Simulations (8 uploads/month, 9-min avg, 4.5-min AVD)",
+        "pessimistic": {
+          "assumptions": "8 uploads/mo @ 3,500 views/video, 4.0 min AVD, 5.0 subs/1k",
+          "tier1_month": 6,
+          "tier2_month": 9,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 9800,
+              "cumulative_views": 9800,
+              "cumulative_watch_hours": 653.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 49
+            },
+            {
+              "month": 2,
+              "monthly_views": 15400,
+              "cumulative_views": 25200,
+              "cumulative_watch_hours": 1680.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 126
+            },
+            {
+              "month": 3,
+              "monthly_views": 21000,
+              "cumulative_views": 46200,
+              "cumulative_watch_hours": 3080.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 231
+            },
+            {
+              "month": 4,
+              "monthly_views": 25200,
+              "cumulative_views": 71400,
+              "cumulative_watch_hours": 4760.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 357
+            },
+            {
+              "month": 5,
+              "monthly_views": 28000,
+              "cumulative_views": 99400,
+              "cumulative_watch_hours": 6626.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 497
+            },
+            {
+              "month": 6,
+              "monthly_views": 29400,
+              "cumulative_views": 128800,
+              "cumulative_watch_hours": 8586.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 644
+            },
+            {
+              "month": 7,
+              "monthly_views": 30800,
+              "cumulative_views": 159600,
+              "cumulative_watch_hours": 10640.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 798
+            },
+            {
+              "month": 8,
+              "monthly_views": 32200,
+              "cumulative_views": 191800,
+              "cumulative_watch_hours": 12786.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 959
+            },
+            {
+              "month": 9,
+              "monthly_views": 33600,
+              "cumulative_views": 225400,
+              "cumulative_watch_hours": 15026.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1127
+            },
+            {
+              "month": 10,
+              "monthly_views": 35000,
+              "cumulative_views": 260400,
+              "cumulative_watch_hours": 17360.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1302
+            },
+            {
+              "month": 11,
+              "monthly_views": 36400,
+              "cumulative_views": 296800,
+              "cumulative_watch_hours": 19786.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1484
+            },
+            {
+              "month": 12,
+              "monthly_views": 37800,
+              "cumulative_views": 334600,
+              "cumulative_watch_hours": 22306.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1673
+            }
+          ]
+        },
+        "realistic": {
+          "assumptions": "8 uploads/mo @ 12,000 views/video (vs PADLOX 11k / Visual Math Lab 26k medians), 4.5 min AVD, 6.5 subs/1k",
+          "tier1_month": 2,
+          "tier2_month": 3,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 33600,
+              "cumulative_views": 33600,
+              "cumulative_watch_hours": 2520.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 218
+            },
+            {
+              "month": 2,
+              "monthly_views": 52800,
+              "cumulative_views": 86400,
+              "cumulative_watch_hours": 6480.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 561
+            },
+            {
+              "month": 3,
+              "monthly_views": 72000,
+              "cumulative_views": 158400,
+              "cumulative_watch_hours": 11880.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1029
+            },
+            {
+              "month": 4,
+              "monthly_views": 86400,
+              "cumulative_views": 244800,
+              "cumulative_watch_hours": 18360.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1591
+            },
+            {
+              "month": 5,
+              "monthly_views": 96000,
+              "cumulative_views": 340800,
+              "cumulative_watch_hours": 25560.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2215
+            },
+            {
+              "month": 6,
+              "monthly_views": 100800,
+              "cumulative_views": 441600,
+              "cumulative_watch_hours": 33120.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2870
+            },
+            {
+              "month": 7,
+              "monthly_views": 105600,
+              "cumulative_views": 547200,
+              "cumulative_watch_hours": 41040.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 3556
+            },
+            {
+              "month": 8,
+              "monthly_views": 110400,
+              "cumulative_views": 657600,
+              "cumulative_watch_hours": 49320.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4274
+            },
+            {
+              "month": 9,
+              "monthly_views": 115200,
+              "cumulative_views": 772800,
+              "cumulative_watch_hours": 57960.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5023
+            },
+            {
+              "month": 10,
+              "monthly_views": 120000,
+              "cumulative_views": 892800,
+              "cumulative_watch_hours": 66960.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5803
+            },
+            {
+              "month": 11,
+              "monthly_views": 124800,
+              "cumulative_views": 1017600,
+              "cumulative_watch_hours": 76320.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 6614
+            },
+            {
+              "month": 12,
+              "monthly_views": 129600,
+              "cumulative_views": 1147200,
+              "cumulative_watch_hours": 86040.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7456
+            }
+          ]
+        },
+        "optimistic": {
+          "assumptions": "8 uploads/mo @ 26,000 views/video (matching Visual Mathematics Lab median), 5.0 min AVD, 8.0 subs/1k",
+          "tier1_month": 1,
+          "tier2_month": 2,
+          "trajectory": [
+            {
+              "month": 1,
+              "monthly_views": 72800,
+              "cumulative_views": 72800,
+              "cumulative_watch_hours": 6066.7,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 582
+            },
+            {
+              "month": 2,
+              "monthly_views": 114400,
+              "cumulative_views": 187200,
+              "cumulative_watch_hours": 15600.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 1497
+            },
+            {
+              "month": 3,
+              "monthly_views": 156000,
+              "cumulative_views": 343200,
+              "cumulative_watch_hours": 28600.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 2745
+            },
+            {
+              "month": 4,
+              "monthly_views": 187200,
+              "cumulative_views": 530400,
+              "cumulative_watch_hours": 44200.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 4243
+            },
+            {
+              "month": 5,
+              "monthly_views": 208000,
+              "cumulative_views": 738400,
+              "cumulative_watch_hours": 61533.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 5907
+            },
+            {
+              "month": 6,
+              "monthly_views": 218400,
+              "cumulative_views": 956800,
+              "cumulative_watch_hours": 79733.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 7654
+            },
+            {
+              "month": 7,
+              "monthly_views": 228800,
+              "cumulative_views": 1185600,
+              "cumulative_watch_hours": 98800.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 9484
+            },
+            {
+              "month": 8,
+              "monthly_views": 239200,
+              "cumulative_views": 1424800,
+              "cumulative_watch_hours": 118733.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 11398
+            },
+            {
+              "month": 9,
+              "monthly_views": 249600,
+              "cumulative_views": 1674400,
+              "cumulative_watch_hours": 139533.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 13395
+            },
+            {
+              "month": 10,
+              "monthly_views": 260000,
+              "cumulative_views": 1934400,
+              "cumulative_watch_hours": 161200.0,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 15475
+            },
+            {
+              "month": 11,
+              "monthly_views": 270400,
+              "cumulative_views": 2204800,
+              "cumulative_watch_hours": 183733.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 17638
+            },
+            {
+              "month": 12,
+              "monthly_views": 280800,
+              "cumulative_views": 2485600,
+              "cumulative_watch_hours": 207133.3,
+              "rolling_90d_shorts_views": null,
+              "cumulative_subs": 19884
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "verified_date": "2026-12-05",
+  "ypp_tiers": {
+    "tier_1_early_access": {
+      "name": "Expanded YouTube Partner Program (Fan Funding & Shopping)",
+      "subscribers": 500,
+      "recent_uploads_90d": 3,
+      "watch_hours_365d": 3000,
+      "or_shorts_views_90d": 3000000,
+      "unlocks": ["Channel Memberships", "Super Chat", "Super Stickers", "Super Thanks", "YouTube Shopping"],
+      "includes_ad_revenue": false,
+      "source_url": "https://support.google.com/youtube/answer/13429240?hl=en"
+    },
+    "tier_2_full_monetization": {
+      "name": "Full YouTube Partner Program (Watch Page & Shorts Feed Ads + Premium)",
+      "subscribers": 1000,
+      "watch_hours_365d": 4000,
+      "or_shorts_views_90d": 10000000,
+      "unlocks": ["Watch Page Ads (55% creator share)", "Shorts Feed Ads (45% of allocated creator pool)", "YouTube Premium Revenue", "All Tier 1 Features"],
+      "includes_ad_revenue": true,
+      "source_url": "https://support.google.com/youtube/answer/72851?hl=en"
+    }
+  },
+  "baseline_requirements": [
+    "Follow all YouTube channel monetization policies",
+    "Live in an eligible country/region where YPP is available",
+    "No active Community Guidelines strikes",
+    "2-Step Verification turned on for Google Account",
+    "Advanced features access enabled on YouTube",
+    "Active AdSense for YouTube account linked"
+  ],
+  "key_policies": {
+    "reused_content": {
+      "summary": "Repurposing third-party clips/media without significant original commentary, critique, narrative transformation, or educational/entertainment value is ineligible for YPP—even with copyright permission or Creative Commons.",
+      "source_url": "https://support.google.com/youtube/answer/1311392?hl=en"
+    },
+    "inauthentic_content": {
+      "former_name": "Repetitious content",
+      "summary": "Mass-produced, heavily templated, or automated content with minimal human creative variation (e.g., generic slideshows, scrolling text, automated AI loops) is ineligible for YPP.",
+      "source_url": "https://support.google.com/youtube/answer/1311392?hl=en"
+    },
+    "altered_or_synthetic_ai_disclosure": {
+      "summary": "Creators must toggle 'Yes' on Altered or Synthetic Content in YouTube Studio when realistic content depicts a real person's face/voice synthetically (e.g. Higgsfield face-swap on real footage if representing a real person or realistic unoccurred events) or alters real places/events. Production assistance (scripts, captions, color, stylized/clearly non-realistic 3D animation) does not require disclosure. Disclosure does not block monetization.",
+      "source_url": "https://support.google.com/youtube/answer/14328491?hl=en"
+    },
+    "under_18_adsense_requirement": {
+      "summary": "AdSense for YouTube publishers must be at least 18 years old. Creators under 18 can participate in YPP only by having an adult parent or legal guardian create, own, verify, and link an AdSense for YouTube account in the adult's own name (receiving payouts until the creator turns 18).",
+      "source_url": "https://support.google.com/adsense/answer/14230?hl=en"
+    },
+    "shorts_monetization_share": {
+      "summary": "Shorts Feed ad revenue is pooled per country, music licensing costs are deducted when tracks are used, and creators receive 45% of their allocated creator pool share. Shorts views do not count toward the 4,000 long-form watch hours requirement, and vice versa.",
+      "source_url": "https://support.google.com/youtube/answer/12504220?hl=en"
+    }
+  }
+}

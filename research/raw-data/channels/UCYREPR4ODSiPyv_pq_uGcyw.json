@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCYREPR4ODSiPyv_pq_uGcyw",
+  "channel_name": "Europe Unpacked",
+  "channel_url": "https://www.youtube.com/channel/UCYREPR4ODSiPyv_pq_uGcyw",
+  "channel_handle": "@EuropeUnpackedOfficial",
+  "primary_niche": "evergreen-news-explainers",
+  "niches_seen": [
+    "evergreen-news-explainers"
+  ],
+  "subscriber_count": 8070,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 64000.0,
+  "mean_views": 122571.2,
+  "max_views": 556000,
+  "min_views": 425,
+  "outlier_hits_2x_median": 6,
+  "outlier_hits_2x_subs": 18,
+  "strong_hits_20k": 16,
+  "strong_hits_100k": 6,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 556818,
+  "best_views_to_subs": 68.999,
+  "recent_videos": [
+    {
+      "video_id": "zlN6szxC2ec",
+      "title": "France Kicks Zoom Out of Government - Paris Builds a Platform No American Can Switch OFF",
+      "url": "https://www.youtube.com/watch?v=zlN6szxC2ec",
+      "view_count": 425,
+      "duration_sec": 851,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MttJ1kH11UM",
+      "title": "Enough is Enough: Norway Tells USA to BACK OFF And Keeps PEACE PRIZE From Trump",
+      "url": "https://www.youtube.com/watch?v=MttJ1kH11UM",
+      "view_count": 19000,
+      "duration_sec": 747,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Z6JtR3_d-1k",
+      "title": "Denmark DUMPS America's Greenland Plan - Germany and France Refuse to Follow Trump",
+      "url": "https://www.youtube.com/watch?v=Z6JtR3_d-1k",
+      "view_count": 18000,
+      "duration_sec": 636,
+      "tab": "videos"
+    },
+    {
+      "video_id": "wHHCSryh66A",
+      "title": "Trump PANICS as Belgium, EU, Airbus and Aerospacelab UNITE - USA EXCLUDED",
+      "url": "https://www.youtube.com/watch?v=wHHCSryh66A",
+      "view_count": 11000,
+      "duration_sec": 432,
+      "tab": "videos"
+    },
+    {
+      "video_id": "fTV7C6n4CgM",
+      "title": "Poland FORCES Starlink to Back Down - Musk REVERSES One Day After $50 Million Threat",
+      "url": "https://www.youtube.com/watch?v=fTV7C6n4CgM",
+      "view_count": 81000,
+      "duration_sec": 452,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-I0Qy_axY0I",
+      "title": "Trump Tried to KILL Europe's Chip Giant... ASML Just Posted a €11.7 Billion Quarter",
+      "url": "https://www.youtube.com/watch?v=-I0Qy_axY0I",
+      "view_count": 64000,
+      "duration_sec": 561,
+      "tab": "videos"
+    },
+    {
+      "video_id": "mdm7BlHAoL8",
+      "title": "USA PANICS as NATO DUMPS America's Spy Planes - Sweden WINS Instead",
+      "url": "https://www.youtube.com/watch?v=mdm7BlHAoL8",
+      "view_count": 178000,
+      "duration_sec": 426,
+      "tab": "videos"
+    },
+    {
+      "video_id": "z6ZcOw1KHZA",
+      "title": "USA PANICS After Google Tries To Block Germany Over AI - Europe STRIKES Back",
+      "url": "https://www.youtube.com/watch?v=z6ZcOw1KHZA",
+      "view_count": 25000,
+      "duration_sec": 435,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gzDibmCKRJQ",
+      "title": "Europe DUMPS Visa and Mastercard - Payment Giants FORMALLY UNITE Against the US",
+      "url": "https://www.youtube.com/watch?v=gzDibmCKRJQ",
+      "view_count": 91000,
+      "duration_sec": 526,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AJRBafy7mG0",
+      "title": "Enough is Enough: Germany Tells USA to BACK OFF And Keeps €202 BILLION in Europe",
+      "url": "https://www.youtube.com/watch?v=AJRBafy7mG0",
+      "view_count": 54000,
+      "duration_sec": 437,
+      "tab": "videos"
+    },
+    {
+      "video_id": "qmdV1nj6pUA",
+      "title": "Europe DUMPS SpaceX After €180 Million Deal - Ariane 6 Takes Europe's GPS Satellites",
+      "url": "https://www.youtube.com/watch?v=qmdV1nj6pUA",
+      "view_count": 161000,
+      "duration_sec": 492,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Y1BlnQ18Llo",
+      "title": "Finland SIGNS Ukraine's Starlink Backup - Nokia Plans a Network Musk Can't THROTTLE",
+      "url": "https://www.youtube.com/watch?v=Y1BlnQ18Llo",
+      "view_count": 74000,
+      "duration_sec": 467,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2F6sBWli_ic",
+      "title": "Enough is Enough: Finland Tells Google to BACK OFF And Keeps €13 BILLION From Trump",
+      "url": "https://www.youtube.com/watch?v=2F6sBWli_ic",
+      "view_count": 38000,
+      "duration_sec": 406,
+      "tab": "videos"
+    },
+    {
+      "video_id": "HN7FLGJtPZ4",
+      "title": "USA BEGS SpaceX to Stay Home - Europe Signs BILLIONS Without Them",
+      "url": "https://www.youtube.com/watch?v=HN7FLGJtPZ4",
+      "view_count": 24000,
+      "duration_sec": 455,
+      "tab": "videos"
+    },
+    {
+      "video_id": "b6Gc5XYDi_w",
+      "title": "Europe SNUBS Amazon and Microsoft - 4 Giants FORMALLY WIN, US Kill Switch DEAD",
+      "url": "https://www.youtube.com/watch?v=b6Gc5XYDi_w",
+      "view_count": 35000,
+      "duration_sec": 490,
+      "tab": "videos"
+    },
+    {
+      "video_id": "WZJZg_shmoI",
+      "title": "Denmark SNUBS America's Patriot Missiles - Lockheed and RTX LOSE an $8.5 Billion Sale",
+      "url": "https://www.youtube.com/watch?v=WZJZg_shmoI",
+      "view_count": 308000,
+      "duration_sec": 455,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uQrMUCcmfGE",
+      "title": "France BUYS 30% of Europe's Starlink Rival - 600 Satellites Musk CAN'T Switch Off",
+      "url": "https://www.youtube.com/watch?v=uQrMUCcmfGE",
+      "view_count": 556000,
+      "duration_sec": 641,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RuH2OOIykEs",
+      "title": "A German State DUMPS Microsoft Outlook - 40,000 Mailboxes GONE, 80% of Desks Switched",
+      "url": "https://www.youtube.com/watch?v=RuH2OOIykEs",
+      "view_count": 64000,
+      "duration_sec": 629,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AvruqHpBnI8",
+      "title": "Germany REJECTS Trump's Demand to Quit the War Crimes Court - 100% of EU STAYED",
+      "url": "https://www.youtube.com/watch?v=AvruqHpBnI8",
+      "view_count": 409000,
+      "duration_sec": 617,
+      "tab": "videos"
+    },
+    {
+      "video_id": "q7mcjNWNuM8",
+      "title": "Boeing LOST Italy's Military Tanker Fleet - €1.4 Billion Went to AIRBUS Instead",
+      "url": "https://www.youtube.com/watch?v=q7mcjNWNuM8",
+      "view_count": 241000,
+      "duration_sec": 609,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:45Z",
+  "data_source": "youtube_public_ytdlp"
+}

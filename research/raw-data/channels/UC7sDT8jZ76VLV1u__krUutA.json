@@ -1,0 +1,191 @@
+{
+  "channel_id": "UC7sDT8jZ76VLV1u__krUutA",
+  "channel_name": "DUST",
+  "channel_url": "https://www.youtube.com/channel/UC7sDT8jZ76VLV1u__krUutA",
+  "channel_handle": "@watchdust",
+  "primary_niche": "animated-storytelling",
+  "niches_seen": [
+    "animated-storytelling"
+  ],
+  "subscriber_count": 353,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 124500.0,
+  "mean_views": 172416.7,
+  "max_views": 690000,
+  "min_views": 37000,
+  "outlier_hits_2x_median": 2,
+  "outlier_hits_2x_subs": 12,
+  "strong_hits_20k": 12,
+  "strong_hits_100k": 9,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 312911,
+  "best_views_to_subs": 886.433,
+  "recent_videos": [
+    {
+      "video_id": "xJhC263Rj9k",
+      "title": "Query | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=xJhC263Rj9k",
+      "view_count": 144000,
+      "duration_sec": 699,
+      "tab": "videos"
+    },
+    {
+      "video_id": "c3CCCvgg0sk",
+      "title": "Awake | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=c3CCCvgg0sk",
+      "view_count": 121000,
+      "duration_sec": 688,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_oMqyOTmd3c",
+      "title": "The Detached | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=_oMqyOTmd3c",
+      "view_count": 102000,
+      "duration_sec": 863,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6YVLLkWE_9w",
+      "title": "Downsized | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=6YVLLkWE_9w",
+      "view_count": null,
+      "duration_sec": 517,
+      "tab": "videos"
+    },
+    {
+      "video_id": "JiGrx-9RDYw",
+      "title": "HYPERBURN | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=JiGrx-9RDYw",
+      "view_count": null,
+      "duration_sec": 668,
+      "tab": "videos"
+    },
+    {
+      "video_id": "g5WsM0G-_Ks",
+      "title": "The Reclaimers | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=g5WsM0G-_Ks",
+      "view_count": null,
+      "duration_sec": 1148,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Lh-kx8B2bV8",
+      "title": "Hivemind Deluxe | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=Lh-kx8B2bV8",
+      "view_count": 128000,
+      "duration_sec": 606,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4ykjtJRfong",
+      "title": "The Traveler | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=4ykjtJRfong",
+      "view_count": null,
+      "duration_sec": 1078,
+      "tab": "videos"
+    },
+    {
+      "video_id": "aidf398sGi8",
+      "title": "Drifters | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=aidf398sGi8",
+      "view_count": null,
+      "duration_sec": 874,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MpHFE2LvaiM",
+      "title": "RESET | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=MpHFE2LvaiM",
+      "view_count": 148000,
+      "duration_sec": 878,
+      "tab": "videos"
+    },
+    {
+      "video_id": "e9RCEkrSiXY",
+      "title": "Anesthesia | Sci-Fi Short Film | DUST | Starring Aaron Staton",
+      "url": "https://www.youtube.com/watch?v=e9RCEkrSiXY",
+      "view_count": 288000,
+      "duration_sec": 718,
+      "tab": "videos"
+    },
+    {
+      "video_id": "lGexQ5w3_eQ",
+      "title": "Astronaut | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=lGexQ5w3_eQ",
+      "view_count": 103000,
+      "duration_sec": 442,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6EBP72P5z20",
+      "title": "Civil Service | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=6EBP72P5z20",
+      "view_count": null,
+      "duration_sec": 861,
+      "tab": "videos"
+    },
+    {
+      "video_id": "zq1tS9qSfnw",
+      "title": "LOOP | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=zq1tS9qSfnw",
+      "view_count": null,
+      "duration_sec": 1181,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uqUwryE1uSo",
+      "title": "Alpha Test | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=uqUwryE1uSo",
+      "view_count": null,
+      "duration_sec": 750,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Dt76Bfd6yZ0",
+      "title": "Love Bytes | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=Dt76Bfd6yZ0",
+      "view_count": 90000,
+      "duration_sec": 483,
+      "tab": "videos"
+    },
+    {
+      "video_id": "iQ5gf8iVsJ4",
+      "title": "096 | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=iQ5gf8iVsJ4",
+      "view_count": 690000,
+      "duration_sec": 1277,
+      "tab": "videos"
+    },
+    {
+      "video_id": "K1nn6tR2AnU",
+      "title": "Dreamlink | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=K1nn6tR2AnU",
+      "view_count": 72000,
+      "duration_sec": 1116,
+      "tab": "videos"
+    },
+    {
+      "video_id": "08IZEQQlxcs",
+      "title": "Sci-Fi Short Film \"Mom\" | DUST",
+      "url": "https://www.youtube.com/watch?v=08IZEQQlxcs",
+      "view_count": 37000,
+      "duration_sec": 549,
+      "tab": "videos"
+    },
+    {
+      "video_id": "G_6bj8NoX_w",
+      "title": "Void | Sci-Fi Short Film | DUST",
+      "url": "https://www.youtube.com/watch?v=G_6bj8NoX_w",
+      "view_count": 146000,
+      "duration_sec": 677,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:29:30Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCqPjPLVF29ngm4V3F780aTQ",
+  "channel_name": "EverettEngineers",
+  "channel_url": "https://www.youtube.com/channel/UCqPjPLVF29ngm4V3F780aTQ",
+  "channel_handle": "@everettengineers",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments"
+  ],
+  "subscriber_count": 358,
+  "channel_tier": "nano_<1k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 218.5,
+  "mean_views": 496.7,
+  "max_views": 2300,
+  "min_views": 43,
+  "outlier_hits_2x_median": 0,
+  "outlier_hits_2x_subs": 5,
+  "strong_hits_20k": 0,
+  "strong_hits_100k": 0,
+  "repeatability_status": "low_traction",
+  "discovered_video_count": 1,
+  "best_discovered_views": 2363,
+  "best_views_to_subs": 6.601,
+  "recent_videos": [
+    {
+      "video_id": "TeIh1IkIDJI",
+      "title": "Introducing Nihil: the agentic hardware-in-the-loop IDE",
+      "url": "https://www.youtube.com/watch?v=TeIh1IkIDJI",
+      "view_count": 2300,
+      "duration_sec": 601,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KkLrWY2BzfI",
+      "title": "Attaching the GSA 28 Elevator Servo",
+      "url": "https://www.youtube.com/watch?v=KkLrWY2BzfI",
+      "view_count": 283,
+      "duration_sec": 786,
+      "tab": "videos"
+    },
+    {
+      "video_id": "faeHY7tGjtM",
+      "title": "Tapping GSA 28 Rod Arm & Finishing Connector",
+      "url": "https://www.youtube.com/watch?v=faeHY7tGjtM",
+      "view_count": 216,
+      "duration_sec": 636,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ovpskWI9ruk",
+      "title": "Drilling & Riveting Elevator Bellcrank for Autopilot",
+      "url": "https://www.youtube.com/watch?v=ovpskWI9ruk",
+      "view_count": 357,
+      "duration_sec": 577,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ebjmFpKXGXQ",
+      "title": "Installing Flap Actuator & Epoxying Brackets",
+      "url": "https://www.youtube.com/watch?v=ebjmFpKXGXQ",
+      "view_count": 140,
+      "duration_sec": 756,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ABZAKGjqrd0",
+      "title": "Mating The Crankcase On My $150K Engine",
+      "url": "https://www.youtube.com/watch?v=ABZAKGjqrd0",
+      "view_count": 1000,
+      "duration_sec": 336,
+      "tab": "videos"
+    },
+    {
+      "video_id": "77qi-n7Xti0",
+      "title": "Aux Jacks & TO/GA Buttons",
+      "url": "https://www.youtube.com/watch?v=77qi-n7Xti0",
+      "view_count": 757,
+      "duration_sec": 263,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Kbx3Tr-b4BI",
+      "title": "Drilling Holes for Electric Flaps",
+      "url": "https://www.youtube.com/watch?v=Kbx3Tr-b4BI",
+      "view_count": 1400,
+      "duration_sec": 696,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vgU-JCwJcbw",
+      "title": "Finally Mounting Center Instrument Panel",
+      "url": "https://www.youtube.com/watch?v=vgU-JCwJcbw",
+      "view_count": 562,
+      "duration_sec": 481,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QyI4Tk6ViAg",
+      "title": "Easy PWM Cockpit Lighting for $10",
+      "url": "https://www.youtube.com/watch?v=QyI4Tk6ViAg",
+      "view_count": 1500,
+      "duration_sec": 961,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dVksS2kzQzI",
+      "title": "Installing Mechanical Gauges & USB Charger",
+      "url": "https://www.youtube.com/watch?v=dVksS2kzQzI",
+      "view_count": 74,
+      "duration_sec": 406,
+      "tab": "videos"
+    },
+    {
+      "video_id": "dUhF-gPZQ5k",
+      "title": "Light Engine Work & Oil Nozzle Install",
+      "url": "https://www.youtube.com/watch?v=dUhF-gPZQ5k",
+      "view_count": 43,
+      "duration_sec": 466,
+      "tab": "videos"
+    },
+    {
+      "video_id": "60u4jA6gcEE",
+      "title": "Wiring Gear Lighting Was Harder Than I Thought",
+      "url": "https://www.youtube.com/watch?v=60u4jA6gcEE",
+      "view_count": 325,
+      "duration_sec": 751,
+      "tab": "videos"
+    },
+    {
+      "video_id": "N_tg20lZbeU",
+      "title": "Finishing GEA 24 Harness",
+      "url": "https://www.youtube.com/watch?v=N_tg20lZbeU",
+      "view_count": 204,
+      "duration_sec": 811,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ouSYtXy1r1A",
+      "title": "Wiring Lighting Bus & GEA 24 Sensors",
+      "url": "https://www.youtube.com/watch?v=ouSYtXy1r1A",
+      "view_count": 118,
+      "duration_sec": 761,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Is7wrcR8SwM",
+      "title": "Cirrus SR20 - McClellan to Tahoe",
+      "url": "https://www.youtube.com/watch?v=Is7wrcR8SwM",
+      "view_count": 221,
+      "duration_sec": 2027,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6VUvIZ3V54w",
+      "title": "Cirrus SR20 - Tahoe to McClellan",
+      "url": "https://www.youtube.com/watch?v=6VUvIZ3V54w",
+      "view_count": 100,
+      "duration_sec": 563,
+      "tab": "videos"
+    },
+    {
+      "video_id": "m35nzqw78nU",
+      "title": "Wiring & Hydraulic Sensors",
+      "url": "https://www.youtube.com/watch?v=m35nzqw78nU",
+      "view_count": 45,
+      "duration_sec": 485,
+      "tab": "videos"
+    },
+    {
+      "video_id": "tLVPS6gh0HM",
+      "title": "Cleaning Lycoming Case - Discovered a Problem!",
+      "url": "https://www.youtube.com/watch?v=tLVPS6gh0HM",
+      "view_count": 153,
+      "duration_sec": 756,
+      "tab": "videos"
+    },
+    {
+      "video_id": "QRPVKrhG7g8",
+      "title": "Custom Aircraft Glovebox & Pliobond",
+      "url": "https://www.youtube.com/watch?v=QRPVKrhG7g8",
+      "view_count": 136,
+      "duration_sec": 519,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:45Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 412,
+  "word_count": 2711,
+  "words_per_minute": 160.1,
+  "hook_0_3s": "Picture this. You're floating on your back in a warm,",
+  "hook_3_5s": "You're floating on your back in a warm, calm sea.",
+  "hook_5_10s": "calm sea. The water is clear, the sun is hot on your face, and the only sound is small",
+  "hook_10_30s": "your face, and the only sound is small waves lapping at your ears. an ordinary day, million years ago, off the coast of what will one day be North America. And you're relaxed because you know how the ocean works. You're not alone out here. Somewhere beneath you, a mosasaur is cruising through the blue. A sea lizard",
+  "hook_30_60s": "cruising through the blue. A sea lizard around 12 m long, about the length of a city bus. Sooner or later, it has to come up for air, just like you. But the mosasaur isn't the thing you should be worried about. Far off to the southwest, the horizon starts to glow. A light brighter than the sun swelling up into the sky. And for a few seconds, everything around you is perfectly quiet. We'll come back to this moment because for most of Earth's history, the",
+  "cues_sample": [
+    {
+      "start": 1.49,
+      "end": 1.5,
+      "text": "Picture this."
+    },
+    {
+      "start": 1.5,
+      "end": 3.79,
+      "text": "You're floating on your back in a warm,"
+    },
+    {
+      "start": 3.8,
+      "end": 5.49,
+      "text": "calm sea."
+    },
+    {
+      "start": 5.5,
+      "end": 8.09,
+      "text": "The water is clear, the sun is hot on"
+    },
+    {
+      "start": 8.1,
+      "end": 10.89,
+      "text": "your face, and the only sound is small"
+    },
+    {
+      "start": 10.9,
+      "end": 13.39,
+      "text": "waves lapping at your ears."
+    },
+    {
+      "start": 13.4,
+      "end": 15.29,
+      "text": "an ordinary day,"
+    },
+    {
+      "start": 15.3,
+      "end": 17.69,
+      "text": "million years ago, off the coast of what"
+    },
+    {
+      "start": 17.7,
+      "end": 20.09,
+      "text": "will one day be North America."
+    },
+    {
+      "start": 20.1,
+      "end": 22.29,
+      "text": "And you're relaxed because you know how"
+    },
+    {
+      "start": 22.3,
+      "end": 23.99,
+      "text": "the ocean works."
+    },
+    {
+      "start": 24.0,
+      "end": 25.69,
+      "text": "You're not alone out here."
+    },
+    {
+      "start": 25.7,
+      "end": 27.89,
+      "text": "Somewhere beneath you, a mosasaur is"
+    },
+    {
+      "start": 27.9,
+      "end": 30.49,
+      "text": "cruising through the blue. A sea lizard"
+    },
+    {
+      "start": 30.5,
+      "end": 32.99,
+      "text": "around 12 m long, about the length of a"
+    },
+    {
+      "start": 33.0,
+      "end": 34.69,
+      "text": "city bus."
+    },
+    {
+      "start": 34.7,
+      "end": 36.59,
+      "text": "Sooner or later, it has to come up for"
+    },
+    {
+      "start": 36.6,
+      "end": 40.49,
+      "text": "air, just like you."
+    },
+    {
+      "start": 42.09,
+      "end": 42.1,
+      "text": "But the mosasaur isn't the thing you"
+    },
+    {
+      "start": 42.1,
+      "end": 43.69,
+      "text": "should be worried about."
+    },
+    {
+      "start": 43.7,
+      "end": 46.09,
+      "text": "Far off to the southwest, the horizon"
+    },
+    {
+      "start": 46.1,
+      "end": 47.59,
+      "text": "starts to glow."
+    },
+    {
+      "start": 47.6,
+      "end": 50.09,
+      "text": "A light brighter than the sun swelling"
+    },
+    {
+      "start": 50.1,
+      "end": 51.79,
+      "text": "up into the sky."
+    },
+    {
+      "start": 51.8,
+      "end": 54.19,
+      "text": "And for a few seconds, everything around"
+    },
+    {
+      "start": 54.2,
+      "end": 56.59,
+      "text": "you is perfectly quiet."
+    },
+    {
+      "start": 56.6,
+      "end": 58.59,
+      "text": "We'll come back to this moment"
+    },
+    {
+      "start": 58.6,
+      "end": 60.89,
+      "text": "because for most of Earth's history, the"
+    },
+    {
+      "start": 60.9,
+      "end": 63.69,
+      "text": "ocean was nowhere near this friendly."
+    },
+    {
+      "start": 63.7,
+      "end": 65.39,
+      "text": "There was a sea where the air couldn't"
+    },
+    {
+      "start": 65.4,
+      "end": 68.19,
+      "text": "keep you alive for a minute. A sea that"
+    },
+    {
+      "start": 68.2,
+      "end": 70.59,
+      "text": "may have been as hot as a hot tub and"
+    },
+    {
+      "start": 70.6,
+      "end": 73.59,
+      "text": "stank of rotten eggs. And a reptile"
+    },
+    {
+      "start": 73.6,
+      "end": 76.19,
+      "text": "about as long as a blue whale swimming"
+    },
+    {
+      "start": 76.2,
+      "end": 77.99,
+      "text": "right underneath you."
+    },
+    {
+      "start": 78.0,
+      "end": 80.29,
+      "text": "So today, we're putting you there. Not"
+    },
+    {
+      "start": 80.3,
+      "end": 82.59,
+      "text": "looking at bones in a museum, but in the"
+    },
+    {
+      "start": 82.6,
+      "end": 85.29,
+      "text": "water, seeing it all for yourself."
+    },
+    {
+      "start": 85.3,
+      "end": 88.19,
+      "text": "Starting at the very beginning."
+    },
+    {
+      "start": 88.2,
+      "end": 91.39,
+      "text": "It's 3.2 billion years ago. You come up"
+    },
+    {
+      "start": 91.4,
+      "end": 93.69,
+      "text": "through the surface of a shallow sea,"
+    },
+    {
+      "start": 93.7,
+      "end": 95.39,
+      "text": "and the first thing you notice is the"
+    },
+    {
+      "start": 95.4,
+      "end": 96.39,
+      "text": "moon."
+    },
+    {
+      "start": 96.4,
+      "end": 99.69,
+      "text": "It's huge. It's only about 70% as far"
+    },
+    {
+      "start": 99.7,
+      "end": 102.19,
+      "text": "away as it is today, so it looks around"
+    },
+    {
+      "start": 102.2,
+      "end": 104.99,
+      "text": "40% wider than the one you grew up with."
+    },
+    {
+      "start": 105.0,
+      "end": 107.19,
+      "text": "And it pulls on the ocean roughly three"
+    },
+    {
+      "start": 107.2,
+      "end": 109.89,
+      "text": "times as hard. The sun is in a hurry,"
+    },
+    {
+      "start": 109.9,
+      "end": 112.59,
+      "text": "too. A whole day here lasts somewhere"
+    },
+    {
+      "start": 112.6,
+      "end": 116.49,
+      "text": "around 13 hours. That's nearly 700 days"
+    },
+    {
+      "start": 116.5,
+      "end": 119.29,
+      "text": "in a year. A lot of Mondays. Get"
+    },
+    {
+      "start": 119.3,
+      "end": 121.18,
+      "text": "comfortable, and it's already getting"
+    },
+    {
+      "start": 121.19,
+      "end": 122.38,
+      "text": "dark."
+    },
+    {
+      "start": 122.39,
+      "end": 124.28,
+      "text": "You put your face under, and the light"
+    },
+    {
+      "start": 124.29,
+      "end": 126.28,
+      "text": "looks wrong."
+    },
+    {
+      "start": 126.29,
+      "end": 129.08,
+      "text": "A 2025 study suggests the iron in these"
+    },
+    {
+      "start": 129.09,
+      "end": 131.48,
+      "text": "early seas soaked up the blue and the"
+    },
+    {
+      "start": 131.49,
+      "end": 134.08,
+      "text": "red, so the world underwater may have"
+    },
+    {
+      "start": 134.09,
+      "end": 135.78,
+      "text": "glowed green."
+    },
+    {
+      "start": 135.79,
+      "end": 138.08,
+      "text": "So you look around for life, and you"
+    }
+  ],
+  "full_text": "Picture this. You're floating on your back in a warm, calm sea. The water is clear, the sun is hot on your face, and the only sound is small waves lapping at your ears. an ordinary day, million years ago, off the coast of what will one day be North America. And you're relaxed because you know how the ocean works. You're not alone out here. Somewhere beneath you, a mosasaur is cruising through the blue. A sea lizard around 12 m long, about the length of a city bus. Sooner or later, it has to come up for air, just like you. But the mosasaur isn't the thing you should be worried about. Far off to the southwest, the horizon starts to glow. A light brighter than the sun swelling up into the sky. And for a few seconds, everything around you is perfectly quiet. We'll come back to this moment because for most of Earth's history, the ocean was nowhere near this friendly. There was a sea where the air couldn't keep you alive for a minute. A sea that may have been as hot as a hot tub and stank of rotten eggs. And a reptile about as long as a blue whale swimming right underneath you. So today, we're putting you there. Not looking at bones in a museum, but in the water, seeing it all for yourself. Starting at the very beginning. It's 3.2 billion years ago. You come up through the surface of a shallow sea, and the first thing you notice is the moon. It's huge. It's only about 70% as far away as it is today, so it looks around 40% wider than the one you grew up with. And it pulls on the ocean roughly three times as hard. The sun is in a hurry, too. A whole day here lasts somewhere around 13 hours. That's nearly 700 days in a year. A lot of Mondays. Get comfortable, and it's already getting dark. You put your face under, and the light looks wrong. A 2025 study suggests the iron in these early seas soaked up the blue and the red, so the world underwater may have glowed green. So you look around for life, and you find rocks or what look like rocks, low domes and lumpy cones in the shallows, built up layer by layer from sticky mats of microbes. That's it. No fish, no seaweed, no shells. Every living thing on the planet is too small for you to see. So good news, nothing here can eat you. Bad news, you'd still be dead in under a minute because that first breath you took had almost no oxygen in it. The air back then held less than 1/100,000th of the oxygen you're breathing right now. And here's the worst part. You wouldn't feel a thing. Air with no oxygen in it doesn't burn or choke. It feels just like normal air. The US Chemical Safety Board warns that breathing it can knock you unconscious after only one or two breaths. You'd slip down into the green water without ever knowing why. So let's give life some time to fix the air, almost 3 billion years to be exact. It's now 360 million years ago, and you're swimming in a warm sea that covers what's now Ohio. The air is breathable. On the distant shore there are trees, some of the first real forests on Earth. And finally, the sea is full of life. Shark-like fish up to about your size dart past, swallowing smaller fish whole, sometimes tail first. A huge armored fish about the length of a car cruises by with its mouth hanging open, probably straining tiny food out of the water. It doesn't care about you at all. Then something else rises out of the gloom you, and this one does. Dunkleosteus. Up to about four meters long and as heavy as a great white shark, a full meter longer. Its head and shoulders are covered in thick plates of bone like armor, and it doesn't have teeth. Its jaws are edges of bone that slide past each other, keeping themselves sharp every time they close. Computer models suggest it could snap its mouth open in about a fiftieth of a second. That's faster than you can blink, and the back of its jaw closed with a force of more than 5,300 Newtons. That's a harder bite than a spotted hyena, an animal that cracks bones for a living. They weren't even safe from each other. In Cleveland, there's a piece of Dunkleosteus armor with gouges that scientists think came from at least two bites, most likely by another Dunkleosteus. So where do you hide? Not on the bottom. The water down there over the black mud was usually low in oxygen and sometimes had none at all. Above you, open water. Below you, water you can't live in. And in between, you and the armored fish. But somewhere else in this world, in shallow streams and swamps, fish had already started using their fins like legs. Their relatives of the animals that a very very long time from now will lead to you. Remember them. They come back at the end. So what could be worse than a fish with jaws made of bone? Jump ahead about 100 million years to the worst moment in the history of life. 252 million years ago. You slide into the sea and something feels wrong straight away. It's hot. In the time that followed, tropical seas may have reached around 40 degrees. That's the hottest a hot tub is ever supposed to be, and safety agencies warn that if you stay in water that hot for too long, you get drowsy, then you pass out, and then you drown. Out here, there's no getting out. The cause is on the other side of the world where volcanoes in what's now Siberia have been erupting for hundreds of thousands of years. Their gases are heating the planet, and as the ocean warms, it loses its oxygen. One model suggests the oceans lost around 80% of it. Then comes the smell, rotten eggs. It's hydrogen sulfide, a gas made by bacteria that thrive in water with no oxygen. There's evidence it rose all the way up into the sunlit water near the surface, right where you're floating. Some scientists think it may even have escaped into the air. At low levels, you'd smell it. At higher levels, the gas knocks out your sense of smell, and the stink just disappears. And at very high levels, according to OSHA, one or two breaths can make you collapse. So the moment to really worry isn't when you smell rotten eggs, it's when the smell goes away. And the water is turning acidic, too. By the end, roughly four out of every five species in the sea were gone. There are hardly any predators left here to hunt you. It doesn't matter. The ocean is doing it all by itself. But life did recover, and it came back big. Only about 6 million years later, in a sea over what's now Nevada, you'd be sharing the water with Cymbospondylus, an ichthyosaur, a reptile shaped a bit like a dolphin, more than 17 m long with a skull around 2 m long, as big as a sperm whale. And they kept getting bigger. 202 million years ago, you're swimming off what's now the coast of Southwest England. Something passes underneath you and keeps passing and keeps passing. Ichthyotitan, an ichthyosaur that may have been around 25 m long. That's close to the length of a blue whale. Next to it, you're about the size a hamster is next to you. We only know it existed because in 2020 an 11 year old named Ruby Reynolds was hunting for fossils on a beach in Somerset with her dad and found part of its jaw. 11 years old and she found a sea monster. Most of us were happy with a nice shell. 50 million years later it's night. You're in a Jurassic sea over what's now Dorset and you can barely see your own hand. That's a problem because the things around you can see just fine. Ichthyosaurs of this time had eyes over 20 cm across, about the size of your face. Some of the biggest eyes of any animal that has ever lived. One scientist calculated they could see well enough in dim light to spot prey 500 m down. Out here in the dark you're the only one who's blind and they aren't even the biggest problem. In 2022 fossil hunters pulled a pliosaur skull out of the cliffs at Kimmeridge Bay, 2 m long with around 130 teeth. The whole animal was probably 8 or 9 m long, possibly as much as 12. Researchers at the University of Bristol estimate it could bite with up to 33,000 Newtons. That's about six times Dunkleosteus and right on top of its skull is a small hole that probably held a third eye, one that could sense light. Now jump to about 80 million years ago and you're floating in the middle of North America. A sea runs straight through the continent and you're over what's now Kansas with a couple of hundred meters of water under your feet. A Pteranodon glides overhead on wings around 6 m across. A bird about as long as you are tall paddles past at the surface. It can't fly and it has teeth. Then a small head rises out of the water on the end of a neck about 7 m long, Elasmosaurus. That neck had 72 bones in it. Yours has seven and underneath all of them Tylosaurus. A Mosasaur up to around 13 m long. Scientists have found what Tylosaurus ate, preserved inside them. Plesiosaur, fish, another mosasaur, and that diving bird you just saw. In this sea, nearly everything around you was something's dinner, including you. Even the ammonites, squid relatives in coiled shells, were getting huge. The biggest one ever found lived around this time in what's now Germany, and its shell was about 1.8 m across. Stand it on its edge, and it's taller than most people. And a few million years later, this same sea held Archelon, a sea turtle up to about 4 and 1/2 m long, the size of a car. A car with a beak. Which brings us back to where we started, that warm, calm sea 66 million years ago. By now, the mosasaurs rule the oceans. Some of their backbones even showed damage from the bends, the same thing that hits human divers who come up too fast. So we know they dove deep and then raced back to the surface for air, right where you're floating. And then, that light on the horizon. An asteroid somewhere around 10 to 15 km wide has just hit the coast of what's now Mexico with the energy of roughly 100 million megatons of TNT. 10 minutes later, a wave a kilometer and a half high is surging away from the crater. Within an hour, the tsunami is crossing the North Atlantic. A 2022 computer model found it carried up to 30,000 times the energy of the 2004 Indian Ocean tsunami, with waves more than 10 m high rolling toward the coasts. Out in deep water, it might not even look like a wave to you, just the whole sea slowly rising around you and slowly sinking back down. Then, the sky. As rock blasted out by the impact rains back through the atmosphere. Some scientists think the sky glowed with heat like the inside of an oven for minutes or even hours. So what would you actually do? Let's go through it. You could swim for the shore, but the shore is exactly where that wave is headed and it moves a lot faster than you do. You could dive and wait out the heat underwater, but you can hold your breath for maybe a minute and that sky could stay hot for hours. Or you could just float, keep your head low and wait. Out in deep water that's honestly your best plan. And if the sky really did glow the water around you might be one of the best places on Earth to be for now. Because it's what comes next that kills you. Dust fills the sky. In 1 2023 model the finest dust hung in the air for up to 15 years and plants and plankton couldn't photosynthesize for almost two years. The planet cooled by up to 15 degrees. The sea around you goes dark and cold and the food chain starts to collapse from the bottom up. Around three quarters of all species died and the mosasaurs, the plesiosaurs and the ammonites went with them. You might survive the day. It's the next two years you wouldn't. So with the giant reptiles gone did the ocean finally calm down? Not even close. The sea was taken over by sharks and mammals and around 10 million years ago off the coast of what's now Peru two of the biggest predators that have ever lived were hunting in the same waters. Even the birds overhead look wrong. Seabirds with wings up to 5 m across and jaws lined with bony spikes that look like teeth. But the real problem is below you. The first is megalodon, at least 15 m long, possibly 20 or more with teeth around 18 cm long. Its bite has been estimated at up to 18 tons",
+  "video_id": "HCbO5TRzer8",
+  "vtt_file": "HCbO5TRzer8.en.vtt"
+}

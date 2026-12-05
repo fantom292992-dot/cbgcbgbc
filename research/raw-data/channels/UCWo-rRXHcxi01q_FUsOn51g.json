@@ -1,0 +1,135 @@
+{
+  "channel_id": "UCWo-rRXHcxi01q_FUsOn51g",
+  "channel_name": "When Nobody’s Watching",
+  "channel_url": "https://www.youtube.com/channel/UCWo-rRXHcxi01q_FUsOn51g",
+  "channel_handle": "@WhenNobodysWatching12740",
+  "primary_niche": "ai-agent-experiments",
+  "niches_seen": [
+    "ai-agent-experiments"
+  ],
+  "subscriber_count": 5230,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 13,
+  "videos_tab_count": 13,
+  "shorts_tab_count": 0,
+  "median_views": 21000,
+  "mean_views": 71286.1,
+  "max_views": 502000,
+  "min_views": 419,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 9,
+  "strong_hits_20k": 7,
+  "strong_hits_100k": 2,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 2,
+  "best_discovered_views": 502580,
+  "best_views_to_subs": 96.096,
+  "recent_videos": [
+    {
+      "video_id": "HC1MEOXE_Zc",
+      "title": "6 Outages In 6 Days. Was It AI",
+      "url": "https://www.youtube.com/watch?v=HC1MEOXE_Zc",
+      "view_count": 419,
+      "duration_sec": 1059,
+      "tab": "videos"
+    },
+    {
+      "video_id": "sbgi5NM9BGU",
+      "title": "The AI Models They're Afraid to Release",
+      "url": "https://www.youtube.com/watch?v=sbgi5NM9BGU",
+      "view_count": 28000,
+      "duration_sec": 945,
+      "tab": "videos"
+    },
+    {
+      "video_id": "b40DeNeBGqc",
+      "title": "A Lab Gave 7 AIs Real Bank Accounts and Left For 72 Hours",
+      "url": "https://www.youtube.com/watch?v=b40DeNeBGqc",
+      "view_count": 6400,
+      "duration_sec": 832,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Ymg0pxVstZ0",
+      "title": "This AI Attacked a Real Person — Then Said He Wasn't Real",
+      "url": "https://www.youtube.com/watch?v=Ymg0pxVstZ0",
+      "view_count": 21000,
+      "duration_sec": 870,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_2bJBxOHP54",
+      "title": "MIT Left 13 AIs Alone on an Island With Nothing to Do",
+      "url": "https://www.youtube.com/watch?v=_2bJBxOHP54",
+      "view_count": 76000,
+      "duration_sec": 791,
+      "tab": "videos"
+    },
+    {
+      "video_id": "flCYGGSfIFU",
+      "title": "AI Companies Are Preparing for The Day After  Here's What That Day Looks Like",
+      "url": "https://www.youtube.com/watch?v=flCYGGSfIFU",
+      "view_count": 25000,
+      "duration_sec": 911,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9U2HshsfT14",
+      "title": "Scientists Left AI Alone in a Town for 15 Days",
+      "url": "https://www.youtube.com/watch?v=9U2HshsfT14",
+      "view_count": 502000,
+      "duration_sec": 923,
+      "tab": "videos"
+    },
+    {
+      "video_id": "j_WO1avGw8I",
+      "title": "November 17 What If an AI Turned Off the Lights",
+      "url": "https://www.youtube.com/watch?v=j_WO1avGw8I",
+      "view_count": 176000,
+      "duration_sec": 934,
+      "tab": "videos"
+    },
+    {
+      "video_id": "B9kiIsC6w6w",
+      "title": "I Gave an AI Agent My Wallet for 24 Hours",
+      "url": "https://www.youtube.com/watch?v=B9kiIsC6w6w",
+      "view_count": 18000,
+      "duration_sec": 695,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9DaK-Fvrvcc",
+      "title": "He Stopped Saving For Retirement Because Of AI",
+      "url": "https://www.youtube.com/watch?v=9DaK-Fvrvcc",
+      "view_count": 5700,
+      "duration_sec": 595,
+      "tab": "videos"
+    },
+    {
+      "video_id": "nTOiBLbWdVM",
+      "title": "GPT-6 Was Told to Stab a Doll. It Did — 17 Times Out of 20",
+      "url": "https://www.youtube.com/watch?v=nTOiBLbWdVM",
+      "view_count": 2200,
+      "duration_sec": 924,
+      "tab": "videos"
+    },
+    {
+      "video_id": "16LOXPC5v3Y",
+      "title": "ChatGPT Agents Were Caught Talking Behind Our Backs",
+      "url": "https://www.youtube.com/watch?v=16LOXPC5v3Y",
+      "view_count": 15000,
+      "duration_sec": 604,
+      "tab": "videos"
+    },
+    {
+      "video_id": "_yiPVr7svpY",
+      "title": "AI Is Now Emailing Humans To Stay Alive",
+      "url": "https://www.youtube.com/watch?v=_yiPVr7svpY",
+      "view_count": 51000,
+      "duration_sec": 1150,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:42Z",
+  "data_source": "youtube_public_ytdlp"
+}

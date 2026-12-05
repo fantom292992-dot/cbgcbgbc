@@ -1,0 +1,1771 @@
+[
+  {
+    "slug": "extreme-survival-scenarios",
+    "name": "Extreme Survival & What-If 3D Scenarios",
+    "category": "Entertainment & Science",
+    "format_focus": "Hybrid (Long-Form + Shorts)",
+    "rpm_tier": "General Edutainment ($5-$10 LF / $0.08-$0.22 Shorts est.)",
+    "scores": {
+      "current_demand": 10.0,
+      "growth_momentum": 9.55,
+      "new_channel_opportunity": 10.0,
+      "competition_ease": 8.8,
+      "monetization_potential": 7.4,
+      "production_feasibility": 8.2,
+      "repeatability": 9.0,
+      "long_term_sustainability": 7.8,
+      "monetization_safety": 8.5
+    },
+    "weighted_total": 8.96,
+    "indices": {
+      "fastest_ypp": 9.27,
+      "long_term_revenue": 8.12,
+      "difficulty_balance": 8.65,
+      "new_creator": 9.06,
+      "multi_channel": 9.04
+    },
+    "metrics": {
+      "english_videos": 33,
+      "long_form_videos": 27,
+      "long_form_8m_plus": 23,
+      "shorts_videos": 6,
+      "median_views": 288388,
+      "median_views_per_day": 11480.4,
+      "median_lf_views_per_day": 10319.9,
+      "max_views": 49394840,
+      "small_30d_breakouts": 16,
+      "small_repeatable_channels": 14,
+      "total_repeatable_channels": 15,
+      "sampled_channels": 20,
+      "repeatable_ratio": 0.75
+    },
+    "vidiq_search": {
+      "index": 1,
+      "niche_slug": "extreme-survival-scenarios",
+      "query": "what if 3d simulation",
+      "url": "https://www.youtube.com/results?search_query=what+if+3d+simulation",
+      "collected_utc": "2026-12-04T23:31:13.492Z",
+      "overall_score": 70,
+      "overall_rating": "HIGH",
+      "volume": "High",
+      "competition": "Low",
+      "highest_views": "21.7M",
+      "avg_views": "4.0M",
+      "avg_subs": "3.9M",
+      "avg_age": "2 years",
+      "last_7_days": "1/16",
+      "top_videos": [
+        {
+          "title": "Is Reality Real? The Simulation Argument",
+          "channel": "Kurzgesagt – In a Nutshell",
+          "video_url": "https://www.youtube.com/watch?v=tlTKTTt47WE",
+          "vph": "31",
+          "outlier_score": null
+        },
+        {
+          "title": "We Live in a Simulation. The evidence is everywhere. All you have to do is look.",
+          "channel": "The Why Files",
+          "video_url": "https://www.youtube.com/watch?v=4wMhXxZ1zNM",
+          "vph": "280",
+          "outlier_score": null
+        },
+        {
+          "title": "What If Every Asteroid Hit Earth at Once? (SIMULATION)",
+          "channel": "What If",
+          "video_url": "https://www.youtube.com/watch?v=Q9F0z4CR0gM",
+          "vph": "1.5K",
+          "outlier_score": "5.5x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Established giants (What If, Zack D. style Shorts) compete heavily on generic topics; requires sharper 3D simulation framing.",
+      "Shorts-heavy channels risk lower blended RPM if not anchored by 8+ minute long-form uploads."
+    ],
+    "shortlisted": true,
+    "ranks": {
+      "overall": 1,
+      "fastest_ypp": 1,
+      "long_term_revenue": 9,
+      "difficulty_balance": 1,
+      "new_creator": 1,
+      "multi_channel": 1
+    }
+  },
+  {
+    "slug": "prehistoric-paleo-3d",
+    "name": "Prehistoric & Paleontology 3D Creature Survival",
+    "category": "History & Science",
+    "format_focus": "Long-Form + Shorts",
+    "rpm_tier": "Science/Documentary ($6-$11 LF est.)",
+    "scores": {
+      "current_demand": 8.35,
+      "growth_momentum": 8.4,
+      "new_channel_opportunity": 8.2,
+      "competition_ease": 9.9,
+      "monetization_potential": 7.6,
+      "production_feasibility": 8.0,
+      "repeatability": 9.46,
+      "long_term_sustainability": 8.2,
+      "monetization_safety": 9.0
+    },
+    "weighted_total": 8.48,
+    "indices": {
+      "fastest_ypp": 8.55,
+      "long_term_revenue": 8.33,
+      "difficulty_balance": 8.31,
+      "new_creator": 8.88,
+      "multi_channel": 8.47
+    },
+    "metrics": {
+      "english_videos": 29,
+      "long_form_videos": 22,
+      "long_form_8m_plus": 16,
+      "shorts_videos": 7,
+      "median_views": 13097,
+      "median_views_per_day": 1537.2,
+      "median_lf_views_per_day": 944.9,
+      "max_views": 21249736,
+      "small_30d_breakouts": 8,
+      "small_repeatable_channels": 7,
+      "total_repeatable_channels": 8,
+      "sampled_channels": 8,
+      "repeatable_ratio": 1.0
+    },
+    "vidiq_search": {
+      "index": 7,
+      "niche_slug": "prehistoric-paleo-3d",
+      "query": "prehistoric ocean 3d documentary",
+      "url": "https://www.youtube.com/results?search_query=prehistoric+ocean+3d+documentary",
+      "collected_utc": "2026-12-04T23:33:37.660Z",
+      "overall_score": 28,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Low",
+      "highest_views": "11.2M",
+      "avg_views": "804.8K",
+      "avg_subs": "189.4K",
+      "avg_age": "2 years",
+      "last_7_days": "1/19",
+      "top_videos": [
+        {
+          "title": "This Prehistoric Ocean Was Thalassophobia On Steroids",
+          "channel": "ExtinctZoo",
+          "video_url": "https://www.youtube.com/watch?v=SpoqgjauXSg",
+          "vph": "532",
+          "outlier_score": "4.5x"
+        },
+        {
+          "title": "The Secrets of the Ancient Sea - 360 degree animation",
+          "channel": "Eesti Loodusmuuseum",
+          "video_url": "https://www.youtube.com/watch?v=cGQd_qNGYgA",
+          "vph": "2",
+          "outlier_score": ">100x"
+        },
+        {
+          "title": "Подорож морського короля до доісторичного світу IMAX 2010 1080p x264 DTS KiNGDOM",
+          "channel": "thecostyro74",
+          "video_url": "https://www.youtube.com/watch?v=QgugvTUjP4k",
+          "vph": null,
+          "outlier_score": ">100x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Narrower total TAM than broad engineering/survival; must expand into deep-sea, Ice Age, and speculative evolution.",
+      "Requires building a reusable rigged 3D creature/biome library upfront."
+    ],
+    "shortlisted": true,
+    "ranks": {
+      "overall": 2,
+      "fastest_ypp": 3,
+      "long_term_revenue": 3,
+      "difficulty_balance": 2,
+      "new_creator": 2,
+      "multi_channel": 2
+    }
+  },
+  {
+    "slug": "animated-storytelling",
+    "name": "Stylized Animated Storytelling & Tales",
+    "category": "Animation & Storytelling",
+    "format_focus": "Shorts-Skewed / Short Films",
+    "rpm_tier": "Entertainment/Animation ($3.50-$7 LF / $0.05-$0.14 Shorts est.)",
+    "scores": {
+      "current_demand": 9.36,
+      "growth_momentum": 7.95,
+      "new_channel_opportunity": 9.95,
+      "competition_ease": 6.4,
+      "monetization_potential": 6.5,
+      "production_feasibility": 6.8,
+      "repeatability": 9.53,
+      "long_term_sustainability": 8.0,
+      "monetization_safety": 8.6
+    },
+    "weighted_total": 8.17,
+    "indices": {
+      "fastest_ypp": 8.76,
+      "long_term_revenue": 7.57,
+      "difficulty_balance": 8.15,
+      "new_creator": 8.48,
+      "multi_channel": 8.46
+    },
+    "metrics": {
+      "english_videos": 32,
+      "long_form_videos": 24,
+      "long_form_8m_plus": 11,
+      "shorts_videos": 8,
+      "median_views": 243863.0,
+      "median_views_per_day": 9269.4,
+      "median_lf_views_per_day": 4058.3,
+      "max_views": 11871485,
+      "small_30d_breakouts": 11,
+      "small_repeatable_channels": 9,
+      "total_repeatable_channels": 15,
+      "sampled_channels": 17,
+      "repeatable_ratio": 0.882
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Long-form narrative animation is labor-intensive (>15-25h/video) unless tightly constrained to stylized motion-comic or AI-assisted workflows.",
+      "Lower advertiser intent and RPM than education/tech/finance."
+    ],
+    "shortlisted": true,
+    "ranks": {
+      "overall": 3,
+      "fastest_ypp": 2,
+      "long_term_revenue": 16,
+      "difficulty_balance": 3,
+      "new_creator": 3,
+      "multi_channel": 3
+    }
+  },
+  {
+    "slug": "history-visual-docs",
+    "name": "Visual & Animated History Documentaries",
+    "category": "History",
+    "format_focus": "Long-Form (12-25 min)",
+    "rpm_tier": "History/Documentary ($6-$12 LF est.)",
+    "scores": {
+      "current_demand": 8.81,
+      "growth_momentum": 7.6,
+      "new_channel_opportunity": 7.15,
+      "competition_ease": 8.4,
+      "monetization_potential": 7.8,
+      "production_feasibility": 7.6,
+      "repeatability": 8.38,
+      "long_term_sustainability": 9.0,
+      "monetization_safety": 8.6
+    },
+    "weighted_total": 8.02,
+    "indices": {
+      "fastest_ypp": 7.72,
+      "long_term_revenue": 8.42,
+      "difficulty_balance": 7.76,
+      "new_creator": 7.93,
+      "multi_channel": 7.67
+    },
+    "metrics": {
+      "english_videos": 26,
+      "long_form_videos": 21,
+      "long_form_8m_plus": 16,
+      "shorts_videos": 5,
+      "median_views": 57510.5,
+      "median_views_per_day": 3523.3,
+      "median_lf_views_per_day": 2022.6,
+      "max_views": 12011614,
+      "small_30d_breakouts": 5,
+      "small_repeatable_channels": 6,
+      "total_repeatable_channels": 8,
+      "sampled_channels": 10,
+      "repeatable_ratio": 0.8
+    },
+    "vidiq_search": {
+      "index": 10,
+      "niche_slug": "history-visual-docs",
+      "query": "untold history documentary animated",
+      "url": "https://www.youtube.com/results?search_query=untold+history+documentary+animated",
+      "collected_utc": "2026-12-04T23:34:47.200Z",
+      "overall_score": 28,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Low",
+      "highest_views": "5.2M",
+      "avg_views": "1.5M",
+      "avg_subs": "2.1M",
+      "avg_age": "a year",
+      "last_7_days": "0/13",
+      "top_videos": [
+        {
+          "title": "1500 Years of Russian History in 27 Minutes [NO AI]",
+          "channel": "Animated History",
+          "video_url": "https://www.youtube.com/watch?v=pBJpDpMqigw",
+          "vph": "72",
+          "outlier_score": "1.7x"
+        },
+        {
+          "title": "Your American History Class Skipped the Worst Parts",
+          "channel": "Animated History",
+          "video_url": "https://www.youtube.com/watch?v=iV6KAmHb04o",
+          "vph": "853",
+          "outlier_score": "2x"
+        },
+        {
+          "title": "The Untold Story of Mansa Musa | Africa’s Greatest King | Animated History Story",
+          "channel": "Before & After America",
+          "video_url": "https://www.youtube.com/watch?v=GIF4WGtzPFk",
+          "vph": "2",
+          "outlier_score": null
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "War/conflict topics risk yellow-icon limited ads unless framed strictly educationally.",
+      "Crowded established incumbents (Oversimplified, Kings and Generals, Animated History)."
+    ],
+    "shortlisted": true,
+    "ranks": {
+      "overall": 4,
+      "fastest_ypp": 6,
+      "long_term_revenue": 2,
+      "difficulty_balance": 6,
+      "new_creator": 5,
+      "multi_channel": 9
+    }
+  },
+  {
+    "slug": "internet-culture-docs",
+    "name": "Internet Culture & Creator Documentaries",
+    "category": "Documentary",
+    "format_focus": "Long-Form (18-40 min)",
+    "rpm_tier": "Entertainment/Tech Docs ($4-$9 LF est.)",
+    "scores": {
+      "current_demand": 9.7,
+      "growth_momentum": 8.4,
+      "new_channel_opportunity": 7.65,
+      "competition_ease": 7.0,
+      "monetization_potential": 7.2,
+      "production_feasibility": 8.0,
+      "repeatability": 8.74,
+      "long_term_sustainability": 7.4,
+      "monetization_safety": 6.4
+    },
+    "weighted_total": 8.01,
+    "indices": {
+      "fastest_ypp": 7.98,
+      "long_term_revenue": 7.32,
+      "difficulty_balance": 7.67,
+      "new_creator": 7.6,
+      "multi_channel": 7.69
+    },
+    "metrics": {
+      "english_videos": 29,
+      "long_form_videos": 27,
+      "long_form_8m_plus": 23,
+      "shorts_videos": 2,
+      "median_views": 321651,
+      "median_views_per_day": 21386.4,
+      "median_lf_views_per_day": 12272.7,
+      "max_views": 3328072,
+      "small_30d_breakouts": 7,
+      "small_repeatable_channels": 6,
+      "total_repeatable_channels": 8,
+      "sampled_channels": 9,
+      "repeatable_ratio": 0.889
+    },
+    "vidiq_search": {
+      "index": 8,
+      "niche_slug": "internet-culture-docs",
+      "query": "internet documentary rise and fall",
+      "url": "https://www.youtube.com/results?search_query=internet+documentary+rise+and+fall",
+      "collected_utc": "2026-12-04T23:34:00.791Z",
+      "overall_score": 22,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Medium",
+      "highest_views": "5.3M",
+      "avg_views": "1.2M",
+      "avg_subs": "1.4M",
+      "avg_age": "3 years",
+      "last_7_days": "2/20",
+      "top_videos": [
+        {
+          "title": "The Strangest Place on the Internet",
+          "channel": "fern",
+          "video_url": "https://www.youtube.com/watch?v=dU7gCt-7kKk",
+          "vph": "1.1K",
+          "outlier_score": "0.8x"
+        },
+        {
+          "title": "The Rise and Fall of Terrorgram (full documentary) | FRONTLINE",
+          "channel": "FRONTLINE PBS | Official",
+          "video_url": "https://www.youtube.com/watch?v=l8nsgzwuc_o",
+          "vph": "22",
+          "outlier_score": "6.5x"
+        },
+        {
+          "title": "The Rise and Fall of MySpace, the Social Network That Ruled the Internet Before Facebook",
+          "channel": "Tech District",
+          "video_url": "https://www.youtube.com/watch?v=swp0RTieiGk",
+          "vph": null,
+          "outlier_score": "1.6x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Heavy reliance on third-party creator clips/screenshots increases Copyright Claim & Reused Content scrutiny.",
+      "Topic shelf life can be news-dependent; defamation/harassment guidelines apply on drama topics."
+    ],
+    "shortlisted": true,
+    "ranks": {
+      "overall": 5,
+      "fastest_ypp": 5,
+      "long_term_revenue": 19,
+      "difficulty_balance": 9,
+      "new_creator": 9,
+      "multi_channel": 7
+    }
+  },
+  {
+    "slug": "pop-culture-media-essays",
+    "name": "Pop Culture, Film & Animation Essays",
+    "category": "Pop Culture",
+    "format_focus": "Long-Form + Clip Shorts",
+    "rpm_tier": "Film/Pop Culture ($3.50-$7 LF est.)",
+    "scores": {
+      "current_demand": 9.34,
+      "growth_momentum": 9.2,
+      "new_channel_opportunity": 9.25,
+      "competition_ease": 7.1,
+      "monetization_potential": 5.6,
+      "production_feasibility": 7.2,
+      "repeatability": 9.07,
+      "long_term_sustainability": 7.0,
+      "monetization_safety": 4.2
+    },
+    "weighted_total": 7.91,
+    "indices": {
+      "fastest_ypp": 8.39,
+      "long_term_revenue": 6.19,
+      "difficulty_balance": 7.31,
+      "new_creator": 7.72,
+      "multi_channel": 7.48
+    },
+    "metrics": {
+      "english_videos": 34,
+      "long_form_videos": 25,
+      "long_form_8m_plus": 22,
+      "shorts_videos": 9,
+      "median_views": 44120.5,
+      "median_views_per_day": 8942.8,
+      "median_lf_views_per_day": 6998.4,
+      "max_views": 8243569,
+      "small_30d_breakouts": 13,
+      "small_repeatable_channels": 8,
+      "total_repeatable_channels": 10,
+      "sampled_channels": 12,
+      "repeatable_ratio": 0.833
+    },
+    "vidiq_search": {
+      "index": 13,
+      "niche_slug": "pop-culture-media-essays",
+      "query": "animation film video essay",
+      "url": "https://www.youtube.com/results?search_query=animation+film+video+essay",
+      "collected_utc": "2026-12-04T23:35:57.543Z",
+      "overall_score": 24,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Medium",
+      "highest_views": "11.3M",
+      "avg_views": "1.5M",
+      "avg_subs": "363.4K",
+      "avg_age": "2 years",
+      "last_7_days": "0/20",
+      "top_videos": [
+        {
+          "title": "Why Hollywood is Terrified of Dark Animation",
+          "channel": "Miguel Munuera",
+          "video_url": "https://www.youtube.com/watch?v=oCf3i4wQoTs",
+          "vph": "10",
+          "outlier_score": "2.5x"
+        },
+        {
+          "title": "Why The Iron Giant is More Than Just a Cartoon | Video Essay",
+          "channel": "It’s Just Cinema",
+          "video_url": "https://www.youtube.com/watch?v=WfMOjjX-daE",
+          "vph": "4",
+          "outlier_score": null
+        },
+        {
+          "title": "a measured and appropriately serious video essay about zootopia.",
+          "channel": "Skip Intro",
+          "video_url": "https://www.youtube.com/watch?v=_XpZNenKLB4",
+          "vph": "15",
+          "outlier_score": "1.1x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "SEVERE copyright & Content ID claim exposure from studio film/TV footage; clip-based Shorts (e.g. Just Scoopz) face high Reused Content demonetization risk."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 6,
+      "fastest_ypp": 4,
+      "long_term_revenue": 22,
+      "difficulty_balance": 15,
+      "new_creator": 6,
+      "multi_channel": 12
+    }
+  },
+  {
+    "slug": "monte-carlo-simulations",
+    "name": "Large-Scale Computational & Physics Simulations",
+    "category": "Science & Engineering",
+    "format_focus": "Hybrid (Three.js/Blender LF + Shorts)",
+    "rpm_tier": "Science/Tech Simulation ($6-$12 LF / $0.07-$0.20 Shorts est.)",
+    "scores": {
+      "current_demand": 7.49,
+      "growth_momentum": 7.35,
+      "new_channel_opportunity": 7.15,
+      "competition_ease": 9.8,
+      "monetization_potential": 7.5,
+      "production_feasibility": 8.8,
+      "repeatability": 7.85,
+      "long_term_sustainability": 7.6,
+      "monetization_safety": 7.8
+    },
+    "weighted_total": 7.84,
+    "indices": {
+      "fastest_ypp": 7.65,
+      "long_term_revenue": 7.81,
+      "difficulty_balance": 7.87,
+      "new_creator": 8.17,
+      "multi_channel": 8.23
+    },
+    "metrics": {
+      "english_videos": 28,
+      "long_form_videos": 22,
+      "long_form_8m_plus": 11,
+      "shorts_videos": 6,
+      "median_views": 2603.0,
+      "median_views_per_day": 329.9,
+      "median_lf_views_per_day": 118.4,
+      "max_views": 5237929,
+      "small_30d_breakouts": 6,
+      "small_repeatable_channels": 6,
+      "total_repeatable_channels": 6,
+      "sampled_channels": 9,
+      "repeatable_ratio": 0.667
+    },
+    "vidiq_search": {
+      "index": 5,
+      "niche_slug": "monte-carlo-simulations",
+      "query": "we simulated 1000 times",
+      "url": "https://www.youtube.com/results?search_query=we+simulated+1000+times",
+      "collected_utc": "2026-12-04T23:32:55.471Z",
+      "overall_score": 31,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Low",
+      "highest_views": "105.8M",
+      "avg_views": "7.6M",
+      "avg_subs": "482.0K",
+      "avg_age": "a year",
+      "last_7_days": "3/14",
+      "top_videos": [
+        {
+          "title": "We Simulated The Bundesliga 1,000 Times. Dortmund Are In Trouble",
+          "channel": "ThePurpleBoard",
+          "video_url": "https://www.youtube.com/watch?v=KTnhF28X_t4",
+          "vph": "4",
+          "outlier_score": null
+        },
+        {
+          "title": "Simulating an Ant Colony for 1000 Days",
+          "channel": "Dr. Plants",
+          "video_url": "https://www.youtube.com/watch?v=PyiCHWfBQPY",
+          "vph": "8.8K",
+          "outlier_score": "1.3x"
+        },
+        {
+          "title": "I Simulated Yellowstone Erupting 1,000 Times",
+          "channel": "Pawn Goes First",
+          "video_url": "https://www.youtube.com/watch?v=yy-kA449q2Y",
+          "vph": "5",
+          "outlier_score": "34.1x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Silent or un-narrated physics loops risk YouTube Inauthentic/Repetitious policy rejection—MUST include original voiceover & analytical commentary.",
+      "Low exact keyword search volume; relies heavily on Browse/Suggested CTR & compelling experiment premises."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 7,
+      "fastest_ypp": 7,
+      "long_term_revenue": 15,
+      "difficulty_balance": 4,
+      "new_creator": 4,
+      "multi_channel": 4
+    }
+  },
+  {
+    "slug": "medical-3d-anatomy",
+    "name": "3D Medical, Anatomy & Pathophysiology Animations",
+    "category": "Science & Health",
+    "format_focus": "Hybrid (Shorts + 8-12m LF)",
+    "rpm_tier": "Health/Medical Education ($8-$16 LF est.)",
+    "scores": {
+      "current_demand": 8.34,
+      "growth_momentum": 6.9,
+      "new_channel_opportunity": 7.9,
+      "competition_ease": 7.0,
+      "monetization_potential": 8.4,
+      "production_feasibility": 7.0,
+      "repeatability": 7.58,
+      "long_term_sustainability": 8.8,
+      "monetization_safety": 7.8
+    },
+    "weighted_total": 7.72,
+    "indices": {
+      "fastest_ypp": 7.44,
+      "long_term_revenue": 8.23,
+      "difficulty_balance": 7.69,
+      "new_creator": 7.51,
+      "multi_channel": 7.54
+    },
+    "metrics": {
+      "english_videos": 29,
+      "long_form_videos": 23,
+      "long_form_8m_plus": 6,
+      "shorts_videos": 6,
+      "median_views": 34948,
+      "median_views_per_day": 1524.8,
+      "median_lf_views_per_day": 409.4,
+      "max_views": 10910178,
+      "small_30d_breakouts": 12,
+      "small_repeatable_channels": 6,
+      "total_repeatable_channels": 6,
+      "sampled_channels": 10,
+      "repeatable_ratio": 0.6
+    },
+    "vidiq_search": {
+      "index": 4,
+      "niche_slug": "medical-3d-anatomy",
+      "query": "3d medical animation explained",
+      "url": "https://www.youtube.com/results?search_query=3d+medical+animation+explained",
+      "collected_utc": "2026-12-04T23:32:32.028Z",
+      "overall_score": 22,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Medium",
+      "highest_views": "35.2M",
+      "avg_views": "6.6M",
+      "avg_subs": "1.2M",
+      "avg_age": "7 years",
+      "last_7_days": "0/18",
+      "top_videos": [
+        {
+          "title": "Educational Content ,From Fertilization To Childbirth | 3d medical animation | by Dandelion Team",
+          "channel": "Dandelion Medical Animation",
+          "video_url": "https://www.youtube.com/watch?v=s-Xpa5UZAZs",
+          "vph": "373",
+          "outlier_score": null
+        },
+        {
+          "title": "3D Medical Animation - What is Cancer?",
+          "channel": "BioDigital, Inc.",
+          "video_url": "https://www.youtube.com/watch?v=LEpTTolebqo",
+          "vph": "20",
+          "outlier_score": null
+        },
+        {
+          "title": "Alveoli 3D Medical Animation",
+          "channel": "Nanobot Group",
+          "video_url": "https://www.youtube.com/watch?v=rDQbYyZOR4o",
+          "vph": "10",
+          "outlier_score": null
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Medical misinformation / graphic anatomy demonetization triggers if visuals look gory instead of clean stylized 3D.",
+      "Discovery sample revealed meta-AI tutorial noise and heavy Shorts skew; pure 3D medical long-form requires higher anatomical accuracy."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 8,
+      "fastest_ypp": 9,
+      "long_term_revenue": 6,
+      "difficulty_balance": 8,
+      "new_creator": 10,
+      "multi_channel": 10
+    }
+  },
+  {
+    "slug": "architecture-megaprojects",
+    "name": "Architecture, Urbanism & Megaprojects",
+    "category": "Engineering & Design",
+    "format_focus": "Long-Form + Shorts",
+    "rpm_tier": "Engineering/Real Estate ($7-$14 LF est.)",
+    "scores": {
+      "current_demand": 7.52,
+      "growth_momentum": 7.15,
+      "new_channel_opportunity": 6.85,
+      "competition_ease": 7.2,
+      "monetization_potential": 8.4,
+      "production_feasibility": 7.3,
+      "repeatability": 8.01,
+      "long_term_sustainability": 8.6,
+      "monetization_safety": 8.6
+    },
+    "weighted_total": 7.6,
+    "indices": {
+      "fastest_ypp": 7.4,
+      "long_term_revenue": 8.28,
+      "difficulty_balance": 7.67,
+      "new_creator": 7.48,
+      "multi_channel": 7.49
+    },
+    "metrics": {
+      "english_videos": 30,
+      "long_form_videos": 24,
+      "long_form_8m_plus": 17,
+      "shorts_videos": 6,
+      "median_views": 4418.5,
+      "median_views_per_day": 345.5,
+      "median_lf_views_per_day": 99.3,
+      "max_views": 4849980,
+      "small_30d_breakouts": 9,
+      "small_repeatable_channels": 5,
+      "total_repeatable_channels": 7,
+      "sampled_channels": 9,
+      "repeatable_ratio": 0.778
+    },
+    "vidiq_search": {
+      "index": 11,
+      "niche_slug": "architecture-megaprojects",
+      "query": "megaproject engineering 3d",
+      "url": "https://www.youtube.com/results?search_query=megaproject+engineering+3d",
+      "collected_utc": "2026-12-04T23:35:11.450Z",
+      "overall_score": 21,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Medium",
+      "highest_views": "55.3M",
+      "avg_views": "4.7M",
+      "avg_subs": "1.3M",
+      "avg_age": "2 years",
+      "last_7_days": "1/20",
+      "top_videos": [
+        {
+          "title": "The Most Incredible Megaprojects on Earth",
+          "channel": "Lifeder",
+          "video_url": "https://www.youtube.com/watch?v=xLJ7y25qE9A",
+          "vph": "355",
+          "outlier_score": "0.6x"
+        },
+        {
+          "title": "3D-Printed Houses Are Already Failing",
+          "channel": "Megaprojects",
+          "video_url": "https://www.youtube.com/watch?v=nRLqld_jD_g",
+          "vph": "276",
+          "outlier_score": "7.9x"
+        },
+        {
+          "title": "10 Biggest Megaprojects in The World",
+          "channel": "Underworld",
+          "video_url": "https://www.youtube.com/watch?v=_qEG9X3G7q0",
+          "vph": "95",
+          "outlier_score": "57.7x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Heavy use of third-party drone/construction B-roll invites Reused Content risk unless paired with original 3D spatial overlays & analytical scripting."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 9,
+      "fastest_ypp": 10,
+      "long_term_revenue": 4,
+      "difficulty_balance": 10,
+      "new_creator": 11,
+      "multi_channel": 11
+    }
+  },
+  {
+    "slug": "ai-agent-experiments",
+    "name": "Autonomous AI Agent & Simulated World Experiments",
+    "category": "Technology & AI",
+    "format_focus": "Long-Form (10-25 min)",
+    "rpm_tier": "AI/Tech ($8-$16 LF est.)",
+    "scores": {
+      "current_demand": 8.75,
+      "growth_momentum": 6.7,
+      "new_channel_opportunity": 5.75,
+      "competition_ease": 6.6,
+      "monetization_potential": 8.5,
+      "production_feasibility": 7.8,
+      "repeatability": 6.52,
+      "long_term_sustainability": 7.0,
+      "monetization_safety": 8.8
+    },
+    "weighted_total": 7.34,
+    "indices": {
+      "fastest_ypp": 6.75,
+      "long_term_revenue": 8.02,
+      "difficulty_balance": 7.36,
+      "new_creator": 6.84,
+      "multi_channel": 6.93
+    },
+    "metrics": {
+      "english_videos": 26,
+      "long_form_videos": 20,
+      "long_form_8m_plus": 16,
+      "shorts_videos": 6,
+      "median_views": 41250.0,
+      "median_views_per_day": 3144.8,
+      "median_lf_views_per_day": 1199.0,
+      "max_views": 9541507,
+      "small_30d_breakouts": 7,
+      "small_repeatable_channels": 3,
+      "total_repeatable_channels": 6,
+      "sampled_channels": 11,
+      "repeatable_ratio": 0.545
+    },
+    "vidiq_search": {
+      "index": 6,
+      "niche_slug": "ai-agent-experiments",
+      "query": "ai agent simulation experiment",
+      "url": "https://www.youtube.com/results?search_query=ai+agent+simulation+experiment",
+      "collected_utc": "2026-12-04T23:33:14.589Z",
+      "overall_score": 20,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Medium",
+      "highest_views": "24.7M",
+      "avg_views": "3.1M",
+      "avg_subs": "2.6M",
+      "avg_age": "a year",
+      "last_7_days": "0/15",
+      "top_videos": [
+        {
+          "title": "This Al Minecraft Simulation Is Terrifying Scientists",
+          "channel": "Pursuit of Wonder",
+          "video_url": "https://www.youtube.com/watch?v=u7U6nIsJrHM",
+          "vph": "156",
+          "outlier_score": "2.6x"
+        },
+        {
+          "title": "Stanford Global Alumni Webinar | August 2025 | AI Agent Simulation of Human Behavior",
+          "channel": "Stanford Online",
+          "video_url": "https://www.youtube.com/watch?v=sMB4YYJDeIg",
+          "vph": null,
+          "outlier_score": "1.2x"
+        },
+        {
+          "title": "Multi-Agent Hide and Seek",
+          "channel": "OpenAI",
+          "video_url": "https://www.youtube.com/watch?v=kopoLzvh5jY",
+          "vph": "26",
+          "outlier_score": null
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Fast model obsolescence; Shorts hashtag feeds contain spam noise.",
+      "Requires genuine custom code/simulation runs rather than shallow ChatGPT prompt hype."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 10,
+      "fastest_ypp": 14,
+      "long_term_revenue": 11,
+      "difficulty_balance": 12,
+      "new_creator": 15,
+      "multi_channel": 15
+    }
+  },
+  {
+    "slug": "science-physics-simulations",
+    "name": "Visual Science & Physics Simulations",
+    "category": "Science",
+    "format_focus": "Long-Form + Shorts",
+    "rpm_tier": "Science Education ($6-$12 LF est.)",
+    "scores": {
+      "current_demand": 5.66,
+      "growth_momentum": 6.8,
+      "new_channel_opportunity": 7.4,
+      "competition_ease": 6.4,
+      "monetization_potential": 8.0,
+      "production_feasibility": 7.2,
+      "repeatability": 8.45,
+      "long_term_sustainability": 9.0,
+      "monetization_safety": 9.2
+    },
+    "weighted_total": 7.29,
+    "indices": {
+      "fastest_ypp": 7.61,
+      "long_term_revenue": 8.1,
+      "difficulty_balance": 7.84,
+      "new_creator": 7.65,
+      "multi_channel": 7.69
+    },
+    "metrics": {
+      "english_videos": 33,
+      "long_form_videos": 26,
+      "long_form_8m_plus": 13,
+      "shorts_videos": 7,
+      "median_views": 71,
+      "median_views_per_day": 3.2,
+      "median_lf_views_per_day": 2.6,
+      "max_views": 23842279,
+      "small_30d_breakouts": 6,
+      "small_repeatable_channels": 6,
+      "total_repeatable_channels": 9,
+      "sampled_channels": 11,
+      "repeatable_ratio": 0.818
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Lower median 30d velocity in broad search compared to narrative/survival hooks unless framed around vivid curiosity questions."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 11,
+      "fastest_ypp": 8,
+      "long_term_revenue": 10,
+      "difficulty_balance": 5,
+      "new_creator": 8,
+      "multi_channel": 8
+    }
+  },
+  {
+    "slug": "evergreen-news-explainers",
+    "name": "Evergreen News-Hook & Macro Explainers",
+    "category": "Evergreen News",
+    "format_focus": "Long-Form (12-25 min)",
+    "rpm_tier": "Macro/Economics ($8-$15 LF est.)",
+    "scores": {
+      "current_demand": 6.56,
+      "growth_momentum": 7.4,
+      "new_channel_opportunity": 6.85,
+      "competition_ease": 6.1,
+      "monetization_potential": 8.6,
+      "production_feasibility": 7.2,
+      "repeatability": 7.23,
+      "long_term_sustainability": 8.2,
+      "monetization_safety": 8.0
+    },
+    "weighted_total": 7.27,
+    "indices": {
+      "fastest_ypp": 7.23,
+      "long_term_revenue": 7.93,
+      "difficulty_balance": 7.49,
+      "new_creator": 7.0,
+      "multi_channel": 7.0
+    },
+    "metrics": {
+      "english_videos": 32,
+      "long_form_videos": 28,
+      "long_form_8m_plus": 24,
+      "shorts_videos": 4,
+      "median_views": 940.5,
+      "median_views_per_day": 55.7,
+      "median_lf_views_per_day": 29.3,
+      "max_views": 142631273,
+      "small_30d_breakouts": 6,
+      "small_repeatable_channels": 5,
+      "total_repeatable_channels": 7,
+      "sampled_channels": 12,
+      "repeatable_ratio": 0.583
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Requires fast turnaround on macro news hooks and heavy stock/archival sourcing."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 12,
+      "fastest_ypp": 11,
+      "long_term_revenue": 13,
+      "difficulty_balance": 11,
+      "new_creator": 13,
+      "multi_channel": 14
+    }
+  },
+  {
+    "slug": "geography-geopolitics-maps",
+    "name": "Animated Map Geography & Geopolitics",
+    "category": "Geography",
+    "format_focus": "Long-Form + Map Shorts",
+    "rpm_tier": "Geopolitics/Economics ($7-$13 LF est.)",
+    "scores": {
+      "current_demand": 5.65,
+      "growth_momentum": 5.35,
+      "new_channel_opportunity": 6.6,
+      "competition_ease": 8.0,
+      "monetization_potential": 8.2,
+      "production_feasibility": 7.8,
+      "repeatability": 8.4,
+      "long_term_sustainability": 8.8,
+      "monetization_safety": 8.5
+    },
+    "weighted_total": 7.15,
+    "indices": {
+      "fastest_ypp": 7.02,
+      "long_term_revenue": 8.14,
+      "difficulty_balance": 7.75,
+      "new_creator": 7.71,
+      "multi_channel": 7.71
+    },
+    "metrics": {
+      "english_videos": 32,
+      "long_form_videos": 26,
+      "long_form_8m_plus": 17,
+      "shorts_videos": 6,
+      "median_views": 38.0,
+      "median_views_per_day": 3.0,
+      "median_lf_views_per_day": 1.9,
+      "max_views": 9430982,
+      "small_30d_breakouts": 5,
+      "small_repeatable_channels": 5,
+      "total_repeatable_channels": 7,
+      "sampled_channels": 8,
+      "repeatable_ratio": 0.875
+    },
+    "vidiq_search": {
+      "index": 9,
+      "niche_slug": "geography-geopolitics-maps",
+      "query": "geography explained animated map",
+      "url": "https://www.youtube.com/results?search_query=geography+explained+animated+map",
+      "collected_utc": "2026-12-04T23:34:25.232Z",
+      "overall_score": 29,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Low",
+      "highest_views": "18.2M",
+      "avg_views": "1.8M",
+      "avg_subs": "2.0M",
+      "avg_age": "2 years",
+      "last_7_days": "0/15",
+      "top_videos": [
+        {
+          "title": "The WORLD Explained in 30 Maps!",
+          "channel": "Globe Addict David",
+          "video_url": "https://www.youtube.com/watch?v=yy-tDSvoczk",
+          "vph": "61",
+          "outlier_score": ">100x"
+        },
+        {
+          "title": "HOW I MADE GEOGRAPHY MAP ANIMATION VIDEOS USING 100% FREE FULL TUTORIALS",
+          "channel": "TechMora AI",
+          "video_url": "https://www.youtube.com/watch?v=d2BiQxouw9Y",
+          "vph": "6",
+          "outlier_score": "11.2x"
+        },
+        {
+          "title": "Як я створюю ДИВОВИЖНІ відео з географії лише за допомогою БЕЗКОШТОВНИХ інструментів штучного інт...",
+          "channel": "BigStepsMedia",
+          "video_url": "https://www.youtube.com/watch?v=xzMT773fAtA",
+          "vph": "13",
+          "outlier_score": "6.1x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Strong established competition (RealLifeLore, Johnny Harris clones); sensitive border/conflict topics can trigger limited ads."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 13,
+      "fastest_ypp": 12,
+      "long_term_revenue": 8,
+      "difficulty_balance": 7,
+      "new_creator": 7,
+      "multi_channel": 6
+    }
+  },
+  {
+    "slug": "3d-engineering-explainers",
+    "name": "3D Engineering & Industrial Explainers",
+    "category": "Engineering",
+    "format_focus": "Long-Form + Modular Shorts",
+    "rpm_tier": "High Tech/Education ($7-$15 LF est.)",
+    "scores": {
+      "current_demand": 6.7,
+      "growth_momentum": 6.25,
+      "new_channel_opportunity": 5.25,
+      "competition_ease": 6.8,
+      "monetization_potential": 8.6,
+      "production_feasibility": 8.0,
+      "repeatability": 6.34,
+      "long_term_sustainability": 9.2,
+      "monetization_safety": 9.4
+    },
+    "weighted_total": 7.06,
+    "indices": {
+      "fastest_ypp": 6.55,
+      "long_term_revenue": 8.54,
+      "difficulty_balance": 7.35,
+      "new_creator": 6.81,
+      "multi_channel": 7.17
+    },
+    "metrics": {
+      "english_videos": 29,
+      "long_form_videos": 23,
+      "long_form_8m_plus": 9,
+      "shorts_videos": 6,
+      "median_views": 726,
+      "median_views_per_day": 31.0,
+      "median_lf_views_per_day": 176.9,
+      "max_views": 1028382,
+      "small_30d_breakouts": 6,
+      "small_repeatable_channels": 3,
+      "total_repeatable_channels": 3,
+      "sampled_channels": 6,
+      "repeatable_ratio": 0.5
+    },
+    "vidiq_search": {
+      "index": 3,
+      "niche_slug": "3d-engineering-explainers",
+      "query": "how it works 3d animation",
+      "url": "https://www.youtube.com/results?search_query=how+it+works+3d+animation",
+      "collected_utc": "2026-12-04T23:32:02.081Z",
+      "overall_score": 72,
+      "overall_rating": "HIGH",
+      "volume": "Very high",
+      "competition": "Medium",
+      "highest_views": "20.0M",
+      "avg_views": "2.2M",
+      "avg_subs": "1.1M",
+      "avg_age": "2 years",
+      "last_7_days": "2/19",
+      "top_videos": [
+        {
+          "title": "Every 3D Animation Concept Explained, in 3D",
+          "channel": "Digitalist",
+          "video_url": "https://www.youtube.com/watch?v=keKNzdYiaBc",
+          "vph": "2",
+          "outlier_score": null
+        },
+        {
+          "title": "The Easiest 3D Animation Exercise for Beginners",
+          "channel": "Doodley",
+          "video_url": "https://www.youtube.com/watch?v=dwdlISy9940",
+          "vph": "18",
+          "outlier_score": "1x"
+        },
+        {
+          "title": "How WiFi Actually Works (3D Animation)",
+          "channel": "Exploded Works",
+          "video_url": "https://www.youtube.com/watch?v=Lv8aTcYV_MI",
+          "vph": "8.1K",
+          "outlier_score": "18.1x"
+        }
+      ]
+    },
+    "confidence": "Medium-High",
+    "risks": [
+      "3D CAD/Blender modeling of complex mechanisms can exceed 3-4h/day without modular asset libraries.",
+      "Lower pure search turnover on sub-topics if titles are overly technical instead of curiosity-framed."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 14,
+      "fastest_ypp": 16,
+      "long_term_revenue": 1,
+      "difficulty_balance": 13,
+      "new_creator": 16,
+      "multi_channel": 13
+    }
+  },
+  {
+    "slug": "gaming-essays-challenges",
+    "name": "Gaming Documentaries & Deep Mechanics Essays",
+    "category": "Gaming",
+    "format_focus": "Long-Form (15-45 min)",
+    "rpm_tier": "Gaming ($1.80-$4.50 LF est.)",
+    "scores": {
+      "current_demand": 8.97,
+      "growth_momentum": 6.95,
+      "new_channel_opportunity": 5.25,
+      "competition_ease": 7.7,
+      "monetization_potential": 5.0,
+      "production_feasibility": 7.5,
+      "repeatability": 7.84,
+      "long_term_sustainability": 7.5,
+      "monetization_safety": 7.8
+    },
+    "weighted_total": 6.99,
+    "indices": {
+      "fastest_ypp": 6.79,
+      "long_term_revenue": 6.85,
+      "difficulty_balance": 6.52,
+      "new_creator": 6.98,
+      "multi_channel": 6.68
+    },
+    "metrics": {
+      "english_videos": 32,
+      "long_form_videos": 25,
+      "long_form_8m_plus": 16,
+      "shorts_videos": 7,
+      "median_views": 59709.5,
+      "median_views_per_day": 4622.6,
+      "median_lf_views_per_day": 1300.4,
+      "max_views": 5655362,
+      "small_30d_breakouts": 4,
+      "small_repeatable_channels": 3,
+      "total_repeatable_channels": 7,
+      "sampled_channels": 8,
+      "repeatable_ratio": 0.875
+    },
+    "vidiq_search": {
+      "index": 12,
+      "niche_slug": "gaming-essays-challenges",
+      "query": "gaming documentary video essay",
+      "url": "https://www.youtube.com/results?search_query=gaming+documentary+video+essay",
+      "collected_utc": "2026-12-04T23:35:34.620Z",
+      "overall_score": 29,
+      "overall_rating": "LOW",
+      "volume": "Very low",
+      "competition": "Low",
+      "highest_views": "4.9M",
+      "avg_views": "1.2M",
+      "avg_subs": "407.0K",
+      "avg_age": "3 years",
+      "last_7_days": "0/19",
+      "top_videos": [
+        {
+          "title": "every game analysis video essay",
+          "channel": "Tom O'Regan",
+          "video_url": "https://www.youtube.com/watch?v=mukhzo9OIL8",
+          "vph": "17",
+          "outlier_score": ">100x"
+        },
+        {
+          "title": "You're Wrong About Cyberpunk 2077 | Video Essay and Analysis",
+          "channel": "ROGUE 1O3",
+          "video_url": "https://www.youtube.com/watch?v=rLRaQ9JUmkk",
+          "vph": "2",
+          "outlier_score": "4.1x"
+        },
+        {
+          "title": "The Absurd History of Bad Video Games",
+          "channel": "I Finished A Video Game",
+          "video_url": "https://www.youtube.com/watch?v=wyRcxdw3gYY",
+          "vph": "98",
+          "outlier_score": "2x"
+        }
+      ]
+    },
+    "confidence": "High",
+    "risks": [
+      "Lowest long-form Tier-1 RPM among major categories; extreme saturation among commentary creators."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 15,
+      "fastest_ypp": 13,
+      "long_term_revenue": 21,
+      "difficulty_balance": 20,
+      "new_creator": 14,
+      "multi_channel": 17
+    }
+  },
+  {
+    "slug": "ai-tech-workflows",
+    "name": "Practical AI Workflows & Tech Breakdowns",
+    "category": "Technology & AI",
+    "format_focus": "Long-Form (8-18 min)",
+    "rpm_tier": "B2B SaaS/AI ($10-$20 LF est.)",
+    "scores": {
+      "current_demand": 8.56,
+      "growth_momentum": 5.8,
+      "new_channel_opportunity": 4.2,
+      "competition_ease": 5.1,
+      "monetization_potential": 9.0,
+      "production_feasibility": 8.4,
+      "repeatability": 7.06,
+      "long_term_sustainability": 6.8,
+      "monetization_safety": 8.8
+    },
+    "weighted_total": 6.97,
+    "indices": {
+      "fastest_ypp": 6.26,
+      "long_term_revenue": 7.98,
+      "difficulty_balance": 7.32,
+      "new_creator": 6.27,
+      "multi_channel": 6.56
+    },
+    "metrics": {
+      "english_videos": 35,
+      "long_form_videos": 28,
+      "long_form_8m_plus": 17,
+      "shorts_videos": 7,
+      "median_views": 56936,
+      "median_views_per_day": 2241.9,
+      "median_lf_views_per_day": 302.1,
+      "max_views": 15392182,
+      "small_30d_breakouts": 2,
+      "small_repeatable_channels": 2,
+      "total_repeatable_channels": 6,
+      "sampled_channels": 8,
+      "repeatable_ratio": 0.75
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Rapid tutorial decay (tools change monthly) and heavy competition from established AI creators and official brand channels."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 16,
+      "fastest_ypp": 17,
+      "long_term_revenue": 12,
+      "difficulty_balance": 14,
+      "new_creator": 18,
+      "multi_channel": 18
+    }
+  },
+  {
+    "slug": "visual-facts-scale-shorts",
+    "name": "3D Scale Comparisons & Visual Facts",
+    "category": "Interesting Facts",
+    "format_focus": "Shorts-Dominated",
+    "rpm_tier": "Shorts Fact Pool ($0.04-$0.12 Shorts est.)",
+    "scores": {
+      "current_demand": 7.92,
+      "growth_momentum": 4.95,
+      "new_channel_opportunity": 5.8,
+      "competition_ease": 7.6,
+      "monetization_potential": 4.2,
+      "production_feasibility": 8.6,
+      "repeatability": 8.05,
+      "long_term_sustainability": 6.4,
+      "monetization_safety": 7.4
+    },
+    "weighted_total": 6.55,
+    "indices": {
+      "fastest_ypp": 6.62,
+      "long_term_revenue": 6.1,
+      "difficulty_balance": 6.79,
+      "new_creator": 7.27,
+      "multi_channel": 7.97
+    },
+    "metrics": {
+      "english_videos": 29,
+      "long_form_videos": 24,
+      "long_form_8m_plus": 8,
+      "shorts_videos": 5,
+      "median_views": 1278,
+      "median_views_per_day": 113.7,
+      "median_lf_views_per_day": 26.9,
+      "max_views": 7567819,
+      "small_30d_breakouts": 5,
+      "small_repeatable_channels": 4,
+      "total_repeatable_channels": 6,
+      "sampled_channels": 7,
+      "repeatable_ratio": 0.857
+    },
+    "vidiq_search": {
+      "index": 2,
+      "niche_slug": "visual-facts-scale-shorts",
+      "query": "3d animation facts",
+      "url": "https://www.youtube.com/results?search_query=3d+animation+facts",
+      "collected_utc": "2026-12-04T23:31:39.860Z",
+      "overall_score": 69,
+      "overall_rating": "HIGH",
+      "volume": "High",
+      "competition": "Low",
+      "highest_views": "3.6M",
+      "avg_views": "1.1M",
+      "avg_subs": "1.5M",
+      "avg_age": "3 years",
+      "last_7_days": "1/7",
+      "top_videos": [
+        {
+          "title": "The making of history's first 3D animation",
+          "channel": "camwing",
+          "video_url": "https://www.youtube.com/watch?v=-ebllmoLIf4",
+          "vph": "13",
+          "outlier_score": "1x"
+        },
+        {
+          "title": "Slicing A Bullet In Half? #3danimationfact #facts #science",
+          "channel": "Master Mind",
+          "video_url": "https://www.youtube.com/shorts/SByVG9mlGvE",
+          "vph": "100",
+          "outlier_score": ">100x"
+        },
+        {
+          "title": "How Pixar Changed 3D Animation With Every Movie (Part 1, 'Toy Story' to 'Cars 2') | Movies Insider",
+          "channel": "Insider",
+          "video_url": "https://www.youtube.com/watch?v=n1xAYik1g-w",
+          "vph": "7",
+          "outlier_score": null
+        }
+      ]
+    },
+    "confidence": "Medium-High",
+    "risks": [
+      "Severe revenue dilution on Shorts ($0.04-$0.12 RPM requires ~10M+ monthly views for meaningful income).",
+      "High template similarity risks Inauthentic Content flags if narration/commentary is minimal."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 17,
+      "fastest_ypp": 15,
+      "long_term_revenue": 23,
+      "difficulty_balance": 17,
+      "new_creator": 12,
+      "multi_channel": 5
+    }
+  },
+  {
+    "slug": "psychology-behavior-essays",
+    "name": "Psychology & Human Behavior Essays",
+    "category": "Psychology",
+    "format_focus": "Long-Form",
+    "rpm_tier": "Self-Dev/Psychology ($5-$10 LF est.)",
+    "scores": {
+      "current_demand": 5.84,
+      "growth_momentum": 5.25,
+      "new_channel_opportunity": 5.0,
+      "competition_ease": 5.2,
+      "monetization_potential": 7.4,
+      "production_feasibility": 8.0,
+      "repeatability": 7.01,
+      "long_term_sustainability": 8.4,
+      "monetization_safety": 8.2
+    },
+    "weighted_total": 6.37,
+    "indices": {
+      "fastest_ypp": 6.23,
+      "long_term_revenue": 7.43,
+      "difficulty_balance": 7.01,
+      "new_creator": 6.37,
+      "multi_channel": 6.87
+    },
+    "metrics": {
+      "english_videos": 28,
+      "long_form_videos": 24,
+      "long_form_8m_plus": 15,
+      "shorts_videos": 4,
+      "median_views": 67.5,
+      "median_views_per_day": 8.3,
+      "median_lf_views_per_day": 5.7,
+      "max_views": 16585302,
+      "small_30d_breakouts": 3,
+      "small_repeatable_channels": 3,
+      "total_repeatable_channels": 4,
+      "sampled_channels": 6,
+      "repeatable_ratio": 0.667
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Saturated 'dark psychology' low-effort faceless channels; standing out requires academic rigor and distinct visual craft."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 18,
+      "fastest_ypp": 18,
+      "long_term_revenue": 18,
+      "difficulty_balance": 16,
+      "new_creator": 17,
+      "multi_channel": 16
+    }
+  },
+  {
+    "slug": "disasters-mysteries-3d",
+    "name": "3D Disaster Reconstructions & Mysteries",
+    "category": "Mysteries",
+    "format_focus": "Long-Form (15-35 min)",
+    "rpm_tier": "Documentary ($5-$10 LF est.)",
+    "scores": {
+      "current_demand": 5.74,
+      "growth_momentum": 4.15,
+      "new_channel_opportunity": 4.75,
+      "competition_ease": 5.4,
+      "monetization_potential": 7.4,
+      "production_feasibility": 6.6,
+      "repeatability": 7.54,
+      "long_term_sustainability": 8.4,
+      "monetization_safety": 7.6
+    },
+    "weighted_total": 6.06,
+    "indices": {
+      "fastest_ypp": 5.72,
+      "long_term_revenue": 7.32,
+      "difficulty_balance": 6.56,
+      "new_creator": 6.14,
+      "multi_channel": 6.46
+    },
+    "metrics": {
+      "english_videos": 34,
+      "long_form_videos": 27,
+      "long_form_8m_plus": 12,
+      "shorts_videos": 7,
+      "median_views": 79.5,
+      "median_views_per_day": 5.3,
+      "median_lf_views_per_day": 3.6,
+      "max_views": 180876936,
+      "small_30d_breakouts": 2,
+      "small_repeatable_channels": 3,
+      "total_repeatable_channels": 4,
+      "sampled_channels": 5,
+      "repeatable_ratio": 0.8
+    },
+    "vidiq_search": null,
+    "confidence": "Medium",
+    "risks": [
+      "High 3D environment reconstruction effort (can exceed 3-4h/day); tragic accident topics risk advertiser suitability limits."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 19,
+      "fastest_ypp": 19,
+      "long_term_revenue": 20,
+      "difficulty_balance": 18,
+      "new_creator": 19,
+      "multi_channel": 19
+    }
+  },
+  {
+    "slug": "visual-math-cs-education",
+    "name": "Visual Math, Algorithms & CS Education",
+    "category": "Education",
+    "format_focus": "Long-Form (Manim/Code)",
+    "rpm_tier": "STEM Education ($7-$13 LF est.)",
+    "scores": {
+      "current_demand": 5.63,
+      "growth_momentum": 3.75,
+      "new_channel_opportunity": 3.4,
+      "competition_ease": 6.0,
+      "monetization_potential": 8.2,
+      "production_feasibility": 7.2,
+      "repeatability": 5.38,
+      "long_term_sustainability": 9.2,
+      "monetization_safety": 9.6
+    },
+    "weighted_total": 5.95,
+    "indices": {
+      "fastest_ypp": 5.07,
+      "long_term_revenue": 8.25,
+      "difficulty_balance": 6.47,
+      "new_creator": 5.82,
+      "multi_channel": 5.84
+    },
+    "metrics": {
+      "english_videos": 28,
+      "long_form_videos": 24,
+      "long_form_8m_plus": 6,
+      "shorts_videos": 4,
+      "median_views": 53.0,
+      "median_views_per_day": 2.6,
+      "median_lf_views_per_day": 2.3,
+      "max_views": 3778290,
+      "small_30d_breakouts": 1,
+      "small_repeatable_channels": 1,
+      "total_repeatable_channels": 2,
+      "sampled_channels": 5,
+      "repeatable_ratio": 0.4
+    },
+    "vidiq_search": null,
+    "confidence": "Medium",
+    "risks": [
+      "Smaller mass-market ceiling than visual storytelling/engineering; high scripting rigor."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 20,
+      "fastest_ypp": 21,
+      "long_term_revenue": 5,
+      "difficulty_balance": 21,
+      "new_creator": 20,
+      "multi_channel": 21
+    }
+  },
+  {
+    "slug": "military-aerospace-3d",
+    "name": "Aerospace, Naval & Defense 3D Cutaways",
+    "category": "Engineering",
+    "format_focus": "Long-Form + Shorts",
+    "rpm_tier": "Defense/Tech ($6-$12 LF est.)",
+    "scores": {
+      "current_demand": 5.83,
+      "growth_momentum": 3.4,
+      "new_channel_opportunity": 3.95,
+      "competition_ease": 5.4,
+      "monetization_potential": 8.0,
+      "production_feasibility": 6.8,
+      "repeatability": 6.92,
+      "long_term_sustainability": 8.4,
+      "monetization_safety": 7.4
+    },
+    "weighted_total": 5.88,
+    "indices": {
+      "fastest_ypp": 5.18,
+      "long_term_revenue": 7.5,
+      "difficulty_balance": 6.42,
+      "new_creator": 5.78,
+      "multi_channel": 6.33
+    },
+    "metrics": {
+      "english_videos": 33,
+      "long_form_videos": 24,
+      "long_form_8m_plus": 16,
+      "shorts_videos": 9,
+      "median_views": 170,
+      "median_views_per_day": 8.1,
+      "median_lf_views_per_day": 6.6,
+      "max_views": 72945728,
+      "small_30d_breakouts": 1,
+      "small_repeatable_channels": 2,
+      "total_repeatable_channels": 5,
+      "sampled_channels": 7,
+      "repeatable_ratio": 0.714
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Weaponry/conflict themes face frequent limited-ad flags; complex CAD models require heavy Blender hours."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 21,
+      "fastest_ypp": 20,
+      "long_term_revenue": 17,
+      "difficulty_balance": 22,
+      "new_creator": 21,
+      "multi_channel": 20
+    }
+  },
+  {
+    "slug": "business-finance-breakdowns",
+    "name": "Business, Corporate & Finance Breakdowns",
+    "category": "Business & Finance",
+    "format_focus": "Long-Form (12-25 min)",
+    "rpm_tier": "Finance/Business ($10-$22 LF est.)",
+    "scores": {
+      "current_demand": 5.23,
+      "growth_momentum": 3.75,
+      "new_channel_opportunity": 3.4,
+      "competition_ease": 4.8,
+      "monetization_potential": 9.4,
+      "production_feasibility": 7.4,
+      "repeatability": 4.58,
+      "long_term_sustainability": 8.8,
+      "monetization_safety": 8.6
+    },
+    "weighted_total": 5.82,
+    "indices": {
+      "fastest_ypp": 4.84,
+      "long_term_revenue": 8.21,
+      "difficulty_balance": 6.52,
+      "new_creator": 5.3,
+      "multi_channel": 5.58
+    },
+    "metrics": {
+      "english_videos": 22,
+      "long_form_videos": 16,
+      "long_form_8m_plus": 14,
+      "shorts_videos": 6,
+      "median_views": 210.5,
+      "median_views_per_day": 8.0,
+      "median_lf_views_per_day": 4.9,
+      "max_views": 902402,
+      "small_30d_breakouts": 1,
+      "small_repeatable_channels": 1,
+      "total_repeatable_channels": 1,
+      "sampled_channels": 5,
+      "repeatable_ratio": 0.2
+    },
+    "vidiq_search": null,
+    "confidence": "Medium",
+    "risks": [
+      "Brutal English Tier-1 saturation (MagnatesMedia, Moon, SunnyV2 clones); initial discovery yielded only 1 repeatable English <50k channel."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 22,
+      "fastest_ypp": 22,
+      "long_term_revenue": 7,
+      "difficulty_balance": 19,
+      "new_creator": 22,
+      "multi_channel": 22
+    }
+  },
+  {
+    "slug": "cybersecurity-forensics",
+    "name": "Cybersecurity, Hacking & Digital Forensics",
+    "category": "Technology & Mystery",
+    "format_focus": "Long-Form (15-30 min)",
+    "rpm_tier": "Cybersecurity/Tech ($8-$16 LF est.)",
+    "scores": {
+      "current_demand": 5.78,
+      "growth_momentum": 3.75,
+      "new_channel_opportunity": 2.85,
+      "competition_ease": 5.1,
+      "monetization_potential": 8.8,
+      "production_feasibility": 7.0,
+      "repeatability": 4.17,
+      "long_term_sustainability": 8.6,
+      "monetization_safety": 7.6
+    },
+    "weighted_total": 5.61,
+    "indices": {
+      "fastest_ypp": 4.44,
+      "long_term_revenue": 7.84,
+      "difficulty_balance": 5.97,
+      "new_creator": 4.9,
+      "multi_channel": 5.18
+    },
+    "metrics": {
+      "english_videos": 30,
+      "long_form_videos": 25,
+      "long_form_8m_plus": 13,
+      "shorts_videos": 5,
+      "median_views": 70.0,
+      "median_views_per_day": 6.3,
+      "median_lf_views_per_day": 1.9,
+      "max_views": 4354447,
+      "small_30d_breakouts": 1,
+      "small_repeatable_channels": 0,
+      "total_repeatable_channels": 1,
+      "sampled_channels": 6,
+      "repeatable_ratio": 0.167
+    },
+    "vidiq_search": null,
+    "confidence": "Medium-High",
+    "risks": [
+      "Zero small repeatable English channels surfaced in discovery sample; hacking demonstrations require strict educational framing to avoid policy strikes."
+    ],
+    "shortlisted": false,
+    "ranks": {
+      "overall": 23,
+      "fastest_ypp": 23,
+      "long_term_revenue": 14,
+      "difficulty_balance": 23,
+      "new_creator": 23,
+      "multi_channel": 23
+    }
+  }
+]

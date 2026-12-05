@@ -1,0 +1,103 @@
+{
+  "channel_id": "UC2MaaIjaRPRzTo1U8YzIqeQ",
+  "channel_name": "Mr. Extinct",
+  "channel_url": "https://www.youtube.com/channel/UC2MaaIjaRPRzTo1U8YzIqeQ",
+  "channel_handle": "@MrExtinctOfficial",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios"
+  ],
+  "subscriber_count": 1670,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 9,
+  "videos_tab_count": 9,
+  "shorts_tab_count": 0,
+  "median_views": 32000,
+  "mean_views": 127311.1,
+  "max_views": 654000,
+  "min_views": 2700,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 8,
+  "strong_hits_20k": 6,
+  "strong_hits_100k": 3,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 654504,
+  "best_views_to_subs": 391.919,
+  "recent_videos": [
+    {
+      "video_id": "L_j5eW__zg0",
+      "title": "Would A Venomous Komodo Dragon Survive Every Prehistoric Era?",
+      "url": "https://www.youtube.com/watch?v=L_j5eW__zg0",
+      "view_count": 2700,
+      "duration_sec": 1124,
+      "tab": "videos"
+    },
+    {
+      "video_id": "9uW_ufavmoM",
+      "title": "Would A Wolf Pack Survive Every Prehistoric Era?",
+      "url": "https://www.youtube.com/watch?v=9uW_ufavmoM",
+      "view_count": 14000,
+      "duration_sec": 916,
+      "tab": "videos"
+    },
+    {
+      "video_id": "WqmzZ9L1XMo",
+      "title": "Would A Polar Bear Survive Every Prehistoric Era?",
+      "url": "https://www.youtube.com/watch?v=WqmzZ9L1XMo",
+      "view_count": 32000,
+      "duration_sec": 1010,
+      "tab": "videos"
+    },
+    {
+      "video_id": "PnM1y7AETTM",
+      "title": "Would A Lion Survive Every Prehistoric Era?",
+      "url": "https://www.youtube.com/watch?v=PnM1y7AETTM",
+      "view_count": 122000,
+      "duration_sec": 920,
+      "tab": "videos"
+    },
+    {
+      "video_id": "MB2gNt7-qkg",
+      "title": "Would A Grizzly Bear Survive Every Prehistoric Era?",
+      "url": "https://www.youtube.com/watch?v=MB2gNt7-qkg",
+      "view_count": 231000,
+      "duration_sec": 1035,
+      "tab": "videos"
+    },
+    {
+      "video_id": "jvwfbxKJ9gI",
+      "title": "Would A Dunkleosteus Survive Every Prehistoric Ocean?",
+      "url": "https://www.youtube.com/watch?v=jvwfbxKJ9gI",
+      "view_count": 64000,
+      "duration_sec": 1021,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZEEjHCmNOSQ",
+      "title": "Why You'd Never Want To Meet Helicoprion",
+      "url": "https://www.youtube.com/watch?v=ZEEjHCmNOSQ",
+      "view_count": 22000,
+      "duration_sec": 624,
+      "tab": "videos"
+    },
+    {
+      "video_id": "KyTozoqQ9hw",
+      "title": "Why The Ocean's Deadliest Hunters Are Terrified of Each Other",
+      "url": "https://www.youtube.com/watch?v=KyTozoqQ9hw",
+      "view_count": 4100,
+      "duration_sec": 630,
+      "tab": "videos"
+    },
+    {
+      "video_id": "4s4P9alhh0E",
+      "title": "Would A Sperm Whale Survive Every Prehistoric Ocean?",
+      "url": "https://www.youtube.com/watch?v=4s4P9alhh0E",
+      "view_count": 654000,
+      "duration_sec": 1056,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:00Z",
+  "data_source": "youtube_public_ytdlp"
+}

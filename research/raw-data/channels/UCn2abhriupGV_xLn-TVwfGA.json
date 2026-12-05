@@ -1,0 +1,136 @@
+{
+  "channel_id": "UCn2abhriupGV_xLn-TVwfGA",
+  "channel_name": "Era Swap",
+  "channel_url": "https://www.youtube.com/channel/UCn2abhriupGV_xLn-TVwfGA",
+  "channel_handle": "@Era-Swap",
+  "primary_niche": "extreme-survival-scenarios",
+  "niches_seen": [
+    "extreme-survival-scenarios",
+    "prehistoric-paleo-3d"
+  ],
+  "subscriber_count": 3800,
+  "channel_tier": "emerging_1k_10k",
+  "recent_sampled_count": 13,
+  "videos_tab_count": 13,
+  "shorts_tab_count": 0,
+  "median_views": 113000,
+  "mean_views": 283230.8,
+  "max_views": 1000000,
+  "min_views": 26000,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 13,
+  "strong_hits_20k": 13,
+  "strong_hits_100k": 9,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 3,
+  "best_discovered_views": 112681,
+  "best_views_to_subs": 29.653,
+  "recent_videos": [
+    {
+      "video_id": "ly7xJ0GpKGs",
+      "title": "How Long Would the Deadliest Predator of Every Era Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=ly7xJ0GpKGs",
+      "view_count": 61000,
+      "duration_sec": 1032,
+      "tab": "videos"
+    },
+    {
+      "video_id": "RV0HZc3PAm4",
+      "title": "10 Prehistoric Animals With REAL Superpowers (#1 Survived the End of the World)",
+      "url": "https://www.youtube.com/watch?v=RV0HZc3PAm4",
+      "view_count": 26000,
+      "duration_sec": 518,
+      "tab": "videos"
+    },
+    {
+      "video_id": "UuPfDEtStDQ",
+      "title": "How Long Would Antarctica's Prehistoric Animals Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=UuPfDEtStDQ",
+      "view_count": 96000,
+      "duration_sec": 889,
+      "tab": "videos"
+    },
+    {
+      "video_id": "uLpkuywkDEk",
+      "title": "How Long Would the Weirdest Prehistoric Creatures Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=uLpkuywkDEk",
+      "view_count": 113000,
+      "duration_sec": 1290,
+      "tab": "videos"
+    },
+    {
+      "video_id": "ZT7PFbeL9YI",
+      "title": "How Long Would De-Extinct Animals Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=ZT7PFbeL9YI",
+      "view_count": 506000,
+      "duration_sec": 885,
+      "tab": "videos"
+    },
+    {
+      "video_id": "U7dIVCFjYXY",
+      "title": "How Long Would Prehistoric Crocodiles Survive in the Real GTA 6 Swamps",
+      "url": "https://www.youtube.com/watch?v=U7dIVCFjYXY",
+      "view_count": 99000,
+      "duration_sec": 892,
+      "tab": "videos"
+    },
+    {
+      "video_id": "2xFb_42YZYI",
+      "title": "How Long Would the Scariest Dinosaurs Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=2xFb_42YZYI",
+      "view_count": 112000,
+      "duration_sec": 1250,
+      "tab": "videos"
+    },
+    {
+      "video_id": "6uehnpBjKOs",
+      "title": "How Long Would the Scariest Prehistoric Monsters Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=6uehnpBjKOs",
+      "view_count": 505000,
+      "duration_sec": 1268,
+      "tab": "videos"
+    },
+    {
+      "video_id": "h-xighJT1N4",
+      "title": "How Long Would Prehistoric Sky Monsters Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=h-xighJT1N4",
+      "view_count": 161000,
+      "duration_sec": 1055,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YgnbKDRp6Gk",
+      "title": "How Long Would Prehistoric Ocean Giants Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=YgnbKDRp6Gk",
+      "view_count": 105000,
+      "duration_sec": 953,
+      "tab": "videos"
+    },
+    {
+      "video_id": "g0KyIyw2anA",
+      "title": "How Long Would Ice Age Giants Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=g0KyIyw2anA",
+      "view_count": 1000000,
+      "duration_sec": 834,
+      "tab": "videos"
+    },
+    {
+      "video_id": "0wsKBInyC-w",
+      "title": "How Long Would Your Pets Survive the Dinosaur Asteroid",
+      "url": "https://www.youtube.com/watch?v=0wsKBInyC-w",
+      "view_count": 176000,
+      "duration_sec": 702,
+      "tab": "videos"
+    },
+    {
+      "video_id": "x5yoEyu2ZoI",
+      "title": "How Long Would Prehistoric Sea Monsters Survive in Today's World",
+      "url": "https://www.youtube.com/watch?v=x5yoEyu2ZoI",
+      "view_count": 722000,
+      "duration_sec": 762,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:30:02Z",
+  "data_source": "youtube_public_ytdlp"
+}

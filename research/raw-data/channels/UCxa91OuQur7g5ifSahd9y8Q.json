@@ -1,0 +1,191 @@
+{
+  "channel_id": "UCxa91OuQur7g5ifSahd9y8Q",
+  "channel_name": "Cat Toon",
+  "channel_url": "https://www.youtube.com/channel/UCxa91OuQur7g5ifSahd9y8Q",
+  "channel_handle": "@CatToon-i8v",
+  "primary_niche": "history-visual-docs",
+  "niches_seen": [
+    "history-visual-docs"
+  ],
+  "subscriber_count": 94700,
+  "channel_tier": "mid_50k_250k",
+  "recent_sampled_count": 20,
+  "videos_tab_count": 20,
+  "shorts_tab_count": 0,
+  "median_views": 133000.0,
+  "mean_views": 256700,
+  "max_views": 1000000,
+  "min_views": 11000,
+  "outlier_hits_2x_median": 4,
+  "outlier_hits_2x_subs": 6,
+  "strong_hits_20k": 18,
+  "strong_hits_100k": 13,
+  "repeatability_status": "repeatable_model",
+  "discovered_video_count": 1,
+  "best_discovered_views": 962169,
+  "best_views_to_subs": 10.16,
+  "recent_videos": [
+    {
+      "video_id": "2C6i0oHNOC4",
+      "title": "What Happened to Henry Danger?",
+      "url": "https://www.youtube.com/watch?v=2C6i0oHNOC4",
+      "view_count": 19000,
+      "duration_sec": 1194,
+      "tab": "videos"
+    },
+    {
+      "video_id": "vaT8Gf5eY3I",
+      "title": "The ENTIRE Story of Zak Storm from Start to End in 22 Minutes",
+      "url": "https://www.youtube.com/watch?v=vaT8Gf5eY3I",
+      "view_count": 144000,
+      "duration_sec": 1367,
+      "tab": "videos"
+    },
+    {
+      "video_id": "AB2xEK9tHmc",
+      "title": "What Happened to Skylanders",
+      "url": "https://www.youtube.com/watch?v=AB2xEK9tHmc",
+      "view_count": 152000,
+      "duration_sec": 1137,
+      "tab": "videos"
+    },
+    {
+      "video_id": "goyHZDcbWfA",
+      "title": "What Happened to Every Forgotten Cartoon Network Show?",
+      "url": "https://www.youtube.com/watch?v=goyHZDcbWfA",
+      "view_count": 61000,
+      "duration_sec": 9049,
+      "tab": "videos"
+    },
+    {
+      "video_id": "Qx4D6zLLmSs",
+      "title": "The ENTIRE Story of Last Kids on Earth from Start to End in 19 Minutes",
+      "url": "https://www.youtube.com/watch?v=Qx4D6zLLmSs",
+      "view_count": 882000,
+      "duration_sec": 1195,
+      "tab": "videos"
+    },
+    {
+      "video_id": "CgX3jVRcKX0",
+      "title": "What Happened to MAD on Cartoon Network?",
+      "url": "https://www.youtube.com/watch?v=CgX3jVRcKX0",
+      "view_count": 11000,
+      "duration_sec": 993,
+      "tab": "videos"
+    },
+    {
+      "video_id": "gjns7vB8jd4",
+      "title": "The ENTIRE Story of Redakai from Start to End in 32 Minutes",
+      "url": "https://www.youtube.com/watch?v=gjns7vB8jd4",
+      "view_count": 168000,
+      "duration_sec": 1959,
+      "tab": "videos"
+    },
+    {
+      "video_id": "pL1kUi1OHZM",
+      "title": "What Happened to Talking Tom and Friends",
+      "url": "https://www.youtube.com/watch?v=pL1kUi1OHZM",
+      "view_count": 122000,
+      "duration_sec": 965,
+      "tab": "videos"
+    },
+    {
+      "video_id": "UxYCHi3OMXg",
+      "title": "The ENTIRE Story of The Deep from Start to End in 32 Minutes",
+      "url": "https://www.youtube.com/watch?v=UxYCHi3OMXg",
+      "view_count": 962000,
+      "duration_sec": 1932,
+      "tab": "videos"
+    },
+    {
+      "video_id": "b3GpJbLy-KY",
+      "title": "What Happened to Thundermans",
+      "url": "https://www.youtube.com/watch?v=b3GpJbLy-KY",
+      "view_count": 91000,
+      "duration_sec": 1338,
+      "tab": "videos"
+    },
+    {
+      "video_id": "YQI-2wlgzcE",
+      "title": "The ENTIRE Story of Iron Man Armored Adventures from Start to End in 37 Minutes",
+      "url": "https://www.youtube.com/watch?v=YQI-2wlgzcE",
+      "view_count": 23000,
+      "duration_sec": 2254,
+      "tab": "videos"
+    },
+    {
+      "video_id": "8Mz8rQMWdaE",
+      "title": "What Happened to Mech-X4",
+      "url": "https://www.youtube.com/watch?v=8Mz8rQMWdaE",
+      "view_count": 122000,
+      "duration_sec": 1370,
+      "tab": "videos"
+    },
+    {
+      "video_id": "7BtQ9t3IUdw",
+      "title": "The ENTIRE Story of Chuck Chicken from Start to End in 23 Minutes",
+      "url": "https://www.youtube.com/watch?v=7BtQ9t3IUdw",
+      "view_count": 206000,
+      "duration_sec": 1420,
+      "tab": "videos"
+    },
+    {
+      "video_id": "n4yPKELJ7jA",
+      "title": "What Happened to Learning With Pibby",
+      "url": "https://www.youtube.com/watch?v=n4yPKELJ7jA",
+      "view_count": 522000,
+      "duration_sec": 956,
+      "tab": "videos"
+    },
+    {
+      "video_id": "3UkF1AvbiIc",
+      "title": "The ENTIRE Story of Unikitty from Start to End in 39 Minutes",
+      "url": "https://www.youtube.com/watch?v=3UkF1AvbiIc",
+      "view_count": 103000,
+      "duration_sec": 2381,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eUoOA1NJdO8",
+      "title": "What Happened to Bakugan",
+      "url": "https://www.youtube.com/watch?v=eUoOA1NJdO8",
+      "view_count": 186000,
+      "duration_sec": 1093,
+      "tab": "videos"
+    },
+    {
+      "video_id": "-1PlNHR7CP8",
+      "title": "The ENTIRE Story of Penn Zero Part-Time Hero from Start to End in 13 Minutes",
+      "url": "https://www.youtube.com/watch?v=-1PlNHR7CP8",
+      "view_count": 203000,
+      "duration_sec": 824,
+      "tab": "videos"
+    },
+    {
+      "video_id": "eAVTE4dUa0c",
+      "title": "What Happened to Chaotic",
+      "url": "https://www.youtube.com/watch?v=eAVTE4dUa0c",
+      "view_count": 83000,
+      "duration_sec": 1310,
+      "tab": "videos"
+    },
+    {
+      "video_id": "GPkkUOyjY50",
+      "title": "The ENTIRE Story of Super Wings from Start to End in 20 Minutes",
+      "url": "https://www.youtube.com/watch?v=GPkkUOyjY50",
+      "view_count": 74000,
+      "duration_sec": 1253,
+      "tab": "videos"
+    },
+    {
+      "video_id": "67_cYlG3-wA",
+      "title": "What Happened to Odd Squad",
+      "url": "https://www.youtube.com/watch?v=67_cYlG3-wA",
+      "view_count": 1000000,
+      "duration_sec": 1384,
+      "tab": "videos"
+    }
+  ],
+  "collected_at": "2026-12-04T23:28:44Z",
+  "data_source": "youtube_public_ytdlp"
+}

@@ -1,0 +1,91 @@
+{
+  "transcript_status": "available",
+  "cue_count": 15,
+  "word_count": 61,
+  "words_per_minute": 159.1,
+  "hook_0_3s": "Remember when Kaito finally admitted this? >> Sailesh and I broke up. She's an amazing",
+  "hook_3_5s": ">> Sailesh and I broke up. She's an amazing person.",
+  "hook_5_10s": ">> Sailesh and I broke up. She's an amazing person. >> Right after that, Gio caught Sailesh on camera. >> You literally admitted on Joey Live you were dating Kaito.",
+  "hook_10_30s": "were dating Kaito. >> You were dating Kaito. >> Okay, well after that, I decided that I didn't want to date anymore. >> Oh, um Madden. >> Oh,",
+  "hook_30_60s": "",
+  "cues_sample": [
+    {
+      "start": 1.99,
+      "end": 2.0,
+      "text": "Remember when Kaito finally admitted"
+    },
+    {
+      "start": 2.0,
+      "end": 2.59,
+      "text": "this?"
+    },
+    {
+      "start": 2.6,
+      "end": 5.03,
+      "text": ">> Sailesh and I broke up. She's an amazing"
+    },
+    {
+      "start": 5.04,
+      "end": 5.59,
+      "text": "person."
+    },
+    {
+      "start": 5.6,
+      "end": 7.67,
+      "text": ">> Right after that, Gio caught Sailesh on"
+    },
+    {
+      "start": 7.68,
+      "end": 8.19,
+      "text": "camera."
+    },
+    {
+      "start": 8.2,
+      "end": 9.95,
+      "text": ">> You literally admitted on Joey Live you"
+    },
+    {
+      "start": 9.96,
+      "end": 10.83,
+      "text": "were dating Kaito."
+    },
+    {
+      "start": 10.84,
+      "end": 12.87,
+      "text": ">> You were dating Kaito."
+    },
+    {
+      "start": 12.88,
+      "end": 15.39,
+      "text": ">> Okay, well after that, I decided that I"
+    },
+    {
+      "start": 15.4,
+      "end": 16.51,
+      "text": "didn't want to date anymore."
+    },
+    {
+      "start": 16.52,
+      "end": 17.35,
+      "text": ">> Oh,"
+    },
+    {
+      "start": 17.36,
+      "end": 19.99,
+      "text": "um"
+    },
+    {
+      "start": 22.11,
+      "end": 22.12,
+      "text": "Madden."
+    },
+    {
+      "start": 22.12,
+      "end": 24.68,
+      "text": ">> Oh,"
+    }
+  ],
+  "full_text": "Remember when Kaito finally admitted this? >> Sailesh and I broke up. She's an amazing person. >> Right after that, Gio caught Sailesh on camera. >> You literally admitted on Joey Live you were dating Kaito. >> You were dating Kaito. >> Okay, well after that, I decided that I didn't want to date anymore. >> Oh, um Madden. >> Oh,",
+  "video_id": "_GyXr-DwX7I",
+  "vtt_file": "_GyXr-DwX7I.en.vtt"
+}

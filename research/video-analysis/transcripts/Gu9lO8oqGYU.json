@@ -1,0 +1,316 @@
+{
+  "transcript_status": "available",
+  "cue_count": 746,
+  "word_count": 4733,
+  "words_per_minute": 186.8,
+  "hook_0_3s": "Now, this channel called Rix Clips has a video sitting at over 33 million views,",
+  "hook_3_5s": "video sitting at over 33 million views, another one at 27 million, and their",
+  "hook_5_10s": "another one at 27 million, and their newest uploads are pulling millions overnight, which is actually crazy. And",
+  "hook_10_30s": "overnight, which is actually crazy. And what's crazy is all they post is literally just these animated stick man videos built entirely with code. No video generators, no blender, no editing. Now, I went looking to see how people were actually making these, and every tutorial I found was way too complicated. Custom skill files, complex setups, hoops to jump through just to get it running. So, after hours of",
+  "hook_30_60s": "get it running. So, after hours of testing, I figured out a single master prompt that does the whole thing. You paste it in, and the agent installs the tools, builds the 3D world, animates the stick man, mixes the audio, and exports the final MP4. And to make it even crazier, I'm putting a 100% free coding agent head-to-head against Claude code using that exact same prompt. [music] Same prompt, different agents. May the best one win. Plus, I've got a bonus mobile workflow at the end that runs straight from your phone. I mean, check out what I made with this setup. >> In 1932, the Australian army went to war",
+  "cues_sample": [
+    {
+      "start": 1.69,
+      "end": 1.7,
+      "text": "Now, this channel called Rix Clips has a"
+    },
+    {
+      "start": 1.7,
+      "end": 4.59,
+      "text": "video sitting at over 33 million views,"
+    },
+    {
+      "start": 4.6,
+      "end": 6.49,
+      "text": "another one at 27 million, and their"
+    },
+    {
+      "start": 6.5,
+      "end": 8.19,
+      "text": "newest uploads are pulling millions"
+    },
+    {
+      "start": 8.2,
+      "end": 10.59,
+      "text": "overnight, which is actually crazy. And"
+    },
+    {
+      "start": 10.6,
+      "end": 12.39,
+      "text": "what's crazy is all they post is"
+    },
+    {
+      "start": 12.4,
+      "end": 14.19,
+      "text": "literally just these animated stick man"
+    },
+    {
+      "start": 14.2,
+      "end": 16.69,
+      "text": "videos built entirely with code. No"
+    },
+    {
+      "start": 16.7,
+      "end": 18.69,
+      "text": "video generators, no blender, no"
+    },
+    {
+      "start": 18.7,
+      "end": 20.39,
+      "text": "editing. Now, I went looking to see how"
+    },
+    {
+      "start": 20.4,
+      "end": 22.39,
+      "text": "people were actually making these, and"
+    },
+    {
+      "start": 22.4,
+      "end": 24.39,
+      "text": "every tutorial I found was way too"
+    },
+    {
+      "start": 24.4,
+      "end": 27.29,
+      "text": "complicated. Custom skill files, complex"
+    },
+    {
+      "start": 27.3,
+      "end": 28.99,
+      "text": "setups, hoops to jump through just to"
+    },
+    {
+      "start": 29.0,
+      "end": 31.19,
+      "text": "get it running. So, after hours of"
+    },
+    {
+      "start": 31.2,
+      "end": 33.29,
+      "text": "testing, I figured out a single master"
+    },
+    {
+      "start": 33.3,
+      "end": 35.29,
+      "text": "prompt that does the whole thing. You"
+    },
+    {
+      "start": 35.3,
+      "end": 37.09,
+      "text": "paste it in, and the agent installs the"
+    },
+    {
+      "start": 37.1,
+      "end": 39.49,
+      "text": "tools, builds the 3D world, animates the"
+    },
+    {
+      "start": 39.5,
+      "end": 42.09,
+      "text": "stick man, mixes the audio, and exports"
+    },
+    {
+      "start": 42.1,
+      "end": 44.19,
+      "text": "the final MP4. And to make it even"
+    },
+    {
+      "start": 44.2,
+      "end": 47.19,
+      "text": "crazier, I'm putting a 100% free coding"
+    },
+    {
+      "start": 47.2,
+      "end": 48.89,
+      "text": "agent head-to-head against Claude code"
+    },
+    {
+      "start": 48.9,
+      "end": 50.79,
+      "text": "using that exact same prompt. [music]"
+    },
+    {
+      "start": 50.8,
+      "end": 52.79,
+      "text": "Same prompt, different agents. May the"
+    },
+    {
+      "start": 52.8,
+      "end": 55.09,
+      "text": "best one win. Plus, I've got a bonus"
+    },
+    {
+      "start": 55.1,
+      "end": 56.59,
+      "text": "mobile workflow at the end that runs"
+    },
+    {
+      "start": 56.6,
+      "end": 58.59,
+      "text": "straight from your phone. I mean, check"
+    },
+    {
+      "start": 58.6,
+      "end": 59.89,
+      "text": "out what I made with this setup."
+    },
+    {
+      "start": 59.9,
+      "end": 62.99,
+      "text": ">> In 1932, the Australian army went to war"
+    },
+    {
+      "start": 63.0,
+      "end": 66.19,
+      "text": "against a bird, and the bird won."
+    },
+    {
+      "start": 66.2,
+      "end": 68.09,
+      "text": "After the First World War, Australia"
+    },
+    {
+      "start": 68.1,
+      "end": 69.69,
+      "text": "gave its soldiers land to farm in the"
+    },
+    {
+      "start": 69.7,
+      "end": 72.59,
+      "text": "far west. They planted wheat, miles and"
+    },
+    {
+      "start": 72.6,
+      "end": 74.79,
+      "text": "miles of it. Then the Great Depression"
+    },
+    {
+      "start": 74.8,
+      "end": 76.89,
+      "text": "hit, and wheat was suddenly worth almost"
+    },
+    {
+      "start": 76.9,
+      "end": 77.99,
+      "text": "nothing."
+    },
+    {
+      "start": 78.0,
+      "end": 80.99,
+      "text": "That spring, 20,000 emus showed up."
+    },
+    {
+      "start": 81.0,
+      "end": 82.39,
+      "text": ">> All right, guys. Today I'm going to show"
+    },
+    {
+      "start": 82.4,
+      "end": 84.09,
+      "text": "you three different ways to create these"
+    },
+    {
+      "start": 84.1,
+      "end": 86.59,
+      "text": "trending 2D stick man animations. And"
+    },
+    {
+      "start": 86.6,
+      "end": 88.29,
+      "text": "we're not just generating random images"
+    },
+    {
+      "start": 88.3,
+      "end": 90.29,
+      "text": "and animating them one after another."
+    },
+    {
+      "start": 90.3,
+      "end": 92.39,
+      "text": "We're creating flat 2D marker style"
+    },
+    {
+      "start": 92.4,
+      "end": 95.09,
+      "text": "characters inside colorful cinematic 3D"
+    },
+    {
+      "start": 95.1,
+      "end": 97.39,
+      "text": "environments. For method one, we're"
+    },
+    {
+      "start": 97.4,
+      "end": 99.59,
+      "text": "using open code with a completely free"
+    },
+    {
+      "start": 99.6,
+      "end": 101.29,
+      "text": "AI coding model to generate our"
+    },
+    {
+      "start": 101.3,
+      "end": 103.59,
+      "text": "animation through code. Method two is"
+    },
+    {
+      "start": 103.6,
+      "end": 105.39,
+      "text": "Claude code, where we'll test the same"
+    },
+    {
+      "start": 105.4,
+      "end": 107.49,
+      "text": "animation workflow using a premium AI"
+    },
+    {
+      "start": 107.5,
+      "end": 109.29,
+      "text": "model and compare the results. And"
+    },
+    {
+      "start": 109.3,
+      "end": 111.39,
+      "text": "method three is the manual workflow"
+    },
+    {
+      "start": 111.4,
+      "end": 114.09,
+      "text": "using ChatGPT, Google Flow, and CapCut"
+    },
+    {
+      "start": 114.1,
+      "end": 115.69,
+      "text": "for those who prefer complete creative"
+    },
+    {
+      "start": 115.7,
+      "end": 117.49,
+      "text": "control. So, whether you want to"
+    },
+    {
+      "start": 117.5,
+      "end": 119.49,
+      "text": "automate the entire process or create"
+    },
+    {
+      "start": 119.5,
+      "end": 121.38,
+      "text": "everything yourself, I 'm show you how"
+    },
+    {
+      "start": 121.39,
+      "end": 123.78,
+      "text": "both approaches work. Let's get started."
+    },
+    {
+      "start": 123.79,
+      "end": 125.28,
+      "text": "All right. Now, let's start with method"
+    }
+  ],
+  "full_text": "Now, this channel called Rix Clips has a video sitting at over 33 million views, another one at 27 million, and their newest uploads are pulling millions overnight, which is actually crazy. And what's crazy is all they post is literally just these animated stick man videos built entirely with code. No video generators, no blender, no editing. Now, I went looking to see how people were actually making these, and every tutorial I found was way too complicated. Custom skill files, complex setups, hoops to jump through just to get it running. So, after hours of testing, I figured out a single master prompt that does the whole thing. You paste it in, and the agent installs the tools, builds the 3D world, animates the stick man, mixes the audio, and exports the final MP4. And to make it even crazier, I'm putting a 100% free coding agent head-to-head against Claude code using that exact same prompt. [music] Same prompt, different agents. May the best one win. Plus, I've got a bonus mobile workflow at the end that runs straight from your phone. I mean, check out what I made with this setup. >> In 1932, the Australian army went to war against a bird, and the bird won. After the First World War, Australia gave its soldiers land to farm in the far west. They planted wheat, miles and miles of it. Then the Great Depression hit, and wheat was suddenly worth almost nothing. That spring, 20,000 emus showed up. >> All right, guys. Today I'm going to show you three different ways to create these trending 2D stick man animations. And we're not just generating random images and animating them one after another. We're creating flat 2D marker style characters inside colorful cinematic 3D environments. For method one, we're using open code with a completely free AI coding model to generate our animation through code. Method two is Claude code, where we'll test the same animation workflow using a premium AI model and compare the results. And method three is the manual workflow using ChatGPT, Google Flow, and CapCut for those who prefer complete creative control. So, whether you want to automate the entire process or create everything yourself, I 'm show you how both approaches work. Let's get started. All right. Now, let's start with method one. As you can see on my screen, I've opened the Open Code website. Now, if you've never heard of Open Code before, it's a free open source alternative to Claude Code. It allows you to use AI coding agents to create project folders, run commands, write animation code, and render complete videos directly on your computer. And the interesting part is that Open Code supports free AI models. So you don't necessarily need a paid Claude subscription to experiment with this workflow. Now, to download it, simply select the version that matches your operating system. We've got Mac, Windows, and Linux. For me, I'm using a Mac, so I'll download the Mac desktop version. Once that's done, let's open the application. All right. Now that we're inside Open Code, the first thing we need is a project folder. This is where our AI agent will create the animation files, install the rendering tools, and save our final video. I've already created my project folder, so I'll select it and open it inside Open Code. Now our workspace is ready. But before we paste in our master prompt, there's one important setting we need to change. All right. Now I'll click on choose model. And for this workflow, I'm going to use GLM 5.3 Flash Free. This is the free model we're testing today. Next, I'll select the higher reasoning effort option shown here. The idea is to give the model more room to work through our animation code, character movements, and camera angles. All right. Now that our free model is selected, let's get our master prompt. Now I'll head back to our Google Doc. And as you can see, I've already prepared the complete master prompt for this workflow. This prompt instructs the coding agent to set up our animation environment, install the necessary dependencies, and create the entire video. Now one thing I want to point out is the animation style. We're using 2D stick man characters with slightly wobbly white circular heads, thick black marker outlines, simple colored outfits, and thin black limbs. But unlike traditional flat stick man animations, these characters exist inside colorful tomb-shaded 3D environments. So we get that combination of simple 2D characters and cinematic 3D camera movements. And the master prompt already contains the instructions for maintaining that style. Now I'll copy everything using command + A and command + C. Then I'll head back to OpenCode, paste in the prompt, and hit enter. All right, now OpenCode is processing our instructions. And as you can see, it's creating the project directories, preparing the rendering environment, and installing the necessary tools. The workflow uses JavaScript-based animation tools, including 3.js and browser rendering components. So instead of manually installing everything ourselves, we're letting the coding agent handle the setup. And once that's complete, it starts walking us through the actual video production process. All right, now the first thing it's asking for is our aspect ratio. We've got 16 to 9 for standard YouTube landscape videos, 9 to 16 for YouTube Shorts, TikTok, and Instagram Reels, and 1 to 1 for square videos. For this demonstration, I'm going to use 9 to 16. So I'll select that and submit. Next, it's asking how long we want our video to be. As you can see, we've got different duration options from 30 seconds to several minutes. And we can also enter our own custom duration. But since we're just testing this workflow, I'm going to go with 1 minute. So I'll select that and continue. All right, now OpenCode has generated 10 different historical and engineering story ideas. And what's interesting is that these aren't just random titles. Each idea includes a hook, an interesting historical event, a twist, and visual moments that could work well with our animation style. We've got stories like the emperor defeated by rabbits, the Boston Molasses Disaster, Australia's war against emus, and the underground fire that continues burning. We've also got the story of the melted chocolate bar that led to the invention of the microwave. And honestly, I think that one's pretty interesting. So for this demonstration, I'm going to choose idea number 6. I'll type 6 and hit enter. All right, now OpenCode is generating our narration. And as you can see, it's following a storytelling structure that starts with a strong hook, introduces the historical event, builds the mystery, and ends with an interesting twist. Now once the script is ready, we can read through it and decide whether we want to approve it or make changes. For me, I want to adjust a few things. So, I'll select the editing option, make my changes, and submit the revised script. Now Open Code is processing our version, and once that's done, we can move into voiceover generation. All right. Now the next thing we need is our voiceover. And because we're trying to keep this workflow free, I'm going to use a free text-to-speech option. Now you can record the narration yourself if you prefer, or you can use tools like CapCut text-to-speech, Google TTS, Edge read aloud, or other available free voice generators. But for this demonstration, I'm going to use a browser-based text-to-speech website. So, I'll open a new tab and head over to the free text-to-speech platform. As you can see, we've got different voices available. And for this particular tool, I can start generating without creating an account. Now I'll paste in our script. All right. Now let's listen to a few voices. >> Welcome to freetexttospeech.ai. If you like the voice you hear, use it to generate your voiceovers. >> Okay. This one sounds nice, but let's check another. >> Welcome to freetexttospeech.ai. >> All right. I think I prefer this one. It's got a nice British accent, and I think it works well for our historical narration. So, I'll select it and click generate speech. >> In 1945, a chocolate bar melted inside a man's pocket. >> Okay. This sounds really nice. Now we can also generate a few alternatives and compare them. So, I'm going to test another voice. >> In 1945, a chocolate bar melted inside a man's pocket and changed every c >> All right. This one sounds good, too. I'll download the versions I like, then choose whichever one fits our animation best. All right. Now that we've generated our narration, let's head back to Open Code. I'll upload our selected voiceover into the conversation. And as you can see, Open Code has received the audio file. Now it's analyzing the duration, pauses, and sentence timing so it can synchronize our visuals with the narration. The workflow is designed around a 30 frames per second timeline, so the agent can use those timestamps to plan when each visual moment should appear. Now let's continue. All right, now we're in step eight, and OpenCode is generating a file called plan.md. This contains the complete shot-by-shot structure for our animation. Now one thing I really like is that the prompt limits how long each shot can stay on screen. For this workflow, we're aiming for no more than 90 frames per shot, which is approximately 3 seconds. So instead of watching one static scene for too long, we get frequent camera changes. We've got wide shots, medium shots, close-ups, and different cinematic angles. And as you can see, OpenCode is already preparing that entire sequence for us. Now we're moving into steps nine and 10, and this is where the coding agent starts building our actual animation. It's writing the JavaScript code for our 2D marker-style characters and the surrounding 3D environments. Now OpenCode is asking for approval before continuing. So I'll review the request and click approve. And as you can see, it's checking the rendering files and preparing the character animations. Let's give it some time. All right, now our OpenCode video is finally ready. Let's check out what the free model created. >> In 1945, a chocolate bar melted inside a man's pocket [music] and changed every kitchen on Earth. Percy Spencer was walking through a radar lab when the candy in his coat [music] quietly turned to liquid. No stove, no heat. Most engineers would have wiped their pocket and moved on. Percy sent someone to buy popcorn. He held the bag in front of a humming radar tube. Within seconds, kernels blasting everywhere. The lab sounded like a thunderstorm. Next morning, >> All right, honestly, this is pretty impressive. I mean, think about it. We used a free AI coding model to generate the script, build our animation through code, synchronize the voiceover, and render the final video. And the character style looks pretty consistent, too. So for a free workflow, I think OpenCode did a really good job. But now let's see what happens when we use Claude code. All right, now we're moving into method two, and this time we're going to use Claude code. But to make the comparison as consistent as possible, we're using the same animation master prompt. So, I'll head back to our Google Doc and copy the entire agentic prompt again. Then I'll open Claude code, paste it in, and hit enter. Now Claude is setting up the animation workflow. All right, now Claude is asking for our aspect ratio. Since we used 9 to 16 in open code, I'm going to select the same format here. For the duration, I'm going to choose 1 minute and 30 seconds. Then I'll submit. Now Claude is generating our story ideas. And as you can see, we've got different historical events to choose from. We've got the man who sold the Eiffel Tower, the town that couldn't stop dancing, the bucket that caused a disaster, and Australia's war against emus. For this demonstration, I'm going to choose the emu war story. So, I'll select idea number eight and continue. All right, now Claude has generated our narration. I'll quickly go t",
+  "video_id": "Gu9lO8oqGYU",
+  "vtt_file": "Gu9lO8oqGYU.en.vtt"
+}
